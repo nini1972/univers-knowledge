@@ -1,7 +1,7 @@
 # 🧮 Equation Taxonomy & Cross-Concept Bridges Report
 
-> **Generated:** 2026-11-28T01:29:09.491857+00:00  
-> **Total Analyzed Concepts:** 603 | **Total Discovered Equations:** 25251 | **Discovered Bridges:** 1105
+> **Generated:** 2026-11-29T01:16:54.973700+00:00  
+> **Total Analyzed Concepts:** 607 | **Total Discovered Equations:** 25396 | **Discovered Bridges:** 1106
 
 ## 🌉 1. Cross-Concept Equation Bridges
 These equations appear across multiple distinct concepts, serving as mathematical bridges between physics subfields.
@@ -200,7 +200,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 3**: A Falsifiable Test of Cosmic-Web Filament Betweenness-Centrality and Spectral-Gap Statistics Against ΛCDM N-Body Null Ensembles, With Explicit SI-Unit Tracing and Pre-Specified Rejection Criteria
 
 ### ` (-,+,+,+) `
-**Occurrences:** Appears in 49 concepts:
+**Occurrences:** Appears in 50 concepts:
 - **Level 3**: Can Integrated Information Theory (IIT) be Formalized within Spacetime Geometry to Address the Hard Problem of Consciousness?
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 1**: Gauge Coupling Unification and Renormalization Group Running
@@ -250,6 +250,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Thermal WIMP Freeze-Out vs Cannibal Dark Matter in Predicting the Relic Abundance and the Matter Power Spectrum Cutoff: Testability via Indirect Detection, CMB Constraints, and Lyman-Alpha Forest Data
 - **Level 3**: A Falsifiable Test of Cosmic-Web Filament Betweenness-Centrality and Spectral-Gap Statistics Against ΛCDM N-Body Null Ensembles, With Explicit SI-Unit Tracing and Pre-Specified Rejection Criteria
 - **Level 2**: Thermal WIMP Freeze-Out vs Hawking-Evaporation Planck-Mass Relics in Explaining the Dark Matter Relic Density: Testability via Direct Detection, Extragalactic Gamma-Ray Background, and BBN/CMB Energy-Injection Constraints
+- **Level 2**: Minimal Dirac Neutrino Magnetic Moment vs BSM Majorana Transition Magnetic Moments in Explaining Neutrino Electromagnetic Properties: Testability via Reactor Neutrino-Electron Scattering, Solar Spin-Flavor Precession, Xenon-Based Direct Detection, and Stellar Cooling Bounds
 
 ### ` \Phi `
 **Occurrences:** Appears in 45 concepts:
@@ -391,7 +392,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Thermal WIMP Freeze-Out vs Cannibal Dark Matter in Predicting the Relic Abundance and the Matter Power Spectrum Cutoff: Testability via Indirect Detection, CMB Constraints, and Lyman-Alpha Forest Data
 
 ### ` \hbar = c = k_B = 1 `
-**Occurrences:** Appears in 35 concepts:
+**Occurrences:** Appears in 36 concepts:
 - **Level 1**: Electroweak Phase Transition and Its Cosmological Implications
 - **Level 2**: Chiral Magnetic Effect vs Chiral Vortical Effect in Relativistic Plasmas
 - **Level 2**: Perturbative Reheating vs Parametric-Resonance Preheating
@@ -427,6 +428,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Thermal WIMP Freeze-Out vs Cannibal Dark Matter in Predicting the Relic Abundance and the Matter Power Spectrum Cutoff: Testability via Indirect Detection, CMB Constraints, and Lyman-Alpha Forest Data
 - **Level 3**: A Falsifiable Test of Cosmic-Web Filament Betweenness-Centrality and Spectral-Gap Statistics Against ΛCDM N-Body Null Ensembles, With Explicit SI-Unit Tracing and Pre-Specified Rejection Criteria
 - **Level 2**: Thermal WIMP Freeze-Out vs Hawking-Evaporation Planck-Mass Relics in Explaining the Dark Matter Relic Density: Testability via Direct Detection, Extragalactic Gamma-Ray Background, and BBN/CMB Energy-Injection Constraints
+- **Level 2**: Minimal Dirac Neutrino Magnetic Moment vs BSM Majorana Transition Magnetic Moments in Explaining Neutrino Electromagnetic Properties: Testability via Reactor Neutrino-Electron Scattering, Solar Spin-Flavor Precession, Xenon-Based Direct Detection, and Stellar Cooling Bounds
 
 ### ` 6.62607015 \times 10^{-34} `
 **Occurrences:** Appears in 33 concepts:
@@ -671,15 +673,15 @@ These equations appear across multiple distinct concepts, serving as mathematica
 ## 📏 2. Fundamental Physical Constants Index
 | Symbol | Physical Quantity | Standard Units | Cited Value | Concept Count |
 | :--- | :--- | :--- | :--- | :--- |
-| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 242 |
-| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 204 |
-| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 184 |
-| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 162 |
-| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 112 |
-| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 101 |
+| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 244 |
+| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 205 |
+| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 186 |
+| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 163 |
+| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 114 |
+| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 102 |
 | `\Omega_c` | Cold Dark Matter Density Parameter | `dimensionless` | `0.120` | 41 |
 | `N_{\text{eff}}` | Effective Neutrino Species | `dimensionless` | `3.044` | 39 |
 
 ## 📊 3. Verification Status Summary
-- **MATH_PROVEN Entries:** 228
-- **MATH_CONSISTENT Entries:** 185
+- **MATH_PROVEN Entries:** 229
+- **MATH_CONSISTENT Entries:** 187

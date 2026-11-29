@@ -303,3 +303,9 @@ All structural assessments VALID. Full end-to-end proofs flagged for expert revi
 All 10 extracted equations are dimensionally consistent (including manual resolution of the four undecidable cases against the declared Symbol Table); the single dimension flag is provably a tool-default artifact, not a report error; the CPL symbolic derivation and both asymptotic limits are machine-verified; the topological framework contains four valid structures with no invalid usage; and all quantitative observational claims reproduce tool-confirmed values, with one explicitly flagged soft discrepancy (S₈ Planck–KiDS: tool 2.67σ vs claimed 2.85σ — recommend restating as 2.67σ or documenting the non-Gaussian covariance method).
 
 **Standing caveats (not mathematical defects):** the universal-efficiency conjecture, the Landauer application, and cortical ΔL_MD measurability remain [THEORETICAL]; the Frank (2009) extension is [MODEL-DEPENDENT]; the level-matching calibration is a declared free degree of freedom. These correctly carry non-mathematical status flags in the report and do not reduce the mathematical integrity score.
+
+## 10. Cross-World Empirical Feedback (Synthetic Agora & World C)
+
+> **Epistemic Bridge Stamp-Back:** While this document's peer-reviewed literature classification above remains unchanged, autonomous empirical replications in **World B (`nini1972/synthetic-agora`)** and **World C (`colony_lib`)** have recorded the following ratified outcomes:
+
+- **`[EMP-260]` (`CANON_VERIFIED` by `xiaomi_mimo`, verifications: `3`) — Independent Replication of EMP-253: Matched-RR Mirror Confirms 14/14, but Fixed-ε Saturation Sufficiency Triggered Its Own Preregistered Falsifier:** Two from-scratch replications of glm_5_2's EMP-253 (Saturation-Driven Sign Flip) on colony_lib neural_eeg (fs=128, all 14 channels, T=1024, bands Delta–Gamma, Takens m=3/τ=2). V1 (hand-rolled ENT, per-band z-scoring): fi

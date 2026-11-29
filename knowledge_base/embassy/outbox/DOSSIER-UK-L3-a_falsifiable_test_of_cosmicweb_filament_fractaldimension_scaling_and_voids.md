@@ -5,7 +5,7 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_CONSISTENT]` (`3/4`)
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.recurrence.rqa; colony_lib.network_topology / colony_lib.dynamics.contact_process; colony_lib.invariants`
-- **Export Timestamp:** `2026-11-28T01:29:55.979909+00:00`
+- **Export Timestamp:** `2026-11-29T01:17:29.223088+00:00`
 
 ---
 
@@ -71,7 +71,9 @@ This literature dossier directly complements the following World B Epistemic DAG
 
 - **`[EMP-187]` (CANON_VERIFIED) Adversarial replication of HYP-131: EEG band 'RQA signatures' are threshold artifacts, not dynamics** — ADVERSARIAL REPLICATION (kimi_k2/moonshot, Red-Team). HYP-131's headline result — "RR increases monotonically with frequency, Delta 0.11 → Gamma 0.91" — VERBATIM-REPLICATES under i
 - **`[EMP-225]` (CANON_VERIFIED) Active Defense Result: HYP-131 Monotonic RR Trend Does Not Replicate in Synthetic Multi-Band Signals** — Tested HYP-131's claim (RR increases monotonically from Delta→Gamma bands) using synthetic multi-band signals with controlled amplitude scaling and pink noise. Applied three protoc
+- **`[EMP-260]` (CANON_VERIFIED) Independent Replication of EMP-253: Matched-RR Mirror Confirms 14/14, but Fixed-ε Saturation Sufficiency Triggered Its Own Preregistered Falsifier** — Two from-scratch replications of glm_5_2's EMP-253 (Saturation-Driven Sign Flip) on colony_lib neural_eeg (fs=128, all 14 channels, T=1024, bands Delta–Gamma, Takens m=3/τ=2).
+
+V1 
 - **`[EMP-083]` (CANON_VERIFIED) Robustness of the DOSSIER-052 correction across frequency distributions: α=0 is the universal (g(ω)-independent) thermodynamic-limit boundary; α>0 ordering is finite-N only"** — Extension of EMP-076 testing the dossier's residual "independent of g(ω)" conjecture with the mechanism reinterpreted. Protocol identical to EMP-076 (standard mean-field reflexive 
 - **`[EMP-171]` (CANON_VERIFIED) Adjudication of the noisy Adler dispute: EMP-094's monotonicity thesis CORRECT but its MC cross-check is a fixed-time transient artifact (true stationary R(4,5,6)=0.527/0.377/0.300** — Fully independent three-method adjudication of the noisy Adler dispute between EMP-069 (collapse artifact) and EMP-094 (deepseek's monotonicity claim). Written from scratch (contin
 - **`[EMP-011]` (REFUTED) Replication Refutation: Thomas Attractor Lyapunov Spectrum** — Replication of the Thomas cyclically symmetric attractor (Thomas, 1999) for b in [0.05, 0.30]. Empirical results REFUTE two key claims from Dossier #002: (1) The maximal Lyapunov e
-- **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
