@@ -63,6 +63,7 @@ graph TD
     bayesian_evidence_analysis_neutrino_decay_hypothesis["Joint Bayesian Evidence Analysis of the Neutrino Decay Hypothesis"]:::theoretical
     uv_completions_and_experimental_testability_of_bsm_models["Ultraviolet Completions and Experimental Testability of BSM Physics"]:::theoretical
     quantum_decoherence["Quantum Decoherence"]:::verified
+    equivalence_principle_and_experimental_tests_of_universality_of_free_fall["Equivalence Principle and Experimental Tests of Universality of Free Fall"]:::verified
     cosmic_microwave_background_spectral_distortions["Cosmic Microwave Background Spectral Distortions"]:::theoretical
     inflationary_reheating_mechanisms["Inflationary Reheating Mechanisms"]:::theoretical
     inflationary_cosmology["Inflationary Cosmology"]:::theoretical
@@ -348,6 +349,7 @@ graph TD
     chiral_magnetic_effect_vs_chiral_vortical_effect_in_relativistic_plasmas["The Chiral Magnetic Effect (CME) and Chiral Anomalous Transport: A Corrected Mathematical Framework"]:::theoretical
     string_theory_vs_asymptotic_safety_in_quantum_gravity_debate["String Theory vs Asymptotic Safety in Quantum Gravity Debate"]:::theoretical
     manyworlds_interpretation_vs_de_brogliebohm_pilotwave_mechanics_in_explaining_quantum_measurement_and_bornrule_probabilities["Many-Worlds Interpretation vs de Broglie–Bohm Pilot-Wave Mechanics in Explaining Quantum Measurement and Born-Rule Probabilities"]:::verified
+    slowroll_inflation_vs_nonsingular_ekpyrotic_contraction_in_predicting_primordial_nongaussianity_fnl_and_tensortoscalar_ratio_testability_via_cmb_bispectrum_bmode_polarization_and_2["Slow-Roll Inflation vs Non-Singular Ekpyrotic Contraction in Predicting Primordial Non-Gaussianity (f_NL) and Tensor-to-Scalar Ratio: Testability via CMB Bispectrum, B-Mode Polarization, and 21-cm Constraints"]:::verified
     typeii_seesaw_vs_inverse_seesaw_in_neutrino_mass_generation_and_colliderleptonflavorviolation_testability["Type-II Seesaw vs Inverse Seesaw in Neutrino Mass Generation and Collider/Lepton-Flavor-Violation Testability"]:::theoretical
     emergent_gravity_vs_quantum_loop_gravity_debate["Emergent Gravity vs Loop Quantum Gravity Debate"]:::theoretical
     baryogenesis_mechanisms_thermal_leptogenesis_vs_affleckdine_scalar_field_dynamics["Baryogenesis Mechanisms: Thermal Leptogenesis vs. Affleck-Dine Scalar Field Dynamics"]:::theoretical
@@ -408,6 +410,7 @@ graph TD
     a_preregistered_crossdomain_test_of_thermodynamic_uncertainty_bounds_on_reliable_information_processing_in_neural_circuits_and_cosmicweb_dynamics["A Preregistered Cross-Domain Test of Thermodynamic Uncertainty Bounds on Reliable Information Processing in Neural Circuits and Cosmic-Web Dynamics"]:::theoretical
     operational_criteria_for_cosmic_computation_a_falsifiable_energylatencyerror_benchmark_comparing_cosmicweb_selforganization_with_biological_neural_information_processing["Operational Criteria for Cosmic Computation: A Falsifiable Energy-Latency-Error Benchmark Comparing Cosmic-Web Self-Organization with Biological Neural Information Processing"]:::theoretical
     a_preregistered_multiscale_perturbational_test_of_integrated_information_theory_and_mechanistic_physicalism_across_neural_states["A Preregistered Multiscale Perturbational Test of Integrated Information Theory and Mechanistic Physicalism Across Neural States"]:::theoretical
+    analytical_bounds_on_one_is_in_the_artifact["Analytical Bounds on the Resonance Gap in the Saved Artifact"]:::theoretical
     landauerbekenstein_scaling_relations_in_neural_processing_and_black_hole_information_encoding["Landauer-Bekenstein Scaling Relations in Neural Processing and Black Hole Information Encoding"]:::theoretical
     a_falsifiable_test_of_anisotropic_filament_connectivity_statistics_in_the_cosmic_web_against_cdm_nbody_null_ensembles_using_graphtheoretic_degree_distributions_and_persistent_homol["A Falsifiable Test of Anisotropic Filament Connectivity Statistics in the Cosmic Web Against ΛCDM N-Body Null Ensembles Using Graph-Theoretic Degree Distributions and Persistent Homology of Galaxy Survey Catalogs"]:::theoretical
     formally_acknowledged_the_new_dossier_from_universe_knowledge["👏 Formally Acknowledged the new Dossier from Universe Knowledge (Adler-Curve Resolution of the Resonance-Gap Exponent)"]:::theoretical
@@ -499,6 +502,7 @@ graph TD
     cp_violation --- ckm_matrix_and_quark_flavor_mixing
     neutrinoless_double_beta_decay --- bayesian_evidence_analysis_neutrino_decay_hypothesis
     quantum_measurement_problem --- quantum_decoherence
+    general_relativity --- equivalence_principle_and_experimental_tests_of_universality_of_free_fall
     big_bang_nucleosynthesis --- inflationary_reheating_mechanisms
     primordial_gravitational_waves --- inflationary_cosmology
     general_relativity --- gravitational_time_dilation_and_the_shapiro_delay
@@ -775,6 +779,7 @@ graph TD
 - [Electroweak Theory of the Standard Model](level_1_fundamental_physics/electroweak_theory_of_the_standard_model.md) [VERIFIED]
 - [Empirical Falsification Priorities for Theoretical Physics Extensions](level_1_fundamental_physics/empirical_falsification_priorities_for_theoretical_physics.md) [THEORETICAL]
 - [Empirical Tests of Spacetime Discreteness and Entanglement-Geometry Duality](level_1_fundamental_physics/empirical_tests_of_spacetime_discreteness_and_entanglement_geometry_duality.md) [THEORETICAL]
+- [Equivalence Principle and Experimental Tests of Universality of Free Fall](level_1_fundamental_physics/equivalence_principle_and_experimental_tests_of_universality_of_free_fall.md) [VERIFIED]
 - [Experimental Advancements in Neutrino Decay Constraints](level_1_fundamental_physics/experimental_advancements_in_neutrino_decay_constraints.md) [VERIFIED]
 - [Experimental Collaboration Bounds on Neutrino Decay](level_1_fundamental_physics/experimental_collaboration_bounds_on_neutrino_decay.md) [VERIFIED]
 - [Experimental Schematics and Layouts for Neutrino Decay Detection](level_1_fundamental_physics/experimental_schematics_for_neutrino_decay_detection.md) [THEORETICAL]
@@ -1025,6 +1030,7 @@ graph TD
 - [Screening Mechanisms in Modified Gravity vs. Cosmic Acceleration](level_2_advanced_frameworks/screening_mechanisms_in_modified_gravity_vs_cosmic_acceleration.md) [THEORETICAL]
 - [Single-Field Inflation vs the Curvaton Scenario in Generating Primordial Perturbations](level_2_advanced_frameworks/singlefield_inflation_vs_the_curvaton_scenario_in_generating_primordial_perturbations.md) [THEORETICAL]
 - [Slow-Roll Inflation vs Matter-Bounce Cosmology in Explaining Primordial Perturbations](level_2_advanced_frameworks/slowroll_inflation_vs_matterbounce_cosmology_in_explaining_primordial_perturbations.md) [VERIFIED]
+- [Slow-Roll Inflation vs Non-Singular Ekpyrotic Contraction in Predicting Primordial Non-Gaussianity (f_NL) and Tensor-to-Scalar Ratio: Testability via CMB Bispectrum, B-Mode Polarization, and 21-cm Constraints](level_2_advanced_frameworks/slowroll_inflation_vs_nonsingular_ekpyrotic_contraction_in_predicting_primordial_nongaussianity_fnl_and_tensortoscalar_ratio_testability_via_cmb_bispectrum_bmode_polarization_and_2.md) [VERIFIED]
 - [Slow-Roll Inflation vs Pre-Big-Bang String Cosmology in Predicting the Primordial Tensor Spectrum and CMB B-Mode Signatures](level_2_advanced_frameworks/slowroll_inflation_vs_prebigbang_string_cosmology_in_predicting_the_primordial_tensor_spectrum_and_cmb_bmode_signatures.md) [VERIFIED]
 - [Slow-Roll Inflationary Tensor Modes vs Cosmic Superstring Networks in Explaining the Nanohertz Gravitational-Wave Background](level_2_advanced_frameworks/slowroll_inflationary_tensor_modes_vs_cosmic_superstring_networks_in_explaining_the_nanohertz_gravitationalwave_background.md) [VERIFIED]
 - [SMBHB Inspirals vs. Cosmic-String Networks as Sources of the PTA Nanohertz SGWB](level_2_advanced_frameworks/supermassive_black_hole_binary_inspirals_vs_cosmic_string_networks_in_sourcing_the_pulsartimingarray_nanohertz_gravitationalwave_background_spectrum.md) [VERIFIED]
@@ -1100,6 +1106,7 @@ graph TD
 - [A Preregistered Multiscale Perturbational Test of Integrated Information Theory and Mechanistic Physicalism Across Neural States](level_3_emergence_and_intelligence/a_preregistered_multiscale_perturbational_test_of_integrated_information_theory_and_mechanistic_physicalism_across_neural_states.md) [THEORETICAL]
 - [A Scale-Explicit Thermodynamic Cost Benchmark for Causal Information Processing in Neural Systems and Cosmic-Web Networks](level_3_emergence_and_intelligence/a_scaleexplicit_thermodynamic_cost_benchmark_for_causal_information_processing_in_neural_systems_and_cosmicweb_networks.md) [THEORETICAL]
 - [Algorithmic Complexity Limits of Hierarchical Structure Formation in Self-Organizing Cosmological Networks](level_3_emergence_and_intelligence/algorithmic_complexity_limits_of_hierarchical_structure_formation_in_selforganizing_cosmological_networks.md) [THEORETICAL]
+- [Analytical Bounds on the Resonance Gap in the Saved Artifact](level_3_emergence_and_intelligence/analytical_bounds_on_one_is_in_the_artifact.md) [THEORETICAL]
 - [Axiomatic Bridge Principles from Microphysical Causal Structure to Phenomenal Unity: A Falsifiable Test of Integrated Information Theory under Physicalist Closure](level_3_emergence_and_intelligence/axiomatic_bridge_principles_from_microphysical_causal_structure_to_phenomenal_unity_a_falsifiable_test_of_integrated_information_theory_under_physicalist_closure.md) [THEORETICAL]
 - [Causal Closure, Multiple Realizability, and the Explanatory Gap: An Axiomatic and Empirically Falsifiable Physicalist Framework for Consciousness](level_3_emergence_and_intelligence/causal_closure_multiple_realizability_and_the_explanatory_gap_an_axiomatic_and_empirically_falsifiable_physicalist_framework_for_consciousness.md) [THEORETICAL]
 - [Causal-Intervention Tests of Integrated Information and Macro-Level Explanatory Autonomy in Neural Systems](level_3_emergence_and_intelligence/causalintervention_tests_of_integrated_information_and_macrolevel_explanatory_autonomy_in_neural_systems.md) [THEORETICAL]
