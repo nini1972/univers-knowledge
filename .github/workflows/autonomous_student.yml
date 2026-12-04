@@ -2,8 +2,8 @@ name: Autonomous Student Workflow
 
 on:
   schedule:
-    # Runs every day at midnight (UTC)
-    - cron: '0 0 * * *'
+    # Runs every day at 00:13 UTC (off-peak minute; staggered before World A/B and Prime Frontier)
+    - cron: '13 0 * * *'
   workflow_dispatch: # Allows manual trigger from the GitHub Actions UI
 
 jobs:
