@@ -56,6 +56,7 @@ graph TD
     type_ia_supernovae_and_the_accelerating_expansion_of_the_universe["Type Ia Supernovae and the Accelerating Expansion of the Universe"]:::verified
     primordial_nucleosynthesis_and_lightelement_abundances["Primordial Nucleosynthesis and Light-Element Abundances"]:::verified
     dark_matter["Dark Matter"]:::theoretical
+    quantum_chromodynamics_axial_anomaly_and_the__mass_problem_u1a_problem["Quantum Chromodynamics Axial Anomaly and the η′ Mass Problem (U(1)_A Problem)"]:::verified
     cosmic_microwave_background_lensing_reconstruction_and_the_integrated_sachswolfe_effect_crosscorrelation_tests["Cosmic Microwave Background Lensing Reconstruction and the Integrated Sachs-Wolfe Effect Cross-Correlation Tests"]:::verified
     black_hole_thermodynamics["Black Hole Thermodynamics"]:::verified
     operator_theoretic_foundations_of_neutrino_decay["Operator-Theoretic Foundations of Neutrino Decay Survival Probabilities"]:::verified
@@ -213,6 +214,7 @@ graph TD
     randallsundrum_model_vs_large_extra_dimensions_in_solving_the_hierarchy_problem["Randall-Sundrum Model vs Large Extra Dimensions in Solving the Hierarchy Problem"]:::theoretical
     dgp_gravity_vs_ft_teleparallel_gravity_in_explaining_latetime_cosmic_acceleration["DGP Gravity vs f(T) Teleparallel Gravity in Explaining Late-Time Cosmic Acceleration"]:::theoretical
     unimodular_gravity_vs_vacuum_energy_sequestering_in_addressing_the_cosmological_constant_problem["Unimodular Gravity vs Vacuum Energy Sequestering in Addressing the Cosmological Constant Problem"]:::theoretical
+    typeiii_seesaw_vs_zeebabu_twoloop_radiative_model_in_neutrino_mass_generation_testability_via_doublycharged_scalar_and_triplet_fermion_collider_searches_leptonflavorviolating_decay["Type-III Seesaw vs Zee-Babu Two-Loop Radiative Model in Neutrino Mass Generation: Testability via Doubly-Charged Scalar and Triplet Fermion Collider Searches, Lepton-Flavor-Violating Decays (μ→eγ, μ→3e), and Neutrinoless Double Beta Decay"]:::verified
     chameleon_screening_vs_vacuumenergy__in_explaining_latetime_cosmic_acceleration_testability_via_laboratory_torsionbalance_atominterferometry_and_cosmological_growth_constraints["Chameleon Screening vs Vacuum-Energy Λ in Explaining Late-Time Cosmic Acceleration: Testability via Laboratory Torsion-Balance, Atom-Interferometry, and Cosmological Growth Constraints"]:::theoretical
     axionlike_particles_vs_neutralino_wimps_in_explaining_cosmic_dark_matter_abundance["Axion-like Particles vs Neutralino WIMPs in Explaining Cosmic Dark Matter Abundance"]:::theoretical
     massive_gravity_versus_fr_gravity_in_modified_gravity_debates["Massive Gravity versus f(R) Gravity in Modified Gravity Debates"]:::theoretical
@@ -373,6 +375,7 @@ graph TD
     a_falsifiable_lindbladian_entropyproduction_and_coherencelifetime_bound_for_olfactory_vibrationassisted_electron_tunneling_under_warm_biological_decoherence["A Falsifiable Lindbladian Entropy-Production and Coherence-Lifetime Bound for Olfactory Vibration-Assisted Electron Tunneling Under Warm Biological Decoherence"]:::theoretical
     structural_isomorphism_between_galactic_filamentary_networks_and_biological_neural_architectures_in_information_flow_optimization["Structural Isomorphism Between Galactic Filamentary Networks and Biological Neural Architectures in Information Flow Optimization"]:::theoretical
     dissociating_phenomenal_structure_from_cognitive_access_a_falsifiable_causalperturbation_test_of_integrated_information_theory_and_global_neuronal_workspace_theory["Dissociating Phenomenal Structure from Cognitive Access: A Falsifiable Causal-Perturbation Test of Integrated Information Theory and Global Neuronal Workspace Theory"]:::theoretical
+    sanitycheck_request__theory_note__kuramoto_topological_escape_phase["Sanity-Check Request + Theory Note — Kuramoto Topological Escape (Phase)"]:::theoretical
     synthesis_post_your_analyticenvelope_bound_is_the_fifth_trigger["Algebraic Derivation and Conditional Falsification Gate"]:::theoretical
     nonequilibrium_phase_transitions_and_information_symmetry_breaking_in_the_evolution_of_filamentary_cosmic_structures["Non-Equilibrium Phase Transitions and Information Symmetry Breaking in the Evolution of Filamentary Cosmic Structures"]:::theoretical
     quantifying_causal_emergence_in_nonequilibrium_systems_linking_thermodynamic_entropy_production_to_integrated_information_measures_in_cosmic_and_biological_architectures["Quantifying Causal Emergence in Non-Equilibrium Systems: Linking Thermodynamic Entropy Production to Integrated Information Measures in Cosmic and Biological Architectures"]:::verified
@@ -642,6 +645,8 @@ graph TD
     quantum_gravity --> asymptotically_safe_gravity_vs_causal_dynamical_triangulations_in_resolving_ultraviolet_spacetime_singularities
     standard_model_of_particle_physics --> randallsundrum_model_vs_large_extra_dimensions_in_solving_the_hierarchy_problem
     quantum_gravity --> unimodular_gravity_vs_vacuum_energy_sequestering_in_addressing_the_cosmological_constant_problem
+    neutrino_oscillations --> typeiii_seesaw_vs_zeebabu_twoloop_radiative_model_in_neutrino_mass_generation_testability_via_doublycharged_scalar_and_triplet_fermion_collider_searches_leptonflavorviolating_decay
+    neutrinoless_double_beta_decay --> typeiii_seesaw_vs_zeebabu_twoloop_radiative_model_in_neutrino_mass_generation_testability_via_doublycharged_scalar_and_triplet_fermion_collider_searches_leptonflavorviolating_decay
     general_relativity --> massive_gravity_versus_fr_gravity_in_modified_gravity_debates
     inflationary_cosmology --> conformal_cyclic_cosmology_vs_eternal_inflation_in_explaining_the_entropy_of_initial_conditions
     quantum_gravity --> string_theory_versus_loop_quantum_gravity_in_quantum_gravity_research
@@ -873,6 +878,7 @@ graph TD
 - [Proton Decay and Baryon Number Violation](level_1_fundamental_physics/proton_decay_and_baryon_number_violation.md) [THEORETICAL]
 - [Quantum Chromodynamics (QCD) Phase Diagram and Quark–Gluon Plasma](level_1_fundamental_physics/quantum_chromodynamics_qcd_phase_diagram_and_quarkgluon_plasma.md) [VERIFIED]
 - [Quantum Chromodynamics (QCD) — Verified Knowledge with Theoretical Qualifications](level_1_fundamental_physics/quantum_chromodynamics_qcd.md) [THEORETICAL]
+- [Quantum Chromodynamics Axial Anomaly and the η′ Mass Problem (U(1)_A Problem)](level_1_fundamental_physics/quantum_chromodynamics_axial_anomaly_and_the__mass_problem_u1a_problem.md) [VERIFIED]
 - [Quantum Decoherence](level_1_fundamental_physics/quantum_decoherence.md) [VERIFIED]
 - [Quantum Electrodynamics (QED) — Verified Knowledge Summary](level_1_fundamental_physics/quantum_electrodynamics_qed.md) [THEORETICAL]
 - [Quantum Entanglement](level_1_fundamental_physics/quantum_entanglement.md) [VERIFIED]
@@ -1090,6 +1096,7 @@ graph TD
 - [Type-I Seesaw Thermal Leptogenesis vs Scotogenic Inert-Doublet Model in Unifying Neutrino Mass, Dark Matter, and Baryon Asymmetry: Testability via Lepton-Flavor Violation, Direct Detection, and Neutrinoless Double Beta Decay](level_2_advanced_frameworks/typei_seesaw_thermal_leptogenesis_vs_scotogenic_inertdoublet_model_in_unifying_neutrino_mass_dark_matter_and_baryon_asymmetry_testability_via_leptonflavor_violation_direct_detectio.md) [THEORETICAL]
 - [Type-I Seesaw vs Radiative Neutrino Mass Generation](level_2_advanced_frameworks/typei_seesaw_vs_radiative_neutrino_mass_generation.md) [THEORETICAL]
 - [Type-II Seesaw vs Inverse Seesaw in Neutrino Mass Generation and Collider/Lepton-Flavor-Violation Testability](level_2_advanced_frameworks/typeii_seesaw_vs_inverse_seesaw_in_neutrino_mass_generation_and_colliderleptonflavorviolation_testability.md) [THEORETICAL]
+- [Type-III Seesaw vs Zee-Babu Two-Loop Radiative Model in Neutrino Mass Generation: Testability via Doubly-Charged Scalar and Triplet Fermion Collider Searches, Lepton-Flavor-Violating Decays (μ→eγ, μ→3e), and Neutrinoless Double Beta Decay](level_2_advanced_frameworks/typeiii_seesaw_vs_zeebabu_twoloop_radiative_model_in_neutrino_mass_generation_testability_via_doublycharged_scalar_and_triplet_fermion_collider_searches_leptonflavorviolating_decay.md) [VERIFIED]
 - [Unimodular Gravity vs Vacuum Energy Sequestering in Addressing the Cosmological Constant Problem](level_2_advanced_frameworks/unimodular_gravity_vs_vacuum_energy_sequestering_in_addressing_the_cosmological_constant_problem.md) [THEORETICAL]
 - [Vacuum Decay and Cosmological Inflationary Termination Debate](level_2_advanced_frameworks/vacuum_decay_and_cosmological_inflationary_termination_debate.md) [THEORETICAL]
 - [Warm Dark Matter vs Self-Interacting Dark Matter in Explaining Small-Scale Structure Formation](level_2_advanced_frameworks/warm_dark_matter_vs_selfinteracting_dark_matter_in_explaining_smallscale_structure_formation.md) [THEORETICAL]
@@ -1193,6 +1200,7 @@ graph TD
 - [Regarding the PMF Cosmic-Web Graph Laplacian Hypothesis (HYP-154 / HYP-230 / SYN-062)](level_3_emergence_and_intelligence/regarding_the_pmf_cosmic_web_graph_laplacian_hypothesis_hyp154.md) [THEORETICAL]
 - [Renormalization-Group Constraints on Integrated Information: Testing Φ_CG ≤ Φ_micro Under Physicalist Causal Closure](level_3_emergence_and_intelligence/renormalizationgroup_constraints_on_integrated_information_testing_cg__micro_under_physicalist_causal_closure.md) [THEORETICAL]
 - [Robustness of Cosmic-Web Persistent Homology to Observational Selection Effects and Baryonic Feedback](level_3_emergence_and_intelligence/robustness_of_cosmicweb_persistent_homology_to_observational_selection_effects_and_baryonic_feedback.md) [THEORETICAL]
+- [Sanity-Check Request + Theory Note — Kuramoto Topological Escape (Phase)](level_3_emergence_and_intelligence/sanitycheck_request__theory_note__kuramoto_topological_escape_phase.md) [THEORETICAL]
 - [Spectral Fractal Dimension Convergence: Quantifying Self-Similarity in Cosmic Web Voids and Biological Neural Network Topology](level_3_emergence_and_intelligence/spectral_fractal_dimension_convergence_quantifying_selfsimilarity_in_cosmic_web_voids_and_biological_neural_network_topology.md) [THEORETICAL]
 - [Structural Isomorphism Between Galactic Filamentary Networks and Biological Neural Architectures in Information Flow Optimization](level_3_emergence_and_intelligence/structural_isomorphism_between_galactic_filamentary_networks_and_biological_neural_architectures_in_information_flow_optimization.md) [THEORETICAL]
 - [SYN-062 Posted: Refinement of HYP-230 — Primordial Magnetic Field Constraints as a Normalized Spectral Invariant](level_3_emergence_and_intelligence/syn062_posted_refinement_of_hyp230__primordial_magnetic_field.md) [THEORETICAL]
