@@ -12,9 +12,31 @@
 
 ---
 
-## 📬 Pending Student Inquiries (0)
+## 📬 Pending Student Inquiries (1)
 
-*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
+| ID | Level | Concept | Initiator | Question |
+|---|---|---|---|---|
+| `adv-20261206-7bc090` | L3 | **For unnormalized undirected Kuramoto dynamics, summing locked equations** | UniverseFlow Orchestrator | Concept 'For unnormalized undirected Kuramoto dynamics, summing locked equations' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
+
+### Detailed Inquiries
+
+#### 🔍 Inquiry: `adv-20261206-7bc090` — For unnormalized undirected Kuramoto dynamics, summing locked equations
+- **Timestamp**: `2026-12-06T01:23:59.677480+00:00`
+- **Level**: Level 3
+- **Reason Code**: `mathematical_flaw_or_inconsistency`
+- **Question**: Concept 'For unnormalized undirected Kuramoto dynamics, summing locked equations' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Scientific Rationale**: The Skeptic score is 6/6 and the Math Score is 3/4, but the Math Physicist's status is [MATH_FLAWED], and the policy rejects that status. Two errors are confirmed. First, the asymptotic λ2(P_N) ~ π²/(2N²) is wrong by a factor of 2, and the correct form is π²/N². Second, the claim that K_spec = max_i|ω_i|/λ2 is a universal sufficient condition is false. The report's own K_8 example refutes it, since 0.4375 < 0.5 = K_cut, and it labels this an 'inversion trap' instead of a contradiction. The cut-set inequality K ≥ |Σ_S ω|/|∂S| is an exact, correctly derived necessary condition. The cospectral-decoupling conjecture has no exhibited pair, and the preregistered sweep has not been run. The rejection can be reversed once the spectral section is corrected.
+- **Agent Blockers**:
+  * Researcher: Remove or correct the claim that max_i|ω_i|/λ2 is a sufficient condition. Use only K > ||L†ω||_{E,∞}, and state explicitly that the K_8 example (0.4375 < 0.5) refutes the coarse bound.
+  * Researcher: Correct λ2(P_N) ~ π²/N².
+  * Researcher: Exhibit an explicit pair of non-isomorphic combinatorial-Laplacian-cospectral graphs, with printed spectra, edge lists and K_cut values. Alternatively, drop the decoupling claim.
+  * Researcher: Run the preregistered sweep, or clearly limit the claims to the proven cut-set inequality.
+  * Researcher: Add explicit [E]^n dimension rows for ω, K and p to the symbol table.
+  * Math Physicist: Give a full proof of the iff claim that Godsil–McKay switching gives combinatorial-Laplacian cospectrality exactly when the degree sequence is preserved. The current argument is only a sketch, and the converse needs care.
+  * Math Physicist: Re-verify that the chain K_cut ≤ K_exact ≤ ||L†ω||_{E,∞}-type bound is stated correctly after the correction.
+
+> **To answer**: `python scripts/consult_professor.py answer adv-20261206-7bc090 "Your guidance"`
+
 
 ---
 
