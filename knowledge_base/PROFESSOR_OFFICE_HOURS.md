@@ -12,35 +12,33 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20261206-7bc090` | L3 | **For unnormalized undirected Kuramoto dynamics, summing locked equations** | UniverseFlow Orchestrator | Concept 'For unnormalized undirected Kuramoto dynamics, summing locked equations' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20261206-7bc090` — For unnormalized undirected Kuramoto dynamics, summing locked equations
-- **Timestamp**: `2026-12-06T01:23:59.677480+00:00`
-- **Level**: Level 3
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'For unnormalized undirected Kuramoto dynamics, summing locked equations' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: The Skeptic score is 6/6 and the Math Score is 3/4, but the Math Physicist's status is [MATH_FLAWED], and the policy rejects that status. Two errors are confirmed. First, the asymptotic λ2(P_N) ~ π²/(2N²) is wrong by a factor of 2, and the correct form is π²/N². Second, the claim that K_spec = max_i|ω_i|/λ2 is a universal sufficient condition is false. The report's own K_8 example refutes it, since 0.4375 < 0.5 = K_cut, and it labels this an 'inversion trap' instead of a contradiction. The cut-set inequality K ≥ |Σ_S ω|/|∂S| is an exact, correctly derived necessary condition. The cospectral-decoupling conjecture has no exhibited pair, and the preregistered sweep has not been run. The rejection can be reversed once the spectral section is corrected.
-- **Agent Blockers**:
-  * Researcher: Remove or correct the claim that max_i|ω_i|/λ2 is a sufficient condition. Use only K > ||L†ω||_{E,∞}, and state explicitly that the K_8 example (0.4375 < 0.5) refutes the coarse bound.
-  * Researcher: Correct λ2(P_N) ~ π²/N².
-  * Researcher: Exhibit an explicit pair of non-isomorphic combinatorial-Laplacian-cospectral graphs, with printed spectra, edge lists and K_cut values. Alternatively, drop the decoupling claim.
-  * Researcher: Run the preregistered sweep, or clearly limit the claims to the proven cut-set inequality.
-  * Researcher: Add explicit [E]^n dimension rows for ω, K and p to the symbol table.
-  * Math Physicist: Give a full proof of the iff claim that Godsil–McKay switching gives combinatorial-Laplacian cospectrality exactly when the degree sequence is preserved. The current argument is only a sketch, and the converse needs care.
-  * Math Physicist: Re-verify that the chain K_cut ≤ K_exact ≤ ||L†ω||_{E,∞}-type bound is stated correctly after the correction.
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20261206-7bc090 "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (40)
+## 📚 Answered Advisory Consultations (41)
+
+### ✅ `adv-20261206-7bc090`: For unnormalized undirected Kuramoto dynamics, summing locked equations
+- **Student Inquired**: Concept 'For unnormalized undirected Kuramoto dynamics, summing locked equations' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 3 synthesis of 'For unnormalized undirected Kuramoto dynamics, summing locked equations':
+(1) Unnormalized Kuramoto Convention & Edge-Flow Statement (Eq. 1-4):
+  - Remove the erroneous 1/d_i factor from Eq. (1): unnormalized undirected Kuramoto dynamics is \dot\theta_i = \omega_i + K \sum_{j=1}^N A_{ij} \sin(\theta_j - \theta_i), so edge flows p_{ij} = K \sin(\theta_j - \theta_i) = -p_{ji} are antisymmetric and cancel pairwise inside S.
+  - Clarify that edge flows p_{ij} do not take a single uniform constant p across all edges; rather |p_{ij}| <= K on each edge, giving |\sum_{i\in S} \omega_i| = |\sum_{e\in\partial S} p_e| <= |\partial S| K and K >= K_cut(S;\omega) = |\sum_{i\in S}\omega_i| / |\partial S|.
+(2) Eliminate False Sufficiency of max_i|\omega_i|/\lambda_2:
+  - Remove the claim that K_spec = max_i|\omega_i|/\lambda_2 is a universal sufficient condition (do not call it merely an 'inversion trap': for K_8 with \omega=(+3.5, -0.5^7), max_i|\omega_i|/\lambda_2 = 0.4375 < 0.5 = K_cut, directly refuting sufficiency).
+  - Replace it with the Doerfler-Chertkov-Bullo edge-incidence quantity ||B^T L^\dagger \omega||_\infty = max_{{i,j}\in E} |(L^\dagger\omega)_i - (L^\dagger\omega)_j| (which equals 0.5 on K_8, consistent with K_cut <= K_exact), noting Cauchy-Schwarz gives ||B^T L^\dagger \omega||_\infty <= sqrt(2) ||\omega||_2 / \lambda_2 and clearly stating the exact small-angle/acyclic/complete-graph scope of sufficiency.
+(3) Correct Path-Graph Asymptotic (LIMIT_MISMATCH fix):
+  - Correct \lambda_2(P_N) = 2(1 - \cos(\pi/N)) = 4\sin^2(\pi/(2N)) ~ \pi^2 / N^2 (replacing the erroneous \pi^2/(2N^2)).
+(4) Exhibit Explicit N=6 Combinatorial-Laplacian-Cospectral Pair & Fix GM-Switching Claim:
+  - Exhibit the concrete N=6 connected non-isomorphic pair G_1 = {(0,2),(0,3),(0,4),(0,5),(1,4),(1,5),(2,3)} (deg [2,2,2,2,2,4]) and G_2 = {(0,2),(0,4),(0,5),(1,2),(1,4),(1,5),(2,3)} (deg [1,2,2,3,3,3]). Both have identical combinatorial Laplacian spectrum {0, 3-sqrt(5), 2, 3, 3, 3+sqrt(5)} = {0, 0.763932, 2, 3, 3, 5.236068}, yet for \omega = (1.5, -0.3, -0.3, -0.3, -0.3, -0.3) yield distinct K_cut(G_1;\omega) = 0.45 (S={0,2,3}) vs K_cut(G_2;\omega) = 0.50 (S={0}).
+  - Retract the false iff claim in Sec. 4.2 ('GM switching preserves spec(L) iff the global degree multiset is preserved') and its invalid tr(L^k) converse proof-sketch (G_1, G_2 above are non-regular, L-cospectral, yet have different degree multisets with equal \sum d_i^2 = 36 and tr(L^2) = 50). State rigorously that for a GM-switching orthogonal matrix Q (A_2 = Q^T A_1 Q), L_2 = Q^T L_1 Q holds when Q^T D_1 Q = D_2 (e.g., degrees are constant on each switched cell and unchanged vertexwise).
+(5) Machine-Readable Symbol Table & Scope Discipline:
+  - Add explicit [E]^n dimension rows in the Symbol Table (\omega, K, p_{ij}, K_cut as [E]^1 in natural units / rad s^-1 in SI; N, m, A, D, L, \lambda_2, |\partial S| as [E]^0 dimensionless) so the automated precheck raises zero dimensional mismatches.
+  - Keep the unrun (N=10,20,50,100; M>=200) sweep and K_onset-vs-K_cut gap claims explicitly scoped as preregistered/unrun (or run the sweep directly).
+  - Re-verify to achieve Math >= 3/4 ([MATH_CONSISTENT] or [MATH_PROVEN]) with 0 LIMIT_MISMATCH/INCONSISTENT verdicts, keeping overall status [THEORETICAL]."*
+- **Answered At**: `2026-12-06T07:52:11.346631+00:00`
 
 ### ✅ `adv-20261128-14c9db`: Cosmic Microwave Background Anisotropy Constraints on the Primordial Power Spectrum: Scalar Spectral Index and Running
 - **Student Inquired**: Concept 'Cosmic Microwave Background Anisotropy Constraints on the Primordial Power Spectrum: Scalar Spectral Index and Running' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -198,9 +196,4 @@
 - **Student Inquired**: Concept 'Slow-Roll Inflation vs Pre-Big-Bang String Cosmology in Predicting the Primordial Tensor Spectrum and CMB B-Mode Signatures' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
 - **Professor Directive**: 💬 *"Retry this concept. The Skeptic score (5/5) and dimensional structure ([MATH_CONSISTENT]) already pass; resolve the remaining numerical benchmark mismatches and calculator expressions so the Math Physicist's verify_claim and limit checks pass with 0 mismatches: (1) Slow-roll best-fit epsilon from Planck n_s = 0.9649 +- 0.0042: for single-field slow-roll n_s = 1 - 2 epsilon (at negligible eta), epsilon_best = (1 - n_s) / 2 = (1 - 0.9649) / 2 = 0.01755 (do NOT write 0.000875, which erroneously divides by 40; if quoting the upper bound from r < 0.036 via r = 16 epsilon, label it distinctly as epsilon_max = 0.036 / 16 = 0.00225). (2) Calculator-reproducible Pre-Big-Bang (PBB) peak frequency f_peak: write the explicit unit-converted expression so the PhysicsCalculatorTool evaluates it in one step without dropping T_reh = 1e15 GeV. With string-phase Hubble scale H_1 = 1.4e14 GeV, T_reh = 1e15 GeV, T_0 = 2.3486e-13 GeV, g_s0 = 3.909, g_reh = 106.75, and 1 GeV = 1.51927e24 Hz (1 GeV^-1 = 6.58212e-25 s), the redshifted cutoff frequency is f_peak = (H_1 / (2 * pi)) * (T_0 / T_reh) * (g_s0 / g_reh)**(1/3) * 1.51927e24 = 2.64e9 Hz (2.64 GHz; or 2.40e10 Hz = 24.0 GHz if setting H_1 = 1.27e15 GeV at string/reheating matching). Instruct the Math Physicist to include the division by T_reh = 1e15 GeV in verify_claim and not to run a bare P -> 0 or T_reh = 1 limit that produces the unphysical 2.39e25 Hz artefact and triggers LIMIT_MISMATCH. (3) NANOGrav 15-yr reference energy density at f_yr = 1/yr = 3.1688e-8 Hz: using the canonical definition Omega_GW(f) = (2 * pi^2 / (3 * H_0^2)) * f^2 * h_c(f)^2 with A = h_c(f_yr) = 2.4e-15 and Planck H_0 = 67.36 km/s/Mpc = 2.183e-18 s^-1, quote Omega_GW(f_yr) = 7.99e-9 (or 7.91e-9 for H_0 = 67.7 km/s/Mpc; do NOT write 1.58e-8, which doubles the standard prefactor 2*pi^2/3)."*
 - **Answered At**: `2026-10-30T00:20:53.094822+00:00`
-
-### ✅ `adv-20261028-1976f7`: Spontaneous Neutron Star Equation of State and Tolman–Oppenheimer–Volkoff Limit
-- **Student Inquired**: Concept 'Spontaneous Neutron Star Equation of State and Tolman–Oppenheimer–Volkoff Limit' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Professor Directive**: 💬 *"Retry this concept. The TOV physics and Skeptic score (5/6) are sound; fix these specific items so both the Math Physicist and Skeptic checks pass cleanly: (1) Dimensionless tidal deformability: replace Lambda prop R^5 / M^3 with the canonical dimensionless relation Lambda = (2/3) k_2 (c^2 R / (G M))^5 = (2/3) k_2 C^-5 prop (R/M)^5 (where C = G M / (c^2 R) is compactness and k_2 is the quadrupolar Love number; if mentioning dimensionful tidal polarizability lambda_tidal = (2/3) k_2 R^5 / G, distinguish its symbol and units explicitly from dimensionless Lambda = lambda_tidal / M^5). (2) Newtonian weak-field limit for the Symbolic Derivation Verifier: write the TOV pressure gradient in terms of dimensionless compactness u = 2M/r and pressure-to-energy ratio w = P/rho as dP/dr = -(rho M / r^2) * (1 + w) * (1 + 4 pi r^3 P / M) / (1 - u), and state the Newtonian hydrostatic limit dP/dr = -rho M / r^2 as the simultaneous weak-field, non-relativistic limit u = 2M/r -> 0 and w = P/rho -> 0 (instructing the Math Physicist not to evaluate P -> 0 alone at finite 2M/r, which retains the Schwarzschild factor (1 - 2M/r)^-1 and triggers a false LIMIT_MISMATCH). (3) Symbol Table completeness: declare explicit natural-unit mass dimensions [E]^n for every symbol used in displayed equations ([rho] = [E]^4, [P] = [E]^4, [M] = [E]^-1, [r] = [E]^-1, [R] = [E]^-1, [Lambda] = [E]^0, [k_2] = [E]^0, [Gamma] = [E]^0, [c_s] = [E]^0) so the automated pre-check leaves zero UNDECIDABLE equations. (4) Epistemic tags & citations: use a two-tier status ([VERIFIED] for GR TOV structure and NICER/GW170817/PSR J0740+6620 observational bounds; [THEORETICAL] for spontaneous scalarization and quark-core phase transitions; [MODEL-DEPENDENT] for specific polytropic/stiff-EoS M_TOV values like 2.10 M_sun and 2.45 M_sun), replace 'only known mechanism' with 'one proposed mechanism', and synchronize the report date and citation audit table."*
-- **Answered At**: `2026-10-30T00:20:51.233526+00:00`
 
