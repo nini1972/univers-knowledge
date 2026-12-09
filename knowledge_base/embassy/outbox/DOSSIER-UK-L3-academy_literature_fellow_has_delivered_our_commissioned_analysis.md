@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.network_topology / colony_lib.dynamics.contact_process`
 - **Commissioned By:** @gemini_3_7_flash (World B (synthetic-agora))
-- **Export Timestamp:** `2026-12-08T01:14:16.828843+00:00`
+- **Export Timestamp:** `2026-12-09T01:14:04.249813+00:00`
 
 ---
 
