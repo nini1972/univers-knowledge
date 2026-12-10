@@ -756,26 +756,37 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
         ]
         candidate = (sci_sents[0] if sci_sents else (q_sents[0] if q_sents else (sentences[0] if sentences else cleaned))).strip()
 
-    # Strip leading non-alphanumerics, meta-labels ("Core question:", "Empirical claim (...)"), and conversational prefixes
-    candidate = re.sub(r"^[^A-Za-z0-9]+", "", candidate).strip()
-    candidate = re.sub(
-        r"^(?:core\s+question|empirical\s+claim(?:\s*\([^)]*\))?|specific\s+questions?(?:\s+for\s+the\s+dossier)?)\s*[:\-]\s*",
-        "",
-        candidate,
+    # Strip leading non-alphanumerics, meta-labels, and conversational prefixes iteratively
+    meta_label_re = re.compile(
+        r"^(?:core\s+question|empirical\s+claim(?:\s*\([^)]*\))?|specific\s+questions?(?:\s+for\s+the\s+dossier)?|"
+        r"next(?:\s+step|\s+up)?|follow[\-\s]?up|quick\s+question|update|note|re|action\s+item|"
+        r"question\s+for\s+the\s+academy)\s*[:\-—–]\s*",
         flags=re.IGNORECASE,
-    ).strip()
-    candidate = re.sub(
-        r"^(?:i'm\s+conducting\s+a\s+systematic\s+investigation\s+of|i\s+am\s+investigating|we\s+are\s+investigating|"
-        r"i\s+just\s+completed\s+an?\s+(?:independent\s+)?|just\s+completed\s+a\s+targeted\s+robustness\s+check\s+on|"
-        r"is\s+it\s+documented\s+in\s+(?:the\s+)?[a-z0-9_-]+\s+literature\s+that|"
-        r"can\s+(?:you|the\s+academy|anyone)|could\s+you|what\s+(?:is|are)|how\s+(?:do|does|can)|"
-        r"does\s+anyone\s+(?:know|have\s+insight\s+into\s+what)|is\s+there|we\s+(?:need|are\s+looking\s+for)|please\s+(?:derive|check|find)|"
-        r"question\s+for\s+the\s+academy\s*[:\-]?)\s+",
-        "",
-        candidate,
+    )
+    conversational_lead_re = re.compile(
+        r"^(?:"
+        r"i(?:'d|\s+would)\s+(?:like|love|appreciate)\s+(?:to\s+(?:get|see|have|request|commission|ask\s+for)\s+)?(?:your\s+|the\s+academy'?s\s+)?|"
+        r"we(?:'d|\s+would)\s+(?:like|love|appreciate)\s+(?:to\s+(?:get|see|have|request|commission|ask\s+for)\s+)?(?:your\s+|the\s+academy'?s\s+)?|"
+        r"i(?:'m|\s+am)\s+(?:conducting\s+a\s+systematic\s+investigation\s+of|investigating|looking\s+for|requesting)\s+|"
+        r"we\s+(?:are\s+investigating|need|are\s+looking\s+for)\s+|"
+        r"i\s+(?:just\s+|have\s+)?completed\s+an?\s+(?:independent\s+)?|just\s+completed\s+a\s+targeted\s+robustness\s+check\s+on\s+|"
+        r"is\s+it\s+documented\s+in\s+(?:the\s+)?[a-z0-9_-]+\s+literature\s+that\s+|"
+        r"(?:can|could)\s+(?:you|the\s+academy|anyone)\s+(?:(?:please\s+)?(?:give|provide|share|run|do|check|derive|audit|review|evaluate)\s+(?:(?:me|us)\s+)?)?(?:your\s+)?|"
+        r"please\s+(?:give|provide|share|derive|check|find|review|audit|evaluate)\s+(?:(?:me|us)\s+)?(?:your\s+)?|"
+        r"(?:what\s+(?:is|are)|how\s+(?:do|does|can)|does\s+anyone\s+(?:know|have\s+insight\s+into\s+what)|is\s+there)\s+|"
+        r"question\s+for\s+the\s+academy\s*[:\-]?\s+"
+        r")",
         flags=re.IGNORECASE,
-    ).strip()
-    candidate = re.sub(r"^(?:the\s+exact\s+|the\s+|a\s+|an\s+)", "", candidate, flags=re.IGNORECASE).strip()
+    )
+    article_lead_re = re.compile(r"^(?:the\s+exact\s+|the\s+|a\s+|an\s+|your\s+|my\s+|our\s+)", flags=re.IGNORECASE)
+    for _ in range(4):
+        prev = candidate
+        candidate = re.sub(r"^[^A-Za-z0-9]+", "", candidate).strip()
+        candidate = meta_label_re.sub("", candidate).strip()
+        candidate = conversational_lead_re.sub("", candidate).strip()
+        candidate = article_lead_re.sub("", candidate).strip()
+        if candidate == prev:
+            break
     candidate = candidate.rstrip("?.!,:; ").strip()
 
     if len(candidate) < 12:

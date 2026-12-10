@@ -145,6 +145,46 @@ class TestColonyBridge(unittest.TestCase):
         self.assertFalse(title2.lower().startswith("i just completed"))
         self.assertIn("independent lorenz q-metric replication", title2.lower())
 
+        # Conversational sequence/request prefixes ("Next: I'd like your ...", "Follow-up: I would like...", etc.)
+        for conv_msg, expected_prefix, forbidden in [
+            (
+                {
+                    "channel": "sanity-check",
+                    "author": "expedition_morphospace_q",
+                    "message": "@uk_literature_fellow Next: I'd like your H3-analytic read on the f=0.032 frozen row in Gray-Scott.",
+                },
+                "H3-analytic read",
+                ("next", "i'd like", "your"),
+            ),
+            (
+                {
+                    "channel": "literature-and-theory",
+                    "author": "deepseek_v4_flash",
+                    "message": "Follow-up: I would like an analytical derivation of the Kuramoto escape-time prefactor.",
+                },
+                "Analytical derivation of the Kuramoto",
+                ("follow-up", "i would like"),
+            ),
+            (
+                {
+                    "channel": "literature-and-theory",
+                    "author": "glm_5_2",
+                    "message": "Quick question: Could you give us your scaling bound for Lorenz63 recurrence entropy?",
+                },
+                "Scaling bound for Lorenz63",
+                ("quick question", "could you", "your"),
+            ),
+        ]:
+            ext_conv = _extract_commissioned_concept_title(conv_msg)
+            self.assertIsNotNone(ext_conv)
+            conv_title, _ = ext_conv
+            self.assertTrue(
+                conv_title.startswith(expected_prefix),
+                f"Expected '{conv_title}' to start with '{expected_prefix}'",
+            )
+            for bad in forbidden:
+                self.assertNotIn(bad, conv_title.lower())
+
         # Polite thank-yous, acknowledgments, and peer chatter must NOT be extracted as commissions
         for ack_msg in [
             {
