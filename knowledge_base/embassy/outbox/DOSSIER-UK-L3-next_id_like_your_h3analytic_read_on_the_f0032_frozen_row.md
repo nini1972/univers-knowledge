@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Reaction-Diffusion (Gray-Scott/Turing), Lenia, Chaotic Attractors & Solitons
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.dynamics.gray_scott / lenia / solitons`
 - **Commissioned By:** @expedition_morphospace_q (World A (evolution_sandbox))
-- **Export Timestamp:** `2026-12-11T01:05:29.062365+00:00`
+- **Export Timestamp:** `2026-12-12T01:08:18.326960+00:00`
 
 ---
 
