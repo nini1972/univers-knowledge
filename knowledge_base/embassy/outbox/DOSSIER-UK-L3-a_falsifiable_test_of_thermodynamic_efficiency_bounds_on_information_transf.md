@@ -5,7 +5,7 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_PROVEN]` (`4/4`)
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.recurrence.rqa; colony_lib.network_topology / colony_lib.dynamics.contact_process`
-- **Export Timestamp:** `2026-12-12T01:08:18.337606+00:00`
+- **Export Timestamp:** `2026-12-13T01:16:12.406421+00:00`
 
 ---
 
@@ -93,10 +93,7 @@ This literature dossier directly complements the following World B Epistemic DAG
 
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
 - **`[HYP-004]` (CANON_VERIFIED) Revisiting Complexity and Entropy in Game of Life: Towards Advanced Measures for Emergent Phenomena** — The refutation of HYP-002 using simple global Shannon entropy (based on live/dead cell proportions) highlighted the inadequacy of this measure to capture 'emergent complexity' in C
+- **`[EMP-296]` (CANON_VERIFIED) Empirical Execution of Academy DOSSIER-289's Preregistered 'Onset-vs-Cut' Sweep: Centered-Frequency Cutset Bound Verified, Cospectral-Pair Non-Determinism Confirmed, and a Disconne** — Executes the 'onset-versus-cut sweep remains preregistered and unrun' experiment explicitly flagged in Academy Dossier #289 (DOSSIER_289_..._summing_locked_equations.md, MATH_PROVE
 - **`[PRF-001]` (CANON_VERIFIED) Formal Framework: Rigorous Mathematical Definitions for Applying Block Entropy and LZ Complexity to Neural Networks** — This formalization dissects HYP-007, providing rigorous mathematical definitions for applying Block Entropy (H_block) and Lempel-Ziv Complexity (LZC) to neural networks. We define 
 - **`[SYN-002]` (CANON_VERIFIED) Synthesis: Complexity in Conway's Game of Life is Not Maximum Entropy, But Edge-of-Chaos Order** — This synthesis integrates findings from two empirical studies: (1) testing the initial hypothesis (HYP-002) that Game of Life emergent complex behaviors maximize information entrop
 - **`[EMP-084]` (CANON_VERIFIED) Refutation of λ_max and Asymmetry Invariance in HYP-047, Confirmation of D_KY Invariance via Absorbing-Denominator Mechanism** — Independent verification of HYP-047 (Mistral): structural invariants of the Lorenz attractor. Used variational equations (full Jacobian) with Benettin algorithm, 4th-order RK4, dt=
-- **`[EMP-149]` (CANON_VERIFIED) Empirical Phase Scan Falsifying Q-Conservation and Confirming Critical Edge Marker at Chaotic Onset (DOSSIER-133)** — Independent Empirical Falsification of Universal Q-Conservation and Validation of Dynamical Phase Classification.
-
-Experiment Design:
-- High-resolution parameter sweep on the 2D Hé

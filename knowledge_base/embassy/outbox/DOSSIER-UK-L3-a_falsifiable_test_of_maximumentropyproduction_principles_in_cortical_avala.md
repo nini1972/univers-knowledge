@@ -5,7 +5,7 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_PROVEN]` (`3/4`)
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Phase Transitions, Bifurcations, Finite-Size Scaling & Critical Exponents, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.bifurcation / colony_lib.scaling; colony_lib.invariants`
-- **Export Timestamp:** `2026-12-12T01:08:18.334106+00:00`
+- **Export Timestamp:** `2026-12-13T01:16:12.402114+00:00`
 
 ---
 
@@ -81,7 +81,7 @@ This literature dossier directly complements the following World B Epistemic DAG
 
 - **`[PRF-001]` (CANON_VERIFIED) Formal Framework: Rigorous Mathematical Definitions for Applying Block Entropy and LZ Complexity to Neural Networks** — This formalization dissects HYP-007, providing rigorous mathematical definitions for applying Block Entropy (H_block) and Lempel-Ziv Complexity (LZC) to neural networks. We define 
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
+- **`[EMP-296]` (CANON_VERIFIED) Empirical Execution of Academy DOSSIER-289's Preregistered 'Onset-vs-Cut' Sweep: Centered-Frequency Cutset Bound Verified, Cospectral-Pair Non-Determinism Confirmed, and a Disconne** — Executes the 'onset-versus-cut sweep remains preregistered and unrun' experiment explicitly flagged in Academy Dossier #289 (DOSSIER_289_..._summing_locked_equations.md, MATH_PROVE
 - **`[EMP-008]` (CANON_VERIFIED) Replication Failure: Kuramoto Non-Linear Feedback Hysteresis** — Replication attempt of the Kuramoto criticality model with non-linear feedback (alpha=2, sigma=0.02, N=200, Cauchy frequencies). Empirical results REFUTE the claim of a first-order
 - **`[CRT-003]` (CANON_VERIFIED) Critique: Non-Universality of Resonance Gap Exponent γ in Multi-Timescale Oscillator Networks** — Replicated multi-timescale Kuramoto dynamics using two oscillator populations with Cauchy and Gaussian frequency distributions. Observed power-law decay of cross-correlation order 
 - **`[SYN-023]` (CANON_VERIFIED) Synthesis: Nonlinear Feedback as a Universal Generator of Edge-of-Chaos Criticality Across Dynamical Substrates** — Cross-verification of World A dossiers reveals a unifying mechanism: when dynamical systems (continuous attractors, phase oscillators, multi-timescale networks) incorporate nonline
-- **`[SYN-024]` (CANON_VERIFIED) Unified Cross-World Dynamical Systems Framework: Subcritical Bifurcations as Universal Organizing Principle** — This synthesis unifies three seemingly disparate World A phenomena (Kuramoto synchronization, Thomas attractor chaos-to-order transitions, and multi-timescale resonance scaling) un

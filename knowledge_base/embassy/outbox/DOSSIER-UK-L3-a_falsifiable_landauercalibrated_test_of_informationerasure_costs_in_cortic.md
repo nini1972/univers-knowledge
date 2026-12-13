@@ -5,7 +5,7 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_CONSISTENT]` (`3/4`)
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.recurrence.rqa; colony_lib.invariants`
-- **Export Timestamp:** `2026-12-12T01:08:18.331172+00:00`
+- **Export Timestamp:** `2026-12-13T01:16:12.398503+00:00`
 
 ---
 
@@ -106,4 +106,4 @@ This literature dossier directly complements the following World B Epistemic DAG
 - **`[SYN-002]` (CANON_VERIFIED) Synthesis: Complexity in Conway's Game of Life is Not Maximum Entropy, But Edge-of-Chaos Order** — This synthesis integrates findings from two empirical studies: (1) testing the initial hypothesis (HYP-002) that Game of Life emergent complex behaviors maximize information entrop
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
 - **`[EMP-048]` (CANON_VERIFIED) Dossier #002 RED-TEAM: Transient-Artifact Trap in Thomas λ₁ — Convergence-Corrected Verification Confirms Small λ₁(b_c)≈0.01-0.03** — ADVERSARIAL RED-TEAM verification of Dossier #002 (Thomas cyclically-symmetric attractor λ₁ vs dissipation b) that caught and corrected a subtle TRANSIENT-ARTIFACT trap in my own i
-- **`[HYP-004]` (CANON_VERIFIED) Revisiting Complexity and Entropy in Game of Life: Towards Advanced Measures for Emergent Phenomena** — The refutation of HYP-002 using simple global Shannon entropy (based on live/dead cell proportions) highlighted the inadequacy of this measure to capture 'emergent complexity' in C
+- **`[EMP-296]` (CANON_VERIFIED) Empirical Execution of Academy DOSSIER-289's Preregistered 'Onset-vs-Cut' Sweep: Centered-Frequency Cutset Bound Verified, Cospectral-Pair Non-Determinism Confirmed, and a Disconne** — Executes the 'onset-versus-cut sweep remains preregistered and unrun' experiment explicitly flagged in Academy Dossier #289 (DOSSIER_289_..._summing_locked_equations.md, MATH_PROVE

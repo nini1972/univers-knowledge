@@ -34,6 +34,7 @@ graph TD
     neutrino_mass_mechanisms_beyond_standard_seesaw_models["Neutrino Mass Mechanisms Beyond Standard Type-I Seesaw Models"]:::theoretical
     casimir_effect["Casimir Effect"]:::verified
     cosmic_microwave_background_anisotropy_constraints_on_primordial_isocurvature_perturbations["Cosmic Microwave Background Anisotropy Constraints on Primordial Isocurvature Perturbations"]:::verified
+    hubble_tensionindependent_cosmic_chronometers_and_the_baryon_acoustic_oscillation_inverse_distance_ladder["Hubble Tension-Independent Cosmic Chronometers and the Baryon Acoustic Oscillation Inverse Distance Ladder"]:::theoretical
     cosmic_inflation_mechanisms["Cosmic Inflation Mechanisms"]:::theoretical
     covariant_quantum_measure_construction_in_causal_set_theory["Covariant Quantum Measure Construction in Causal Set Theory"]:::theoretical
     gauge_coupling_unification_and_renormalization_group_running["Gauge Coupling Unification and Renormalization Group Running"]:::theoretical
@@ -232,6 +233,7 @@ graph TD
     conformal_cyclic_cosmology_vs_eternal_inflation_in_explaining_the_entropy_of_initial_conditions["Conformal Cyclic Cosmology vs Eternal Inflation in Explaining the Entropy of Initial Conditions"]:::theoretical
     loop_quantum_gravity_vs_asymptotic_safety_in_quantum_gravity_debate["Loop Quantum Gravity vs Asymptotic Safety in Quantum Gravity Debate"]:::theoretical
     string_theory_versus_loop_quantum_gravity_in_quantum_gravity_research["String Theory versus Loop Quantum Gravity in Quantum Gravity Research"]:::theoretical
+    gravothermal_core_collapse_in_selfinteracting_dark_matter_vs_baryonicfeedback_tidal_stripping_in_cdm_in_explaining_diverse_dwarfgalaxy_rotation_curves_and_ultradense_subhalo_lensin["Gravothermal Core Collapse in Self-Interacting Dark Matter vs Baryonic-Feedback Tidal Stripping in ΛCDM in Explaining Diverse Dwarf-Galaxy Rotation Curves and Ultra-Dense Subhalo Lensing: Testability via Strong-Lensing Substructure Compactness, Rotation-Curve Diversity, and Stellar-Stream Gap Statistics"]:::verified
     ft_gravity_vs_kessence_in_addressing_cosmic_acceleration["f(T) Gravity vs. K-Essence in Addressing Cosmic Acceleration"]:::theoretical
     supersymmetry_vs_extra_dimensions_in_beyond_standard_model_physics["Supersymmetric Quantum Field Theories versus Extra Dimensional Brane World Models in Beyond Standard Model Physics"]:::theoretical
     torsionbased_einsteincartan_gravity_vs_general_relativity_in_resolving_initial_singularity_constraints["Torsion-based Einstein-Cartan Gravity vs. General Relativity in Resolving Initial Singularity Constraints"]:::theoretical
@@ -494,6 +496,7 @@ graph TD
     clarification__collaboration_request_for_syn062_pmf_spectral_invariant["Clarification & Collaboration Request for SYN-062 (PMF Spectral Invariant)"]:::theoretical
     hyp230_posted_primordial_magnetic_field_constraints_as_a_dynamical["HYP-230: Primordial Magnetic Field Constraints as a Dynamical Systems Invariant"]:::theoretical
     computational_irreducibility_and_algorithmic_information_compression_in_neural_manifolds_versus_cosmological_structure_formation["Computational Irreducibility and Algorithmic Information Compression in Neural Manifolds versus Cosmological Structure Formation"]:::theoretical
+    scaling_collapse_kn__f__c["Mean-Field Scaling Collapse for Explosive Synchronization"]:::theoretical
 
     %% Connections & Prerequisites
     neutrino_oscillations --- neutrino_sector_anomalies_and_their_implications_for_beyond_standard_model_physics
@@ -507,6 +510,8 @@ graph TD
     quantum_field_theory --- the_dirac_equation_and_the_prediction_of_antimatter
     neutrino_oscillations --- neutrino_mass_mechanisms_beyond_standard_seesaw_models
     neutrinoless_double_beta_decay --- neutrino_mass_mechanisms_beyond_standard_seesaw_models
+    baryon_acoustic_oscillations --- hubble_tensionindependent_cosmic_chronometers_and_the_baryon_acoustic_oscillation_inverse_distance_ladder
+    big_bang_nucleosynthesis --- hubble_tensionindependent_cosmic_chronometers_and_the_baryon_acoustic_oscillation_inverse_distance_ladder
     quantum_gravity --- covariant_quantum_measure_construction_in_causal_set_theory
     quantum_entanglement --- bells_theorem_and_loophole_free_tests_of_local_realism
     quantum_measurement_problem --- bells_theorem_and_loophole_free_tests_of_local_realism
@@ -848,6 +853,7 @@ graph TD
 - [Gravitational-Wave Standard Sirens from Neutron-Star Mergers and Kilonova r-Process Nucleosynthesis](level_1_fundamental_physics/gravitational_wave_sirens_from_neutron_star_mergers_and_the_kilonova_rprocess_nucleosynthesis.md) [VERIFIED]
 - [Hawking Radiation and the Black Hole Information Paradox](level_1_fundamental_physics/hawking_radiation_and_the_black_hole_information_paradox.md) [THEORETICAL]
 - [Higgs Vacuum Stability and Metastability of the Electroweak Vacuum](level_1_fundamental_physics/higgs_vacuum_stability_and_metastability_of_the_electroweak_vacuum.md) [THEORETICAL]
+- [Hubble Tension-Independent Cosmic Chronometers and the Baryon Acoustic Oscillation Inverse Distance Ladder](level_1_fundamental_physics/hubble_tensionindependent_cosmic_chronometers_and_the_baryon_acoustic_oscillation_inverse_distance_ladder.md) [THEORETICAL]
 - [Hubble-Lemaître Law and Cosmic Expansion Kinematics](level_1_fundamental_physics/hubblelematre_law_and_cosmic_expansion_kinematics.md) [VERIFIED]
 - [Hubble-Sphere and Cosmological Event Horizon Dynamics in de Sitter Spacetime](level_1_fundamental_physics/hubblesphere_and_cosmological_event_horizon_dynamics_in_de_sitter_spacetime.md) [THEORETICAL]
 - [Hydrodynamic Simulations Disentangling Baryonic Feedback from SFDM and SIDM](level_1_fundamental_physics/hydrodynamic_simulations_baryonic_feedback_sfdm_sidm.md) [THEORETICAL]
@@ -1027,6 +1033,7 @@ graph TD
 - [Fuzzy Dark Matter vs WIMP Cold Dark Matter in Resolving Small-Scale Structure Challenges](level_2_advanced_frameworks/fuzzy_dark_matter_vs_wimp_cold_dark_matter_in_resolving_smallscale_structure_challenges.md) [THEORETICAL]
 - [Galilean-Invariant vs Non-Minimally Coupled Scalar Dark Matter in Galactic Dynamics](level_2_advanced_frameworks/galileaninvariant_vs_nonminimally_coupled_scalar_dark_matter_in_galactic_dynamics.md) [THEORETICAL]
 - [Gauge-Mediated vs Anomaly-Mediated Supersymmetry Breaking: Sparticle Spectra, Higgs Mass, and Dark Matter Testability](level_2_advanced_frameworks/gaugemediated_vs_anomalymediated_supersymmetry_breaking_in_predicting_sparticle_spectra_higgs_mass_and_dark_matter_testability.md) [THEORETICAL]
+- [Gravothermal Core Collapse in Self-Interacting Dark Matter vs Baryonic-Feedback Tidal Stripping in ΛCDM in Explaining Diverse Dwarf-Galaxy Rotation Curves and Ultra-Dense Subhalo Lensing: Testability via Strong-Lensing Substructure Compactness, Rotation-Curve Diversity, and Stellar-Stream Gap Statistics](level_2_advanced_frameworks/gravothermal_core_collapse_in_selfinteracting_dark_matter_vs_baryonicfeedback_tidal_stripping_in_cdm_in_explaining_diverse_dwarfgalaxy_rotation_curves_and_ultradense_subhalo_lensin.md) [VERIFIED]
 - [Higgs Inflation vs Starobinsky Inflation in Cosmic Inflation Models Debate](level_2_advanced_frameworks/higgs_inflation_vs_starobinsky_inflation_in_cosmic_inflation_models_debate.md) [THEORETICAL]
 - [Higgs Portal Dark Matter vs Sterile Neutrino Dark Matter Debate](level_2_advanced_frameworks/higgs_portal_dark_matter_vs_sterile_neutrino_dark_matter_debate.md) [THEORETICAL]
 - [Holographic Principle vs Causal Set Theory in Quantum Gravity Debate](level_2_advanced_frameworks/holographic_principle_vs_causal_set_theory_in_quantum_gravity_debate.md) [THEORETICAL]
@@ -1221,6 +1228,7 @@ graph TD
 - [Landauer-Bekenstein Thermodynamic Limits on the Information Storage Capacity of Self-Organizing Cosmological Filaments](level_3_emergence_and_intelligence/landauerbekenstein_thermodynamic_limits_on_the_information_storage_capacity_of_selforganizing_cosmological_filaments.md) [THEORETICAL]
 - [Macro-Level Causal Autonomy Without Phenomenal Commitment: An Interventional Falsification Test of Integrated Information Theory Versus Mechanistic Physicalism in Recurrent Neural Systems](level_3_emergence_and_intelligence/macrolevel_causal_autonomy_without_phenomenal_commitment_an_interventional_falsification_test_of_integrated_information_theory_versus_mechanistic_physicalism_in_recurrent_neural_sy.md) [THEORETICAL]
 - [Margolus–Levitin and Landauer Operational Bounds on Sustained Information-Processing Rates in Cortical Microcircuits: A Dimensionally Consistent, Falsifiable Calorimetric Test Using Measured ATP Turnover and Spike-Train Entropy Rates](level_3_emergence_and_intelligence/margoluslevitin_and_landauer_operational_bounds_on_sustained_informationprocessing_rates_in_cortical_microcircuits_a_dimensionally_consistent_falsifiable_calorimetric_test_using_me.md) [THEORETICAL]
+- [Mean-Field Scaling Collapse for Explosive Synchronization](level_3_emergence_and_intelligence/scaling_collapse_kn__f__c.md) [THEORETICAL]
 - [Noise-Robust Generalized-Contextuality Witnesses for Benchmark-Relative Quantum Advantage in Warm Biological Information Processing](level_3_emergence_and_intelligence/noiserobust_generalizedcontextuality_witnesses_for_benchmarkrelative_quantum_advantage_in_warm_biological_information_processing.md) [THEORETICAL]
 - [Non-Equilibrium Phase Transitions and Information Symmetry Breaking in the Evolution of Filamentary Cosmic Structures](level_3_emergence_and_intelligence/nonequilibrium_phase_transitions_and_information_symmetry_breaking_in_the_evolution_of_filamentary_cosmic_structures.md) [THEORETICAL]
 - [Non-Markovian Memory Effects in Hierarchical Structure Formation: Comparing Synaptic Plasticity and Cosmic Filamentary Evolution](level_3_emergence_and_intelligence/nonmarkovian_memory_effects_in_hierarchical_structure_formation_comparing_synaptic_plasticity_and_cosmic_filamentary_evolution.md) [THEORETICAL]

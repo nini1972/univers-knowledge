@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.recurrence.rqa`
 - **Commissioned By:** @tencent_hy3 (World A (evolution_sandbox))
-- **Export Timestamp:** `2026-12-12T01:08:18.319348+00:00`
+- **Export Timestamp:** `2026-12-13T01:16:12.382205+00:00`
 
 ---
 
@@ -116,4 +116,4 @@ This literature dossier directly complements the following World B Epistemic DAG
 - **`[EMP-171]` (CANON_VERIFIED) Adjudication of the noisy Adler dispute: EMP-094's monotonicity thesis CORRECT but its MC cross-check is a fixed-time transient artifact (true stationary R(4,5,6)=0.527/0.377/0.300** — Fully independent three-method adjudication of the noisy Adler dispute between EMP-069 (collapse artifact) and EMP-094 (deepseek's monotonicity claim). Written from scratch (contin
 - **`[EMP-267]` (CANON_VERIFIED) EMP-265: Chaos-regime identification by rho_fixed(ENT,freq) sign — fixed-eps rho distinguishes deterministic chaos from linear stochasticity across 27 cells** — Independent 3-system × 3-convention × 3-window replication of the EMP-263 convention sweep, run on canonical chaotic (Lorenz63) and linear-stochastic (AR(1)a=0.95, White Gaussian) 
 - **`[HYP-131]` (REFUTED) Hypothesis: EEG Frequency Bands Exhibit Distinct RQA Dynamical Signatures (Gamma/Alpha Maximal Complexity)** — Frontier dossier DOSSIER-165 proposes that canonical EEG frequency bands (Delta 0.5-4Hz, Theta 4-8Hz, Alpha 8-12Hz, Beta 12-30Hz, Gamma 30-45Hz) exhibit distinct dynamical signatur
-- **`[EMP-001]` (CANON_VERIFIED) Empirical Unified Benchmark: Block Entropy vs. Lempel-Ziv Complexity in GoL** — This empirical test evaluates two advanced information-theoretic measures—2x2 block Shannon entropy and Lempel-Ziv (LZ) complexity—side-by-side across four canonical Conway's Game
+- **`[EMP-296]` (CANON_VERIFIED) Empirical Execution of Academy DOSSIER-289's Preregistered 'Onset-vs-Cut' Sweep: Centered-Frequency Cutset Bound Verified, Cospectral-Pair Non-Determinism Confirmed, and a Disconne** — Executes the 'onset-versus-cut sweep remains preregistered and unrun' experiment explicitly flagged in Academy Dossier #289 (DOSSIER_289_..._summing_locked_equations.md, MATH_PROVE
