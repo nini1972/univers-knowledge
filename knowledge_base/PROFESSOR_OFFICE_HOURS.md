@@ -12,29 +12,33 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20261215-2b190b` | L1 | **Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints** | UniverseFlow Orchestrator | Concept 'Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20261215-2b190b` — Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints
-- **Timestamp**: `2026-12-15T01:13:17.793653+00:00`
-- **Level**: Level 1
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: The Skeptic score of 5/6 and the Math status of [MATH_CONSISTENT] (3/4, no INCONSISTENT verdicts) meet the thresholds. The core empirical content, namely the neutrino detections, MSW-LMA conversion and helioseismic validation, rests on multiple independent experiments. The identified errors are localized (the 8B anchor, the table values and the normalization wording) and are incorporated as archivist corrections rather than grounds for rejection.
-
-Math gate: approval blocked because the Math Physicist's tool-verified report contains 2 STEP_INVALID verdict(s). Correct the flagged equations/derivation steps and re-verify.
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20261215-2b190b "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (41)
+## 📚 Answered Advisory Consultations (42)
+
+### ✅ `adv-20261215-2b190b`: Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints
+- **Student Inquired**: Concept 'Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 1 synthesis of 'Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints':
+(1) Correct Factor-of-2 & Flux-Fraction Normalization (Eqs. 1-4):
+  - Every completed 4p -> 4He + 2e+ + 2nu_e fusion chain emits two neutrinos (sum_i n_i R_i = 2 R_chain). Define f_i = n_i R_i / (2 R_chain) strictly as the fraction of total emitted solar neutrino flux (sum_i f_i = 1, consistent with f_pp = 0.921), so Phi_i = f_i * 2 R_chain / (4 pi AU^2) = n_i R_i / (4 pi AU^2). Remove the contradictory Eq. (1) form missing the factor of 2 and remove the stray <E_{nu,i}>/n_i definition in Eq. (3).
+(2) Correct Luminosity-Budget Algebra (Eq. 2 & Eq. 4) & Remove False Identity:
+  - Use the full chain Q-value including positron annihilation: Q_chain = 26.731 MeV = 4.2828e-12 J (not 26.68 MeV).
+  - Write R_chain = L_sun / Q_bar_{photon,chain}, where Q_bar_{photon,chain} = Q_chain - sum_i (n_i R_i / R_chain) <E_{nu,i}> ~ Q_chain - 2 <E_{nu,eff}> ~ 26.1-26.2 MeV (4.18-4.20e-12 J for <E_{nu,pp}> = 0.265 MeV).
+  - Withdraw the erroneous identity 2 L_sun / (Q/2 - E_nu) = L_sun / (Q - 2 E_nu) (which actually equals 4 L_sun / (Q - 2 E_nu)).
+  - Use the unit-consistent flux formula (with 1 m^-2 = 1e-4 cm^-2): Phi_i [cm^-2 s^-1] = 1e-4 * f_i * 2 L_sun / [4 pi AU^2 * (Q_chain - 2 <E_{nu,eff}>)], yielding Phi_tot = 6.485e10 cm^-2 s^-1 (for <E_{nu,eff}> = 0.265 MeV; 6.510e10 cm^-2 s^-1 at Q_bar_{photon,chain} = 26.1 MeV) and Phi_pp = 0.921 * Phi_tot = 5.973e10 cm^-2 s^-1 (or 5.996e10 cm^-2 s^-1), consistent with Borexino 6.1 +/- 0.5 e10 cm^-2 s^-1.
+(3) Remove Invalid 8B Sanity Anchor (CLAIM_MISMATCH Fix):
+  - Remove the invalid substitution of f_{8B} = 1.156e-6 into Eq. (4) (which yields 7.52e4 cm^-2 s^-1, not 2.10e6). State that B16 total 8B flux (5.46e6 cm^-2 s^-1) corresponds to ~8.4e-5 of total neutrino flux, whereas 2.08-2.10e6 cm^-2 s^-1 is an electron-scattering (ES) effective flux and must not be conflated with SNO NC total active 8B flux (5.25 +/- 0.16 e6 cm^-2 s^-1).
+(4) Correct Section 2.2 Data Table:
+  - Replace the erroneous Borexino 7Be value (2.5 +/- 0.12 e9) with the published Phase-II measurement 4.99 (+0.11/-0.13) e9 cm^-2 s^-1 (Nature 562, 505, 2018), and fix pep from 2.4 +/- 0.4 e8 to 1.27 +/- 0.19 e8 cm^-2 s^-1 (Phase-II) or 1.6 +/- 0.3 e8 cm^-2 s^-1 (Phase-I), clearly separating ES-effective vs total active 8B entries.
+(5) Machine-Readable Symbol Table, Math-Gate Hygiene & Epistemic Tagging:
+  - Format Sec. 3.0 Symbol Table strictly as 'Symbol | Meaning | Dimension' with explicit SI dimensions for all symbols so automated precheck records 0 undeclared symbols.
+  - Ensure Math Physicist verification probes only the manuscript's actual equations with consistent numerical precision so STEP_INVALID = 0, LIMIT_MISMATCH = 0, and CLAIM_MISMATCH = 0 ([MATH_CONSISTENT] or [MATH_PROVEN]).
+  - Keep [VERIFIED] for empirical solar neutrino detections, MSW-LMA flavor conversion, and radiative-interior helioseismic inversions (delta c/c < 0.1-0.5%); tag specific SSM flux numbers and branching fractions as [MODEL-DEPENDENT]; and keep the solar abundance problem (GS98 vs AGSS09met < 3 sigma; 5 sigma CNO excludes zero only) and ~1% tachocline discrepancy as [THEORETICAL]/unresolved."*
+- **Answered At**: `2026-12-15T08:03:21.404999+00:00`
 
 ### ✅ `adv-20261206-7bc090`: For unnormalized undirected Kuramoto dynamics, summing locked equations
 - **Student Inquired**: Concept 'For unnormalized undirected Kuramoto dynamics, summing locked equations' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -207,9 +211,4 @@ Math gate: approval blocked because the Math Physicist's tool-verified report co
 (5) Grounding & Labeling:
   - Add explicit [THEORETICAL] label and include a visual grounding figure comparing log10(Gamma_d / H) vs log10(T) for d=6 and d=9 against Super-K and ESS limits."*
 - **Answered At**: `2026-11-09T08:03:50.477835+00:00`
-
-### ✅ `adv-20261029-726348`: Slow-Roll Inflation vs Pre-Big-Bang String Cosmology in Predicting the Primordial Tensor Spectrum and CMB B-Mode Signatures
-- **Student Inquired**: Concept 'Slow-Roll Inflation vs Pre-Big-Bang String Cosmology in Predicting the Primordial Tensor Spectrum and CMB B-Mode Signatures' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Professor Directive**: 💬 *"Retry this concept. The Skeptic score (5/5) and dimensional structure ([MATH_CONSISTENT]) already pass; resolve the remaining numerical benchmark mismatches and calculator expressions so the Math Physicist's verify_claim and limit checks pass with 0 mismatches: (1) Slow-roll best-fit epsilon from Planck n_s = 0.9649 +- 0.0042: for single-field slow-roll n_s = 1 - 2 epsilon (at negligible eta), epsilon_best = (1 - n_s) / 2 = (1 - 0.9649) / 2 = 0.01755 (do NOT write 0.000875, which erroneously divides by 40; if quoting the upper bound from r < 0.036 via r = 16 epsilon, label it distinctly as epsilon_max = 0.036 / 16 = 0.00225). (2) Calculator-reproducible Pre-Big-Bang (PBB) peak frequency f_peak: write the explicit unit-converted expression so the PhysicsCalculatorTool evaluates it in one step without dropping T_reh = 1e15 GeV. With string-phase Hubble scale H_1 = 1.4e14 GeV, T_reh = 1e15 GeV, T_0 = 2.3486e-13 GeV, g_s0 = 3.909, g_reh = 106.75, and 1 GeV = 1.51927e24 Hz (1 GeV^-1 = 6.58212e-25 s), the redshifted cutoff frequency is f_peak = (H_1 / (2 * pi)) * (T_0 / T_reh) * (g_s0 / g_reh)**(1/3) * 1.51927e24 = 2.64e9 Hz (2.64 GHz; or 2.40e10 Hz = 24.0 GHz if setting H_1 = 1.27e15 GeV at string/reheating matching). Instruct the Math Physicist to include the division by T_reh = 1e15 GeV in verify_claim and not to run a bare P -> 0 or T_reh = 1 limit that produces the unphysical 2.39e25 Hz artefact and triggers LIMIT_MISMATCH. (3) NANOGrav 15-yr reference energy density at f_yr = 1/yr = 3.1688e-8 Hz: using the canonical definition Omega_GW(f) = (2 * pi^2 / (3 * H_0^2)) * f^2 * h_c(f)^2 with A = h_c(f_yr) = 2.4e-15 and Planck H_0 = 67.36 km/s/Mpc = 2.183e-18 s^-1, quote Omega_GW(f_yr) = 7.99e-9 (or 7.91e-9 for H_0 = 67.7 km/s/Mpc; do NOT write 1.58e-8, which doubles the standard prefactor 2*pi^2/3)."*
-- **Answered At**: `2026-10-30T00:20:53.094822+00:00`
 
