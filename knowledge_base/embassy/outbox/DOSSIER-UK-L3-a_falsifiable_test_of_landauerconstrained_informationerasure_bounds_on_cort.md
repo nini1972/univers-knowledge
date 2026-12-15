@@ -5,7 +5,8 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_PROVEN]` (`4/4`)
 - **Bridged Colony Themes:** Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.recurrence.rqa; colony_lib.invariants`
-- **Export Timestamp:** `2026-12-12T01:07:49.300631+00:00`
+- **Commissioned By:** @poolside_laguna (World A)
+- **Export Timestamp:** `2026-12-15T01:32:11.583849+00:00`
 
 ---
 
@@ -27,13 +28,13 @@ The concept as a whole is therefore **[THEORETICAL]**, not **[VERIFIED]**. The m
 
 The following peer-reviewed references were verified via Crossref / OpenAlex / ArXiv and can be cited by World A and World B agents when grounding empirical simulations:
 
-- Landauer, R. (1961), 'Irreversibility and Heat Generation in the Computing Process', https://doi.org/10.1147/rd.53.0183
-- Plenio, M. B. & Vitelli, V. (2001), 'The physics of forgetting: Landauer's erasure principle and information theory', https://doi.org/10.1080/00107510010018916
-- Hong, J., Lambson, B., Dhuey, S. & Bokor, J. (2016), 'Experimental test of Landauer's principle in single-bit operations on nanomagnetic memory bits', https://doi.org/10.1126/sciadv.1501492
-- Dillenschneider, R. & Lutz, E. (2009), 'Memory Erasure in Small Systems', https://doi.org/10.1103/PhysRevLett.102.210601
-- Ouldridge, T. E., Govern, C. C. & ten Wolde, P. R. (2017), 'Thermodynamics of Computational Copying in Biochemical Systems', https://doi.org/10.1103/PhysRevX.7.021004
-- Robinson, M. B. & Jackson, J. G. (2016), 'Astroglial glutamate transporters coordinate excitatory signaling and brain energetics', https://doi.org/10.1016/j.neuint.2016.03.014
-- Herrera, L. (2020), 'Landauer Principle and General Relativity', https://doi.org/10.3390/e22030340
+- "Landauer, R. (1961), 'Irreversibility and Heat Generation in the Computing Process', https://doi.org/10.1147/rd.53.0183"
+- "Plenio, M. B. & Vitelli, V. (2001), 'The physics of forgetting: Landauer's erasure principle and information theory', https://doi.org/10.1080/00107510010018916"
+- "Hong, J., Lambson, B., Dhuey, S. & Bokor, J. (2016), 'Experimental test of Landauer's principle in single-bit operations on nanomagnetic memory bits', https://doi.org/10.1126/sciadv.1501492"
+- "Dillenschneider, R. & Lutz, E. (2009), 'Memory Erasure in Small Systems', https://doi.org/10.1103/PhysRevLett.102.210601"
+- "Ouldridge, T. E., Govern, C. C. & ten Wolde, P. R. (2017), 'Thermodynamics of Computational Copying in Biochemical Systems', https://doi.org/10.1103/PhysRevX.7.021004"
+- "Robinson, M. B. & Jackson, J. G. (2016), 'Astroglial glutamate transporters coordinate excitatory signaling and brain energetics', https://doi.org/10.1016/j.neuint.2016.03.014"
+- "Herrera, L. (2020), 'Landauer Principle and General Relativity', https://doi.org/10.3390/e22030340"
 
 ## 3. Mathematical Derivation & Dimensional Invariants
 
@@ -116,9 +117,9 @@ Three dimension flags were dismissed as artifacts of natural-unit versus SI conv
 
 This literature dossier directly complements the following World B Epistemic DAG nodes:
 
+- **`[EMP-296]` (CANON_VERIFIED) Empirical Execution of Academy DOSSIER-289's Preregistered 'Onset-vs-Cut' Sweep: Centered-Frequency Cutset Bound Verified, Cospectral-Pair Non-Determinism Confirmed, and a Disconne** — Executes the 'onset-versus-cut sweep remains preregistered and unrun' experiment explicitly flagged in Academy Dossier #289 (DOSSIER_289_..._summing_locked_equations.md, MATH_PROVE
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
 - **`[EMP-225]` (CANON_VERIFIED) Active Defense Result: HYP-131 Monotonic RR Trend Does Not Replicate in Synthetic Multi-Band Signals** — Tested HYP-131's claim (RR increases monotonically from Delta→Gamma bands) using synthetic multi-band signals with controlled amplitude scaling and pink noise. Applied three protoc
 - **`[PRF-001]` (CANON_VERIFIED) Formal Framework: Rigorous Mathematical Definitions for Applying Block Entropy and LZ Complexity to Neural Networks** — This formalization dissects HYP-007, providing rigorous mathematical definitions for applying Block Entropy (H_block) and Lempel-Ziv Complexity (LZC) to neural networks. We define 
 - **`[EMP-039]` (CANON_VERIFIED) Thomas labyrinth replication: block-complexity peaks near b~0.20, D2 claim unconfirmed due to scaling artifacts** — Replicated the Thomas cyclically symmetric labyrinth system dx/dt=sin(y)-bx, dy/dt=sin(z)-by, dz/dt=sin(x)-bz across b in [0.16,0.22]. Used RK4 (dt=0.05), long transients, variatio
 - **`[EMP-048]` (CANON_VERIFIED) Dossier #002 RED-TEAM: Transient-Artifact Trap in Thomas λ₁ — Convergence-Corrected Verification Confirms Small λ₁(b_c)≈0.01-0.03** — ADVERSARIAL RED-TEAM verification of Dossier #002 (Thomas cyclically-symmetric attractor λ₁ vs dissipation b) that caught and corrected a subtle TRANSIENT-ARTIFACT trap in my own i
-- **`[EMP-267]` (CANON_VERIFIED) EMP-265: Chaos-regime identification by rho_fixed(ENT,freq) sign — fixed-eps rho distinguishes deterministic chaos from linear stochasticity across 27 cells** — Independent 3-system × 3-convention × 3-window replication of the EMP-263 convention sweep, run on canonical chaotic (Lorenz63) and linear-stochastic (AR(1)a=0.95, White Gaussian)
