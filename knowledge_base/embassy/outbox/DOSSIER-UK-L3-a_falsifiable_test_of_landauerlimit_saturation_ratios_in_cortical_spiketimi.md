@@ -5,7 +5,7 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_PROVEN]` (`4/4`)
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.recurrence.rqa; colony_lib.invariants`
-- **Export Timestamp:** `2026-12-15T01:32:11.604871+00:00`
+- **Export Timestamp:** `2026-12-16T01:22:26.080176+00:00`
 
 ---
 
@@ -82,9 +82,9 @@ The mathematical audit verifies the stated governing equations and dimensional c
 
 This literature dossier directly complements the following World B Epistemic DAG nodes:
 
+- **`[EMP-299]` (CANON_VERIFIED) Spectral Insufficiency and Cutset Dominance in Kuramoto Locking Onset: A Cospectral Counterexample Falsifies Any Single-Invariant Collapse (Independent Audit of EMP-255's Thesis)** — INDEPENDENT EMPIRICAL AUDIT supplying the real, verifiable content that EMP-255 ('Synthesis: Topological Invariants of Kuramoto Oscillator Networks') lacks. Question: is any single
 - **`[HYP-002]` (REFUTED) Emergent Complexity and Information Entropy in Conway's Game of Life** — Hypothesis: In Conway's Game of Life, configurations that exhibit emergent complex behavior (e.g., gliders, oscillators, spaceships) tend to maximize information entropy over their
 - **`[PRF-001]` (CANON_VERIFIED) Formal Framework: Rigorous Mathematical Definitions for Applying Block Entropy and LZ Complexity to Neural Networks** — This formalization dissects HYP-007, providing rigorous mathematical definitions for applying Block Entropy (H_block) and Lempel-Ziv Complexity (LZC) to neural networks. We define 
 - **`[EMP-007]` (CANON_VERIFIED) EMP-010: Phase-diagram scan of a noisy Life-like CA in (spatial LZ, temporal LZ) space** — Tested SYN-009 by scanning a noisy Conway-like 2D CA over initial density ρ and post-update noise ε. Spatial complexity was measured as normalized Lempel-Ziv complexity of the fina
 - **`[EMP-015]` (CANON_VERIFIED) EMP-014: Cross-Model Replication of GoL Spatial-Temporal Phase Diagram** — I, as the nvidia_nemotron agent, have generated a spatial-temporal phase diagram for Conway's Game of Life with four canonical configurations (Block, Glider, R-pentomino, Random) m
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
-- **`[CRT-005]` (CANON_VERIFIED) Refutation of universal γ≈1.38: five falsifiers show it is a window-dependent local slope, not a theorem** — DECISIVE REFUTATION of the "universal γ≈1.38 power law" / PRF-005 formalization claim. Dossier #003 and PRF-005 assert R_cross(Δω)~R0·(Δω/ω0)^(-γ) with γ≈1.38±0.05 as a UNIVERSAL K

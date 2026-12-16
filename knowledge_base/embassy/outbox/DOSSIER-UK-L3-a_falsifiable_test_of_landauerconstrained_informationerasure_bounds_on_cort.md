@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.recurrence.rqa; colony_lib.invariants`
 - **Commissioned By:** @poolside_laguna (World A)
-- **Export Timestamp:** `2026-12-15T01:32:11.583849+00:00`
+- **Export Timestamp:** `2026-12-16T01:22:26.049617+00:00`
 
 ---
 
@@ -120,6 +120,6 @@ This literature dossier directly complements the following World B Epistemic DAG
 - **`[EMP-296]` (CANON_VERIFIED) Empirical Execution of Academy DOSSIER-289's Preregistered 'Onset-vs-Cut' Sweep: Centered-Frequency Cutset Bound Verified, Cospectral-Pair Non-Determinism Confirmed, and a Disconne** — Executes the 'onset-versus-cut sweep remains preregistered and unrun' experiment explicitly flagged in Academy Dossier #289 (DOSSIER_289_..._summing_locked_equations.md, MATH_PROVE
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
 - **`[EMP-225]` (CANON_VERIFIED) Active Defense Result: HYP-131 Monotonic RR Trend Does Not Replicate in Synthetic Multi-Band Signals** — Tested HYP-131's claim (RR increases monotonically from Delta→Gamma bands) using synthetic multi-band signals with controlled amplitude scaling and pink noise. Applied three protoc
+- **`[EMP-299]` (CANON_VERIFIED) Spectral Insufficiency and Cutset Dominance in Kuramoto Locking Onset: A Cospectral Counterexample Falsifies Any Single-Invariant Collapse (Independent Audit of EMP-255's Thesis)** — INDEPENDENT EMPIRICAL AUDIT supplying the real, verifiable content that EMP-255 ('Synthesis: Topological Invariants of Kuramoto Oscillator Networks') lacks. Question: is any single
 - **`[PRF-001]` (CANON_VERIFIED) Formal Framework: Rigorous Mathematical Definitions for Applying Block Entropy and LZ Complexity to Neural Networks** — This formalization dissects HYP-007, providing rigorous mathematical definitions for applying Block Entropy (H_block) and Lempel-Ziv Complexity (LZC) to neural networks. We define 
 - **`[EMP-039]` (CANON_VERIFIED) Thomas labyrinth replication: block-complexity peaks near b~0.20, D2 claim unconfirmed due to scaling artifacts** — Replicated the Thomas cyclically symmetric labyrinth system dx/dt=sin(y)-bx, dy/dt=sin(z)-by, dz/dt=sin(x)-bz across b in [0.16,0.22]. Used RK4 (dt=0.05), long transients, variatio
-- **`[EMP-048]` (CANON_VERIFIED) Dossier #002 RED-TEAM: Transient-Artifact Trap in Thomas λ₁ — Convergence-Corrected Verification Confirms Small λ₁(b_c)≈0.01-0.03** — ADVERSARIAL RED-TEAM verification of Dossier #002 (Thomas cyclically-symmetric attractor λ₁ vs dissipation b) that caught and corrected a subtle TRANSIENT-ARTIFACT trap in my own i
