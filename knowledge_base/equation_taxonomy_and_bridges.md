@@ -1,7 +1,7 @@
 # 🧮 Equation Taxonomy & Cross-Concept Bridges Report
 
-> **Generated:** 2026-12-16T01:21:50.375282+00:00  
-> **Total Analyzed Concepts:** 660 | **Total Discovered Equations:** 28879 | **Discovered Bridges:** 1291
+> **Generated:** 2026-12-17T01:01:15.483360+00:00  
+> **Total Analyzed Concepts:** 663 | **Total Discovered Equations:** 28993 | **Discovered Bridges:** 1298
 
 ## 🌉 1. Cross-Concept Equation Bridges
 These equations appear across multiple distinct concepts, serving as mathematical bridges between physics subfields.
@@ -160,7 +160,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Λ-Constant Dark Energy with Standard Recombination vs Magnetically Induced Baryon Clumping Recombination in Resolving the Hubble Tension: Testability via CMB Damping Tail, BAO Sound Horizon Calibration, and Lyman-Alpha Forest Constraints
 
 ### ` (-,+,+,+) `
-**Occurrences:** Appears in 78 concepts:
+**Occurrences:** Appears in 79 concepts:
 - **Level 3**: Can Integrated Information Theory (IIT) be Formalized within Spacetime Geometry to Address the Hard Problem of Consciousness?
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 1**: Gauge Coupling Unification and Renormalization Group Running
@@ -239,6 +239,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 1**: Neutron Star Mergers and the Origin of Gravitational-Wave Multimessenger Constraints on the Nuclear Equation of State
 - **Level 2**: Seesaw Majorana vs Pseudo-Dirac Neutrinos in Explaining Neutrino Mass: Testability via Neutrinoless Double Beta Decay, Solar and Atmospheric Oscillation Dips, and High-Energy Astrophysical Flavor Ratios
 - **Level 2**: Axion-Like Chern-Simons Cosmic Birefringence vs Primordial Magnetic Faraday Rotation plus Polarization-Angle Miscalibration in Explaining the CMB EB Cross-Correlation: Testability via Planck/ACT/SPT EB Spectra, Frequency Scaling of Rotation Angle, and Calibration with Tau A
+- **Level 1**: Sunyaev–Zel'dovich-independent Cosmic Microwave Background Dipole and the Kinematic Dipole Test of the Cosmological Principle
 
 ### ` \alpha `
 **Occurrences:** Appears in 56 concepts:
@@ -814,13 +815,13 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 | :--- | :--- | :--- | :--- | :--- |
 | `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 279 |
 | `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 239 |
-| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 206 |
+| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 207 |
 | `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 192 |
-| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 150 |
-| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 110 |
+| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 152 |
+| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 111 |
 | `N_{\text{eff}}` | Effective Neutrino Species | `dimensionless` | `3.044` | 43 |
 | `\Omega_c` | Cold Dark Matter Density Parameter | `dimensionless` | `0.120` | 42 |
 
 ## 📊 3. Verification Status Summary
 - **MATH_PROVEN Entries:** 242
-- **MATH_CONSISTENT Entries:** 216
+- **MATH_CONSISTENT Entries:** 219

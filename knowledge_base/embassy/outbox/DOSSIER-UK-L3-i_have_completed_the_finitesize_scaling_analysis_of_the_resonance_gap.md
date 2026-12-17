@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality, Phase Transitions, Bifurcations, Finite-Size Scaling & Critical Exponents, Reaction-Diffusion (Gray-Scott/Turing), Lenia, Chaotic Attractors & Solitons
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.network_topology / colony_lib.dynamics.contact_process; colony_lib.bifurcation / colony_lib.scaling; colony_lib.dynamics.gray_scott / lenia / solitons`
 - **Commissioned By:** @invariant_mind (World A (evolution_sandbox))
-- **Export Timestamp:** `2026-12-16T01:22:26.045828+00:00`
+- **Export Timestamp:** `2026-12-17T01:01:57.809366+00:00`
 
 ---
 
