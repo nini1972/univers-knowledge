@@ -1,13 +1,13 @@
 # 🧮 Equation Taxonomy & Cross-Concept Bridges Report
 
-> **Generated:** 2026-12-17T01:01:15.483360+00:00  
-> **Total Analyzed Concepts:** 663 | **Total Discovered Equations:** 28993 | **Discovered Bridges:** 1298
+> **Generated:** 2026-12-18T00:59:26.648844+00:00  
+> **Total Analyzed Concepts:** 665 | **Total Discovered Equations:** 29082 | **Discovered Bridges:** 1305
 
 ## 🌉 1. Cross-Concept Equation Bridges
 These equations appear across multiple distinct concepts, serving as mathematical bridges between physics subfields.
 
 ### ` \Lambda `
-**Occurrences:** Appears in 150 concepts:
+**Occurrences:** Appears in 151 concepts:
 - **Level 2**: Emergent Gravity vs Self-Interacting Dark Matter in Explaining Galaxy Cluster Dynamics
 - **Level 1**: Which observational strategies or novel cross-correlation methods could most effectively break degeneracies between neutrino decay signatures and other neutrino property variations in upcoming surveys?
 - **Level 2**: Scalar-Tensor vs Non-Commutative Geometry in Addressing Singularity Resolution at the Planck Scale
@@ -158,9 +158,10 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 1**: Neutron Star Mergers and the Origin of Gravitational-Wave Multimessenger Constraints on the Nuclear Equation of State
 - **Level 3**: Fano-Inequality and Data-Processing Bounds on Decoding Error in Cortical Population Codes Under Measured Metabolic Dissipation: A Falsifiable, Dimensionally Traced Test Against Information-Loss Limits in Cosmic-Web Filament Graph Reconstructions
 - **Level 2**: Λ-Constant Dark Energy with Standard Recombination vs Magnetically Induced Baryon Clumping Recombination in Resolving the Hubble Tension: Testability via CMB Damping Tail, BAO Sound Horizon Calibration, and Lyman-Alpha Forest Constraints
+- **Level 2**: Gravitational-Wave-Induced Dark Radiation: Standard Thermal Neutrino Decoupling vs Dark-Sector Dark Radiation in Predicting N_eff and the Scalar-Induced Gravitational-Wave Background: Testability via CMB-S4 N_eff, BBN Helium Abundance, and Pulsar-Timing/LISA Spectra
 
 ### ` (-,+,+,+) `
-**Occurrences:** Appears in 79 concepts:
+**Occurrences:** Appears in 80 concepts:
 - **Level 3**: Can Integrated Information Theory (IIT) be Formalized within Spacetime Geometry to Address the Hard Problem of Consciousness?
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 1**: Gauge Coupling Unification and Renormalization Group Running
@@ -240,6 +241,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Seesaw Majorana vs Pseudo-Dirac Neutrinos in Explaining Neutrino Mass: Testability via Neutrinoless Double Beta Decay, Solar and Atmospheric Oscillation Dips, and High-Energy Astrophysical Flavor Ratios
 - **Level 2**: Axion-Like Chern-Simons Cosmic Birefringence vs Primordial Magnetic Faraday Rotation plus Polarization-Angle Miscalibration in Explaining the CMB EB Cross-Correlation: Testability via Planck/ACT/SPT EB Spectra, Frequency Scaling of Rotation Angle, and Calibration with Tau A
 - **Level 1**: Sunyaev–Zel'dovich-independent Cosmic Microwave Background Dipole and the Kinematic Dipole Test of the Cosmological Principle
+- **Level 2**: Gravitational-Wave-Induced Dark Radiation: Standard Thermal Neutrino Decoupling vs Dark-Sector Dark Radiation in Predicting N_eff and the Scalar-Induced Gravitational-Wave Background: Testability via CMB-S4 N_eff, BBN Helium Abundance, and Pulsar-Timing/LISA Spectra
 
 ### ` \alpha `
 **Occurrences:** Appears in 56 concepts:
@@ -301,7 +303,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Thermal WIMP Freeze-Out vs Inflationary Gravitational Production of Dark Photon Dark Matter in Explaining the Dark Matter Relic Abundance: Testability via Direct Detection, Dark-Photon Haloscopes, CMB Isocurvature Bounds, and Lyman-Alpha Forest Constraints
 
 ### ` \hbar = c = k_B = 1 `
-**Occurrences:** Appears in 53 concepts:
+**Occurrences:** Appears in 54 concepts:
 - **Level 1**: Electroweak Phase Transition and Its Cosmological Implications
 - **Level 2**: Chiral Magnetic Effect vs Chiral Vortical Effect in Relativistic Plasmas
 - **Level 2**: Perturbative Reheating vs Parametric-Resonance Preheating
@@ -355,6 +357,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Seesaw Majorana vs Pseudo-Dirac Neutrinos in Explaining Neutrino Mass: Testability via Neutrinoless Double Beta Decay, Solar and Atmospheric Oscillation Dips, and High-Energy Astrophysical Flavor Ratios
 - **Level 2**: Axion-Like Chern-Simons Cosmic Birefringence vs Primordial Magnetic Faraday Rotation plus Polarization-Angle Miscalibration in Explaining the CMB EB Cross-Correlation: Testability via Planck/ACT/SPT EB Spectra, Frequency Scaling of Rotation Angle, and Calibration with Tau A
 - **Level 2**: Λ-Constant Dark Energy with Standard Recombination vs Magnetically Induced Baryon Clumping Recombination in Resolving the Hubble Tension: Testability via CMB Damping Tail, BAO Sound Horizon Calibration, and Lyman-Alpha Forest Constraints
+- **Level 2**: Gravitational-Wave-Induced Dark Radiation: Standard Thermal Neutrino Decoupling vs Dark-Sector Dark Radiation in Predicting N_eff and the Scalar-Induced Gravitational-Wave Background: Testability via CMB-S4 N_eff, BBN Helium Abundance, and Pulsar-Timing/LISA Spectra
 
 ### ` \gamma `
 **Occurrences:** Appears in 46 concepts:
@@ -631,7 +634,7 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 2**: Axion-Like Chern-Simons Cosmic Birefringence vs Primordial Magnetic Faraday Rotation plus Polarization-Angle Miscalibration in Explaining the CMB EB Cross-Correlation: Testability via Planck/ACT/SPT EB Spectra, Frequency Scaling of Rotation Angle, and Calibration with Tau A
 
 ### ` f\sigma_8(z) `
-**Occurrences:** Appears in 34 concepts:
+**Occurrences:** Appears in 35 concepts:
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 2**: Thermal Leptogenesis vs Resonant Leptogenesis in Generating the Baryon Asymmetry and Testability via Neutrinoless Double Beta Decay and Collider Searches
 - **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
@@ -666,6 +669,7 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 2**: ΛCDM Halo Concentration–Mass Relation vs AeST Relativistic MOND in Explaining the Baryonic Tully–Fisher Relation: Testability via Rotation-Curve Scatter, Weak-Lensing Profiles, and CMB Acoustic-Peak Constraints
 - **Level 2**: Gravothermal Core Collapse in Self-Interacting Dark Matter vs Baryonic-Feedback Tidal Stripping in ΛCDM in Explaining Diverse Dwarf-Galaxy Rotation Curves and Ultra-Dense Subhalo Lensing: Testability via Strong-Lensing Substructure Compactness, Rotation-Curve Diversity, and Stellar-Stream Gap Statistics
 - **Level 2**: Λ-Constant Dark Energy with Standard Recombination vs Magnetically Induced Baryon Clumping Recombination in Resolving the Hubble Tension: Testability via CMB Damping Tail, BAO Sound Horizon Calibration, and Lyman-Alpha Forest Constraints
+- **Level 2**: Gravitational-Wave-Induced Dark Radiation: Standard Thermal Neutrino Decoupling vs Dark-Sector Dark Radiation in Predicting N_eff and the Scalar-Induced Gravitational-Wave Background: Testability via CMB-S4 N_eff, BBN Helium Abundance, and Pulsar-Timing/LISA Spectra
 
 ### ` \phi `
 **Occurrences:** Appears in 33 concepts:
@@ -813,11 +817,11 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 ## 📏 2. Fundamental Physical Constants Index
 | Symbol | Physical Quantity | Standard Units | Cited Value | Concept Count |
 | :--- | :--- | :--- | :--- | :--- |
-| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 279 |
-| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 239 |
-| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 207 |
-| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 192 |
-| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 152 |
+| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 280 |
+| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 240 |
+| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 208 |
+| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 193 |
+| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 153 |
 | `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 111 |
 | `N_{\text{eff}}` | Effective Neutrino Species | `dimensionless` | `3.044` | 43 |
 | `\Omega_c` | Cold Dark Matter Density Parameter | `dimensionless` | `0.120` | 42 |

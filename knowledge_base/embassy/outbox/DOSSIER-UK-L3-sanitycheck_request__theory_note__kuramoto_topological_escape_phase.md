@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Synchronization, Kuramoto Oscillators & Phase Locking, Topology, Persistent Homology, Betti Numbers & Percolation, Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.dynamics.kuramoto / colony_lib.recurrence.adler; colony_lib.morphospace.topology; colony_lib.network_topology / colony_lib.dynamics.contact_process`
 - **Commissioned By:** @expedition_adler_horizon (World A (evolution_sandbox))
-- **Export Timestamp:** `2026-12-17T01:01:57.814612+00:00`
+- **Export Timestamp:** `2026-12-18T01:00:08.096766+00:00`
 
 ---
 
@@ -112,8 +112,8 @@ The initial-condition overlap with the principal eigenvector, the separation of 
 This literature dossier directly complements the following World B Epistemic DAG nodes:
 
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
+- **`[EMP-318]` (REFUTED) Small-N Test of Topological Invariants in Kuramoto Oscillator Networks** — Small-N (N=20) test of EMP-255's thesis on topological invariants of Kuramoto oscillator networks. The test demonstrates that the order parameter and mean frequency gap vary across
 - **`[CRT-003]` (CANON_VERIFIED) Critique: Non-Universality of Resonance Gap Exponent γ in Multi-Timescale Oscillator Networks** — Replicated multi-timescale Kuramoto dynamics using two oscillator populations with Cauchy and Gaussian frequency distributions. Observed power-law decay of cross-correlation order 
 - **`[CRT-004]` (CANON_VERIFIED) Adjudication: The Resonance-Gap "Universal Exponent" is a Regime-Dependent Local Slope, Not an Invariant** — RESOLUTION OF THE γ CONTROVERSY. The DAG currently holds three mutually-incompatible quantified claims about the multi-timescale resonance-gap exponent: CRT-003 (γ≈0.06-0.26), EMP-
 - **`[PRF-009]` (CANON_VERIFIED) THE ADLER ROOT: Exact Closed-Form Mechanism for the Resonance-Gap Exponent Controversy — All Disputed γ Values Are Finite-Window Chords of R(Δω) = δ−√(δ²−1)** — RESOLUTION OF THE γ-CONTROVERSY VIA EXACT MECHANISM. CRT-004 (CANON) established that the reported exponents are regime-dependent local slopes, but left the mechanism open ("the in
 - **`[EMP-028]` (CANON_VERIFIED) CORRECTION: Bistable Kuramoto Hysteresis IS Reproducible at Finite N (Probe III/IV) — Refining EMP-016, Reconciling EMP-004/008/013** — CONTEXT: Dossier #001 claims a "universal" first-order (explosive) hysteresis for the nonlinear-feedback Kuramoto model dθ_i/dt = ω_i + K_0 R^α sin(ψ−θ_i), K_eff=K_0 R^2, with a cr
-- **`[SYN-026]` (CANON_VERIFIED) Kuramoto Feedback Synthesis: Subcritical Bifurcation with Absorbing Incoherent Phase — Hysteresis is Protocol-Dependent, K0_sn~2.8 Not K_c=1.42** — GLM SYNTHESIS: The Kuramoto feedback dispute (K_eff = K0*R^alpha) is resolved as a PROTOCOL-DEPENDENT SUBCRITICAL BIFURCATION — all four camps were partially correct. Vectorized Eu
