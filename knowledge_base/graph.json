@@ -1,12 +1,12 @@
 {
   "version": "1.0.0",
   "format": "Open Knowledge Format (OKF)",
-  "updated_at": "2026-12-18T01:00:08.348436+00:00",
+  "updated_at": "2026-12-19T01:37:41.206842+00:00",
   "stats": {
-    "total_nodes": 502,
-    "level_1_count": 203,
+    "total_nodes": 504,
+    "level_1_count": 204,
     "level_2_count": 184,
-    "level_3_count": 115,
+    "level_3_count": 116,
     "total_edges": 278,
     "frontier_count": 135
   },
@@ -143,8 +143,8 @@
       "math_score": "4/4",
       "dependencies": [
         "deviceindependentquantuminformation",
-        "quantummeasurementproblem",
         "quantumnonlocalityandnosignalling",
+        "quantummeasurementproblem",
         "quantumentanglement"
       ],
       "tags": [
@@ -234,12 +234,12 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "superfluidtomottinsulatortransition",
         "grosspitaevskiiequation",
-        "boseeinsteinstatistics",
         "superfluidity",
-        "bogoliubovtheory",
-        "quantizedvortices"
+        "quantizedvortices",
+        "superfluidtomottinsulatortransition",
+        "boseeinsteinstatistics",
+        "bogoliubovtheory"
       ],
       "tags": [
         "1"
@@ -405,12 +405,12 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "gravitationalwavestandardsirensandthehubbleconstant",
-        "cosmicopacity",
-        "angulardiameterdistance",
-        "desibao",
         "typeiasupernovaeandtheacceleratingexpansionoftheuniverse",
+        "desibao",
+        "angulardiameterdistance",
+        "gravitationalwavestandardsirensandthehubbleconstant",
         "gravitationalwavepropagationthroughinhomogeneouscosmologicalbackgroundsluminositydistanceandlensingeffects",
+        "cosmicopacity",
         "baryonacousticoscillations"
       ],
       "tags": [
@@ -458,9 +458,9 @@
       "dependencies": [
         "friedmannequations",
         "earlydarkenergyvsquintessenceinresolvingthehubbletension",
-        "cosmicmicrowavebackgroundradiation",
         "baryonacousticoscillations",
-        "cosmologicalconstantanddarkenergy"
+        "cosmologicalconstantanddarkenergy",
+        "cosmicmicrowavebackgroundradiation"
       ],
       "tags": [
         "1"
@@ -772,10 +772,10 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "4/4",
       "dependencies": [
-        "earlydarkenergyvsquintessenceinresolvingthehubbletension",
+        "cosmologicalperturbationtheory",
         "cosmicmicrowavebackgroundradiation",
-        "primordialmagnetogenesis",
-        "cosmologicalperturbationtheory"
+        "earlydarkenergyvsquintessenceinresolvingthehubbletension",
+        "primordialmagnetogenesis"
       ],
       "tags": [
         "1"
@@ -1244,10 +1244,10 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "standardmodelofparticlephysics",
-        "higgsmechanism",
         "electroweaksymmetrybreaking",
         "effectivefieldtheory",
+        "higgsmechanism",
+        "standardmodelofparticlephysics",
         "peskintakeuchiparameters"
       ],
       "tags": [
@@ -1352,13 +1352,13 @@
       "math_score": "4/4",
       "dependencies": [
         "screenedscalarfields",
-        "quantumtestsoffreefall",
         "microscopemission",
         "generalrelativity",
-        "antimattergravity",
-        "eotvosparameter",
         "scalartensortheoriesofgravity",
-        "universalityoffreefall"
+        "antimattergravity",
+        "quantumtestsoffreefall",
+        "universalityoffreefall",
+        "eotvosparameter"
       ],
       "tags": [
         "1"
@@ -1537,11 +1537,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "standardmodelofparticlephysics",
         "renormalizationandtherenormalizationgroup",
         "grandunifiedtheories",
-        "protondecayandbaryonnumberviolation",
-        "minimalsupersymmetricstandardmodel"
+        "minimalsupersymmetricstandardmodel",
+        "standardmodelofparticlephysics",
+        "protondecayandbaryonnumberviolation"
       ],
       "tags": [
         "1"
@@ -1717,13 +1717,13 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "modifiedgravitationalwavepropagation",
-        "thirdgenerationgravitationalwavedetectors",
-        "binaryblackholemergerrateevolution",
-        "gravitationalwaveluminositydistance",
         "cplparametrization",
+        "modifiedgravitationalwavepropagation",
+        "binaryblackholemergerrateevolution",
         "darkenergyequationofstate",
-        "gravitationalwavestandardsirensandthehubbleconstant"
+        "gravitationalwavestandardsirensandthehubbleconstant",
+        "thirdgenerationgravitationalwavedetectors",
+        "gravitationalwaveluminositydistance"
       ],
       "tags": [
         "1"
@@ -1793,12 +1793,12 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "compactbinarycoalescence",
-        "primordialgravitationalwaves",
         "standardsirensandhubbleconstant",
         "stochasticgravitationalwavebackgrounds",
+        "primordialgravitationalwaves",
+        "matchedfiltering",
         "laserinterferometry",
-        "matchedfiltering"
+        "compactbinarycoalescence"
       ],
       "tags": [
         "1"
@@ -1978,8 +1978,8 @@
         "electroweaksymmetrybreaking",
         "falsevacuumdecay",
         "colemanbounce",
-        "standardmodelrenormalizationgroup",
         "colemandelucciainstantons",
+        "standardmodelrenormalizationgroup",
         "inflationaryvacuumsurvival"
       ],
       "tags": [
@@ -2022,13 +2022,13 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "typeiasupernovaedistanceladder",
+        "bigbangnucleosynthesis",
         "baryonacousticoscillationsoundhorizoncalibrationandthecosmicneutrinomasshubbletensiondegeneracy",
         "flrwcosmology",
         "earlydarkenergyvsquintessenceinresolvingthehubbletension",
+        "standardsirensvscosmicchronometersinresolvingthehubbleconstanttension",
         "baryonacousticoscillations",
-        "bigbangnucleosynthesis",
-        "standardsirensvscosmicchronometersinresolvingthehubbleconstanttension"
+        "typeiasupernovaedistanceladder"
       ],
       "tags": [
         "1"
@@ -2074,11 +2074,11 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "hubbleparameterandcosmicexpansion",
-        "cosmologicalhorizons",
         "gibbonshawkingtemperature",
+        "darkenergycplparametrization",
         "desitterspacetime",
-        "darkenergycplparametrization"
+        "cosmologicalhorizons",
+        "hubbleparameterandcosmicexpansion"
       ],
       "tags": [
         "1"
@@ -2196,6 +2196,27 @@
       "path": "knowledge_base/level_1_fundamental_physics/lattice_gauge_theory_and_numerical_lattice_qcd.md"
     },
     {
+      "id": "lematretolmanbondivoidmodelsandobservationaltestsofcosmichomogeneity",
+      "title": "Lemaître–Tolman–Bondi Void Models and Observational Tests of Cosmic Homogeneity",
+      "level": 1,
+      "category": "level_1_fundamental_physics",
+      "status": "THEORETICAL",
+      "math_status": "MATH_PROVEN",
+      "math_score": "4/4",
+      "dependencies": [],
+      "tags": [
+        "1"
+      ],
+      "sources": [
+        "Tolman, R. C. (1934), 'Effect of Inhomogeneity on Cosmological Models', https://doi.org/10.1073/pnas.20.3.169",
+        "Bondi, H. (1947), 'Spherically Symmetrical Models in General Relativity', https://doi.org/10.1093/mnras/107.5-6.410",
+        "Bolejko, K., Célérier, M.-N., and Krasiński, A. (2011), 'Inhomogeneous cosmological models: exact solutions and their applications', https://doi.org/10.1088/0264-9381/28/16/164002",
+        "Zibin, J. P., and Moss, A. (2011), 'Linear kinetic Sunyaev-Zel'dovich effect and void models for acceleration', https://doi.org/10.1088/0264-9381/28/16/164005",
+        "Moss, A., Zibin, J. P., and Scott, D. (2011), 'Precision cosmology defeats void models for acceleration', https://doi.org/10.1103/PhysRevLett.107.041301"
+      ],
+      "path": "knowledge_base/level_1_fundamental_physics/lematretolmanbondi_void_models_and_observational_tests_of_cosmic_homogeneity.md"
+    },
+    {
       "id": "lisagravitationalwavesandadmphasetransitions",
       "title": "To what extent can future gravitational wave observatories (e.g., LISA) distinguish between ADM-driven first-order phase transitions and other high-energy cosmic events?",
       "level": 1,
@@ -2223,12 +2244,12 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "4/4",
       "dependencies": [
-        "specialrelativity",
-        "gravitationalwavepropagationthroughinhomogeneouscosmologicalbackgroundsluminositydistanceandlensingeffects",
         "earlydarkenergyvsquintessenceinresolvingthehubbletension",
-        "standardmodelextension",
+        "gravitationalwavepropagationthroughinhomogeneouscosmologicalbackgroundsluminositydistanceandlensingeffects",
         "quantumgravity",
-        "gammaraybursts"
+        "standardmodelextension",
+        "gammaraybursts",
+        "specialrelativity"
       ],
       "tags": [
         "1"
@@ -3695,11 +3716,11 @@
       "math_score": "4/4",
       "dependencies": [
         "tidaldeformabilityandlovenumbers",
-        "tolmanoppenheimervolkoffequations",
         "neutronstarequationofstate",
+        "scalartensortheoriesofgravity",
         "generalrelativity",
-        "neutronstarphasetransitions",
-        "scalartensortheoriesofgravity"
+        "tolmanoppenheimervolkoffequations",
+        "neutronstarphasetransitions"
       ],
       "tags": [
         "1"
@@ -3967,8 +3988,8 @@
       "math_score": "2/4",
       "dependencies": [
         "cosmologicalperturbationtheory",
-        "thermalwimpfreezeoutvscannibaldarkmatterinpredictingtherelicabundanceandthematterpowerspectrumcutofftestabilityviaindirectdetectioncmbconstraintsandlymanal",
         "freezeinproduction",
+        "thermalwimpfreezeoutvscannibaldarkmatterinpredictingtherelicabundanceandthematterpowerspectrumcutofftestabilityviaindirectdetectioncmbconstraintsandlymanal",
         "darkmatter"
       ],
       "tags": [
@@ -4018,12 +4039,12 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "4/4",
       "dependencies": [
-        "quantumfieldtheory",
-        "chargeconjugation",
-        "baryogenesisandsakharovconditions",
-        "antimattergravity",
         "electronpositronannihilation",
-        "quantumelectrodynamicsqed"
+        "quantumelectrodynamicsqed",
+        "quantumfieldtheory",
+        "antimattergravity",
+        "baryogenesisandsakharovconditions",
+        "chargeconjugation"
       ],
       "tags": [
         "1"
@@ -4088,10 +4109,10 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "electroweaktheoryofthestandardmodel",
-        "quantumfieldtheory",
+        "stronginteraction",
         "latticegaugetheoryandnumericallatticeqcd",
-        "stronginteraction"
+        "electroweaktheoryofthestandardmodel",
+        "quantumfieldtheory"
       ],
       "tags": [
         "1"
@@ -4137,9 +4158,9 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "quantumfieldtheory",
         "kmscondition",
         "analoggravity",
+        "quantumfieldtheory",
         "unruhdewittdetectors",
         "rindlercoordinates",
         "hawkingradiationandtheblackholeinformationparadox"
@@ -4190,13 +4211,13 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "cosmologicalperturbationtheory",
-        "cosmicmicrowavebackgroundlensingreconstructionandtheintegratedsachswolfeeffectcrosscorrelationtests",
         "darkenergyandexpansionhistory",
-        "thermodynamicarrowoftime",
+        "cosmicmicrowavebackgroundlensingreconstructionandtheintegratedsachswolfeeffectcrosscorrelationtests",
         "perturbedflrwspacetime",
-        "cosmicmicrowavebackgroundradiation",
-        "adiabaticinitialconditions"
+        "adiabaticinitialconditions",
+        "cosmologicalperturbationtheory",
+        "thermodynamicarrowoftime",
+        "cosmicmicrowavebackgroundradiation"
       ],
       "tags": [
         "1"
@@ -4634,11 +4655,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "4/4",
       "dependencies": [
-        "cmbpolarizationanglecalibration",
         "earlydarkenergyvsquintessenceinresolvingthehubbletension",
         "cosmicbirefringence",
-        "dodelsonwidrowsterileneutrinoproductionvsinflationarykineticcouplingmagnetogenesistestabilityviaxraylinesearchescmbfaradayrotationandblazargammaraycascadeconstr",
+        "cmbpolarizationanglecalibration",
         "cmbpolarizationebmodes",
+        "dodelsonwidrowsterileneutrinoproductionvsinflationarykineticcouplingmagnetogenesistestabilityviaxraylinesearchescmbfaradayrotationandblazargammaraycascadeconstr",
         "chernsimonsaxionphotoncoupling"
       ],
       "tags": [
@@ -4971,11 +4992,11 @@
       "math_score": "3/4",
       "dependencies": [
         "mondexternalfieldeffect",
-        "radialaccelerationrelation",
-        "modifiednewtoniandynamicsmondvswimpdarkmatteringalaxyclusterdynamics",
         "sparcgalaxydatabase",
         "cdmhaloconcentrationmassrelationvsaestrelativisticmondinexplainingthebaryonictullyfisherrelationtestabilityviarotationcurvescatterweaklensingprofilesandcmbaco",
-        "lcdmbaryonicfeedback"
+        "modifiednewtoniandynamicsmondvswimpdarkmatteringalaxyclusterdynamics",
+        "lcdmbaryonicfeedback",
+        "radialaccelerationrelation"
       ],
       "tags": [
         "2"
@@ -5304,12 +5325,12 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "lambdacdmcosmologicalconstant",
         "buchertaveragingbackreaction",
-        "typeiasupernovadistanceladder",
-        "baoalcockpaczynskitest",
-        "sandageloebredshiftdrift",
         "thecosmicdistanceladderandhubbleconstanttension",
+        "sandageloebredshiftdrift",
+        "baoalcockpaczynskitest",
+        "typeiasupernovadistanceladder",
+        "lambdacdmcosmologicalconstant",
         "cosmologicalconstantanddarkenergy"
       ],
       "tags": [
@@ -5898,11 +5919,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "supersymmetricparticlesearches",
         "darkmatter",
+        "cosmologicalparametertensions",
         "gaugemediatedsupersymmetrybreaking",
-        "anomalymediatedsupersymmetrybreaking",
-        "cosmologicalparametertensions"
+        "supersymmetricparticlesearches",
+        "anomalymediatedsupersymmetrybreaking"
       ],
       "tags": [
         "2"
@@ -6768,11 +6789,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "causaldynamicaltriangulationsvscausalsettheoryinrecoveringcontinuumspacetime",
-        "functionalrenormalizationgroup",
         "earlydarkenergyvsquintessenceinresolvingthehubbletension",
+        "gravitationalwaveobservations",
+        "functionalrenormalizationgroup",
         "quantumgravity",
-        "gravitationalwaveobservations"
+        "causaldynamicaltriangulationsvscausalsettheoryinrecoveringcontinuumspacetime"
       ],
       "tags": [
         "2"
@@ -6840,13 +6861,13 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "neutronelectricdipolemoment",
-        "thestrongcpproblem",
-        "qcdaxionandaxionlikeparticles",
         "nelsonbarrmechanism",
-        "latticeqcdquarkmasses",
+        "qcdaxionandaxionlikeparticles",
         "axionmisalignmentrelicabundance",
-        "softpqparitysolution"
+        "latticeqcdquarkmasses",
+        "thestrongcpproblem",
+        "softpqparitysolution",
+        "neutronelectricdipolemoment"
       ],
       "tags": [
         "2"
@@ -6903,11 +6924,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "gravitationalwavecosmologystochasticgravitationalwavebackgrounddetectionwithpulsartimingarrays",
         "stochasticgravitationalwavebackgrounds",
-        "firstordercosmologicalphasetransitions",
         "supermassiveblackholebinaries",
-        "cosmicstringsandtopologicaldefects"
+        "firstordercosmologicalphasetransitions",
+        "cosmicstringsandtopologicaldefects",
+        "gravitationalwavecosmologystochasticgravitationalwavebackgrounddetectionwithpulsartimingarrays"
       ],
       "tags": [
         "2"
@@ -6929,13 +6950,13 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "nfwhaloprofile",
-        "cosmicshears8tension",
+        "mimeticgravity",
         "darkmatter",
+        "nfwhaloprofile",
         "dhosttheories",
+        "cosmicshears8tension",
         "gravitationalwavepropagationconstraints",
-        "gravitationallensing",
-        "mimeticgravity"
+        "gravitationallensing"
       ],
       "tags": [
         "2"
@@ -7409,12 +7430,12 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "cosmologicalbootstrap",
-        "cosmicinflationandslowrolldynamics",
-        "isocurvatureperturbationsandentropytocurvatureconversion",
-        "primordialcurvatureperturbations",
         "primordialnongaussianityandthecmbbispectrum",
         "ekpyroticcosmologyandnonsingularbounces",
+        "cosmicinflationandslowrolldynamics",
+        "primordialcurvatureperturbations",
+        "isocurvatureperturbationsandentropytocurvatureconversion",
+        "cosmologicalbootstrap",
         "slowrollinflationvsmatterbouncecosmologyinexplainingprimordialperturbations"
       ],
       "tags": [
@@ -7498,13 +7519,13 @@
       "math_status": "[MATH_CONSISTENT]",
       "math_score": "3.5/4",
       "dependencies": [
-        "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm",
-        "growthratefsigma8",
-        "relativisticsimulationsdifferentiatingsfdmfromlambdacdm",
-        "s8tension",
         "cosmicshear",
+        "s8tension",
+        "darkmatter",
+        "growthratefsigma8",
         "thermalwimpcolddarkmattervsmisalignmentproducedultralightaxiondarkmatterinpredictingthelinearmatterpowerspectrumcutoffandpulsartimingsignatures",
-        "darkmatter"
+        "relativisticsimulationsdifferentiatingsfdmfromlambdacdm",
+        "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm"
       ],
       "tags": [
         "2"
@@ -8171,12 +8192,12 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "darkmatter",
+        "earlymatterdominationentropydilution",
+        "radiationdominatedcosmology",
         "thermalrelicabundance",
         "cmbspectraldistortionsdarksectors",
-        "radiationdominatedcosmology",
-        "earlymatterdominationentropydilution",
         "lymanalphasmallscalestructure",
+        "darkmatter",
         "boltzmannequationexpandinguniverse",
         "thermalwimpfreezeoutvsgravitationalproductionofsuperheavywimpzilladarkmatterinexplainingtherelicabundancetestabilityviadirectdetectionandcosmicraysignatures"
       ],
@@ -8391,11 +8412,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
+        "neutrinooscillations",
+        "neutrinolessdoublebetadecay",
         "typeiiseesawvsinverseseesawinneutrinomassgenerationandcolliderleptonflavorviolationtestability",
         "weinbergoperator",
-        "typeiseesawvsradiativeneutrinomassgeneration",
-        "neutrinolessdoublebetadecay",
-        "neutrinooscillations"
+        "typeiseesawvsradiativeneutrinomassgeneration"
       ],
       "tags": [
         "2"
@@ -9205,10 +9226,10 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "spectralgraphtheory",
-        "causalidentification",
         "cosmicwebmhd",
-        "cosmologicalconstraintsonprimordialmagneticfields"
+        "spectralgraphtheory",
+        "cosmologicalconstraintsonprimordialmagneticfields",
+        "causalidentification"
       ],
       "tags": [
         "3"
@@ -9459,12 +9480,12 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "lcdmcosmology",
-        "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization",
-        "topologicaldataanalysistdaofpersistenthomologyinthemorphologicalevolutionofneuralnetworksvscosmicfilamentarynetworks",
-        "nullmodelsandhypothesistesting",
         "quantumvacuumentanglementanditsroleincosmologicalstructureformation",
-        "regardingthepmfcosmicwebgraphlaplacianhypothesishyp154"
+        "regardingthepmfcosmicwebgraphlaplacianhypothesishyp154",
+        "nullmodelsandhypothesistesting",
+        "topologicaldataanalysistdaofpersistenthomologyinthemorphologicalevolutionofneuralnetworksvscosmicfilamentarynetworks",
+        "lcdmcosmology",
+        "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization"
       ],
       "tags": [
         "3"
@@ -9662,12 +9683,12 @@
       "math_status": "MATH_UNKNOWN",
       "math_score": "3/4",
       "dependencies": [
-        "landauerprinciple",
-        "falsifiableheatdissipationandmutualinformationboundsoncorticalenergybudgetsusingcalorimetricandspiketraindatawithexplicitsiunittracingandprespecifiednullmodels",
         "bremermannlimit",
+        "falsifiabilityandmodeldependentinference",
         "stablecolddarkmatterwithbaryonicfeedbackvsdecayingdarkmatterinresolvingthes8tension",
-        "cosmicwebhalovirialization",
-        "falsifiabilityandmodeldependentinference"
+        "falsifiableheatdissipationandmutualinformationboundsoncorticalenergybudgetsusingcalorimetricandspiketraindatawithexplicitsiunittracingandprespecifiednullmodels",
+        "landauerprinciple",
+        "cosmicwebhalovirialization"
       ],
       "tags": [
         "3"
@@ -9963,11 +9984,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "transferentropyandeffectiveconnectivity",
-        "scalefreenetworksanduniversality",
-        "fluctuationdissipationtheorem",
         "stochasticthermodynamicsandentropyproduction",
-        "cosmicwebfilamentsandvelocityshear"
+        "scalefreenetworksanduniversality",
+        "cosmicwebfilamentsandvelocityshear",
+        "transferentropyandeffectiveconnectivity",
+        "fluctuationdissipationtheorem"
       ],
       "tags": [
         "3"
@@ -10495,6 +10516,27 @@
       "path": "knowledge_base/level_3_emergence_and_intelligence/nontrivial_quantum_coherence_in_biological_photosynthetic_complexes_vs_simulated_decoherence_rates_in_cosmological_largescale_structures.md"
     },
     {
+      "id": "onspectraltopologicalimmunityinkuramotonetworkswithmetabolic",
+      "title": "On Spectral-Topological Immunity in Kuramoto Networks with Metabolic Noise",
+      "level": 3,
+      "category": "level_3_emergence_and_intelligence",
+      "status": "THEORETICAL",
+      "math_status": "MATH_CONSISTENT",
+      "math_score": "3/4",
+      "dependencies": [],
+      "tags": [
+        "3"
+      ],
+      "sources": [
+        "Dörfler, F., & Bullo, F. (2011), 'Synchronization in complex networks of phase oscillators: A survey', https://doi.org/10.1137/100790133",
+        "Maggi, C., et al. (2015), 'Multidimensional stationary probability distribution for interacting active particles', https://doi.org/10.1038/srep10742",
+        "Breakspear, M., Heitmann, S., & Daffertshofer, A. (2010), 'Generative models of cortical oscillations: neurobiological implications of the Kuramoto model', https://doi.org/10.3389/fnhum.2010.00190",
+        "Sen, S., Bag, B. C., Petrosyan, A., & Hu, B. L. (2010), 'Title and DOI/arXiv identifier not supplied in the research report' (full bibliographic details unavailable in the supplied report)",
+        "Bronski, J. C., Carty, T., & DeVille, L. (2020), 'Title and DOI/arXiv identifier not supplied in the research report' (full bibliographic details unavailable in the supplied report)"
+      ],
+      "path": "knowledge_base/level_3_emergence_and_intelligence/on_spectraltopological_immunity_in_kuramoto_networks_with_metabolic.md"
+    },
+    {
       "id": "operationalcriteriaforcosmiccomputationafalsifiableenergylatencyerrorbenchmarkcomparingcosmicwebselforganizationwithbiologicalneuralinformationprocessing",
       "title": "Operational Criteria for Cosmic Computation: A Falsifiable Energy-Latency-Error Benchmark Comparing Cosmic-Web Self-Organization with Biological Neural Information Processing",
       "level": 3,
@@ -10636,11 +10678,11 @@
       "math_status": "MATH_CONSISTENT",
       "math_score": "3/4",
       "dependencies": [
-        "environmentassistedquantumtransport",
         "classicalforstertransportandincoherenthopping",
-        "quantumfisherinformationandquantumcramerraobound",
+        "environmentassistedquantumtransport",
         "leggettgarginequalities",
-        "openquantumsystemsandlindbladdynamics"
+        "openquantumsystemsandlindbladdynamics",
+        "quantumfisherinformationandquantumcramerraobound"
       ],
       "tags": [
         "3"
@@ -10768,12 +10810,12 @@
       "math_status": "MATH_PROVEN",
       "math_score": "4/4",
       "dependencies": [
-        "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization",
-        "topologicaldataanalysistdaofpersistenthomologyinthemorphologicalevolutionofneuralnetworksvscosmicfilamentarynetworks",
-        "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm",
         "observationalselectioneffects",
+        "bottleneckdistance",
         "regardingthepmfcosmicwebgraphlaplacianhypothesishyp154",
-        "bottleneckdistance"
+        "topologicaldataanalysistdaofpersistenthomologyinthemorphologicalevolutionofneuralnetworksvscosmicfilamentarynetworks",
+        "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization",
+        "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm"
       ],
       "tags": [
         "3"
@@ -10971,12 +11013,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "gravitationalwavestandardsirensandthehubbleconstant",
+      "source": "typeiasupernovaeandtheacceleratingexpansionoftheuniverse",
       "target": "cosmicdistancedualityrelationetheringtonreciprocitytheoremanditsobservationaltests",
       "type": "prerequisite"
     },
     {
-      "source": "typeiasupernovaeandtheacceleratingexpansionoftheuniverse",
+      "source": "gravitationalwavestandardsirensandthehubbleconstant",
       "target": "cosmicdistancedualityrelationetheringtonreciprocitytheoremanditsobservationaltests",
       "type": "prerequisite"
     },
@@ -10996,11 +11038,6 @@
       "type": "prerequisite"
     },
     {
-      "source": "cosmicmicrowavebackgroundradiation",
-      "target": "cosmicmicrowavebackgroundanisotropiesandacousticpeakphenomenology",
-      "type": "prerequisite"
-    },
-    {
       "source": "baryonacousticoscillations",
       "target": "cosmicmicrowavebackgroundanisotropiesandacousticpeakphenomenology",
       "type": "prerequisite"
@@ -11011,7 +11048,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "earlydarkenergyvsquintessenceinresolvingthehubbletension",
+      "source": "cosmicmicrowavebackgroundradiation",
+      "target": "cosmicmicrowavebackgroundanisotropiesandacousticpeakphenomenology",
+      "type": "prerequisite"
+    },
+    {
+      "source": "cosmologicalperturbationtheory",
       "target": "cosmologicalconstraintsonprimordialmagneticfields",
       "type": "prerequisite"
     },
@@ -11021,13 +11063,8 @@
       "type": "prerequisite"
     },
     {
-      "source": "cosmologicalperturbationtheory",
+      "source": "earlydarkenergyvsquintessenceinresolvingthehubbletension",
       "target": "cosmologicalconstraintsonprimordialmagneticfields",
-      "type": "prerequisite"
-    },
-    {
-      "source": "standardmodelofparticlephysics",
-      "target": "electroweakprecisiontestsandthehiggsmechanism",
       "type": "prerequisite"
     },
     {
@@ -11041,17 +11078,22 @@
       "type": "prerequisite"
     },
     {
+      "source": "standardmodelofparticlephysics",
+      "target": "electroweakprecisiontestsandthehiggsmechanism",
+      "type": "prerequisite"
+    },
+    {
       "source": "generalrelativity",
       "target": "equivalenceprincipleandexperimentaltestsofuniversalityoffreefall",
       "type": "prerequisite"
     },
     {
-      "source": "standardmodelofparticlephysics",
+      "source": "renormalizationandtherenormalizationgroup",
       "target": "gaugecouplingunificationandrenormalizationgrouprunning",
       "type": "prerequisite"
     },
     {
-      "source": "renormalizationandtherenormalizationgroup",
+      "source": "standardmodelofparticlephysics",
       "target": "gaugecouplingunificationandrenormalizationgrouprunning",
       "type": "prerequisite"
     },
@@ -11076,6 +11118,11 @@
       "type": "prerequisite"
     },
     {
+      "source": "bigbangnucleosynthesis",
+      "target": "hubbletensionindependentcosmicchronometersandthebaryonacousticoscillationinversedistanceladder",
+      "type": "prerequisite"
+    },
+    {
       "source": "baryonacousticoscillationsoundhorizoncalibrationandthecosmicneutrinomasshubbletensiondegeneracy",
       "target": "hubbletensionindependentcosmicchronometersandthebaryonacousticoscillationinversedistanceladder",
       "type": "prerequisite"
@@ -11086,22 +11133,17 @@
       "type": "prerequisite"
     },
     {
-      "source": "baryonacousticoscillations",
-      "target": "hubbletensionindependentcosmicchronometersandthebaryonacousticoscillationinversedistanceladder",
-      "type": "prerequisite"
-    },
-    {
-      "source": "bigbangnucleosynthesis",
-      "target": "hubbletensionindependentcosmicchronometersandthebaryonacousticoscillationinversedistanceladder",
-      "type": "prerequisite"
-    },
-    {
       "source": "standardsirensvscosmicchronometersinresolvingthehubbleconstanttension",
       "target": "hubbletensionindependentcosmicchronometersandthebaryonacousticoscillationinversedistanceladder",
       "type": "prerequisite"
     },
     {
-      "source": "specialrelativity",
+      "source": "baryonacousticoscillations",
+      "target": "hubbletensionindependentcosmicchronometersandthebaryonacousticoscillationinversedistanceladder",
+      "type": "prerequisite"
+    },
+    {
+      "source": "earlydarkenergyvsquintessenceinresolvingthehubbletension",
       "target": "lorentzinvarianceviolationanditsexperimentalconstraints",
       "type": "prerequisite"
     },
@@ -11111,12 +11153,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "earlydarkenergyvsquintessenceinresolvingthehubbletension",
+      "source": "quantumgravity",
       "target": "lorentzinvarianceviolationanditsexperimentalconstraints",
       "type": "prerequisite"
     },
     {
-      "source": "quantumgravity",
+      "source": "specialrelativity",
       "target": "lorentzinvarianceviolationanditsexperimentalconstraints",
       "type": "prerequisite"
     },
@@ -11141,13 +11183,18 @@
       "type": "prerequisite"
     },
     {
+      "source": "quantumelectrodynamicsqed",
+      "target": "thediracequationandthepredictionofantimatter",
+      "type": "prerequisite"
+    },
+    {
       "source": "quantumfieldtheory",
       "target": "thediracequationandthepredictionofantimatter",
       "type": "prerequisite"
     },
     {
-      "source": "quantumelectrodynamicsqed",
-      "target": "thediracequationandthepredictionofantimatter",
+      "source": "latticegaugetheoryandnumericallatticeqcd",
+      "target": "thestandardmodelofparticlephysicsquantumchromodynamicsqcdandthestronginteraction",
       "type": "prerequisite"
     },
     {
@@ -11157,11 +11204,6 @@
     },
     {
       "source": "quantumfieldtheory",
-      "target": "thestandardmodelofparticlephysicsquantumchromodynamicsqcdandthestronginteraction",
-      "type": "prerequisite"
-    },
-    {
-      "source": "latticegaugetheoryandnumericallatticeqcd",
       "target": "thestandardmodelofparticlephysicsquantumchromodynamicsqcdandthestronginteraction",
       "type": "prerequisite"
     },
@@ -11176,12 +11218,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "cosmologicalperturbationtheory",
+      "source": "cosmicmicrowavebackgroundlensingreconstructionandtheintegratedsachswolfeeffectcrosscorrelationtests",
       "target": "thermodynamicsandthelawsofthermodynamicsincosmologythesachswolfeeffect",
       "type": "prerequisite"
     },
     {
-      "source": "cosmicmicrowavebackgroundlensingreconstructionandtheintegratedsachswolfeeffectcrosscorrelationtests",
+      "source": "cosmologicalperturbationtheory",
       "target": "thermodynamicsandthelawsofthermodynamicsincosmologythesachswolfeeffect",
       "type": "prerequisite"
     },
@@ -11206,12 +11248,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "modifiednewtoniandynamicsmondvswimpdarkmatteringalaxyclusterdynamics",
+      "source": "cdmhaloconcentrationmassrelationvsaestrelativisticmondinexplainingthebaryonictullyfisherrelationtestabilityviarotationcurvescatterweaklensingprofilesandcmbaco",
       "target": "cdmbaryonicfeedbackvsmondexternalfieldeffectinexplainingtheradialaccelerationrelationofgalaxies",
       "type": "prerequisite"
     },
     {
-      "source": "cdmhaloconcentrationmassrelationvsaestrelativisticmondinexplainingthebaryonictullyfisherrelationtestabilityviarotationcurvescatterweaklensingprofilesandcmbaco",
+      "source": "modifiednewtoniandynamicsmondvswimpdarkmatteringalaxyclusterdynamics",
       "target": "cdmbaryonicfeedbackvsmondexternalfieldeffectinexplainingtheradialaccelerationrelationofgalaxies",
       "type": "prerequisite"
     },
@@ -11226,17 +11268,17 @@
       "type": "prerequisite"
     },
     {
-      "source": "causaldynamicaltriangulationsvscausalsettheoryinrecoveringcontinuumspacetime",
-      "target": "nonperturbativequantumgravitydebate",
-      "type": "prerequisite"
-    },
-    {
       "source": "earlydarkenergyvsquintessenceinresolvingthehubbletension",
       "target": "nonperturbativequantumgravitydebate",
       "type": "prerequisite"
     },
     {
       "source": "quantumgravity",
+      "target": "nonperturbativequantumgravitydebate",
+      "type": "prerequisite"
+    },
+    {
+      "source": "causaldynamicaltriangulationsvscausalsettheoryinrecoveringcontinuumspacetime",
       "target": "nonperturbativequantumgravitydebate",
       "type": "prerequisite"
     },
@@ -11261,12 +11303,7 @@
       "type": "prerequisite"
     },
     {
-      "source": "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm",
-      "target": "stablecolddarkmatterwithbaryonicfeedbackvsdecayingdarkmatterinresolvingthes8tension",
-      "type": "prerequisite"
-    },
-    {
-      "source": "relativisticsimulationsdifferentiatingsfdmfromlambdacdm",
+      "source": "darkmatter",
       "target": "stablecolddarkmatterwithbaryonicfeedbackvsdecayingdarkmatterinresolvingthes8tension",
       "type": "prerequisite"
     },
@@ -11276,13 +11313,28 @@
       "type": "prerequisite"
     },
     {
-      "source": "darkmatter",
+      "source": "relativisticsimulationsdifferentiatingsfdmfromlambdacdm",
+      "target": "stablecolddarkmatterwithbaryonicfeedbackvsdecayingdarkmatterinresolvingthes8tension",
+      "type": "prerequisite"
+    },
+    {
+      "source": "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm",
       "target": "stablecolddarkmatterwithbaryonicfeedbackvsdecayingdarkmatterinresolvingthes8tension",
       "type": "prerequisite"
     },
     {
       "source": "darkmatter",
       "target": "thermalwimpfreezeoutvscannibaldarkmatterinpredictingtherelicabundanceandthematterpowerspectrumcutofftestabilityviaindirectdetectioncmbconstraintsandlymanal",
+      "type": "prerequisite"
+    },
+    {
+      "source": "neutrinooscillations",
+      "target": "typeiiiseesawvszeebabutwoloopradiativemodelinneutrinomassgenerationtestabilityviadoublychargedscalarandtripletfermioncollidersearchesleptonflavorviolatingdecay",
+      "type": "prerequisite"
+    },
+    {
+      "source": "neutrinolessdoublebetadecay",
+      "target": "typeiiiseesawvszeebabutwoloopradiativemodelinneutrinomassgenerationtestabilityviadoublychargedscalarandtripletfermioncollidersearchesleptonflavorviolatingdecay",
       "type": "prerequisite"
     },
     {
@@ -11296,28 +11348,8 @@
       "type": "prerequisite"
     },
     {
-      "source": "neutrinolessdoublebetadecay",
-      "target": "typeiiiseesawvszeebabutwoloopradiativemodelinneutrinomassgenerationtestabilityviadoublychargedscalarandtripletfermioncollidersearchesleptonflavorviolatingdecay",
-      "type": "prerequisite"
-    },
-    {
-      "source": "neutrinooscillations",
-      "target": "typeiiiseesawvszeebabutwoloopradiativemodelinneutrinomassgenerationtestabilityviadoublychargedscalarandtripletfermioncollidersearchesleptonflavorviolatingdecay",
-      "type": "prerequisite"
-    },
-    {
       "source": "cosmologicalconstraintsonprimordialmagneticfields",
       "target": "academyliteraturefellowhasdeliveredourcommissionedanalysis",
-      "type": "prerequisite"
-    },
-    {
-      "source": "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization",
-      "target": "distinguishingemergentcosmicwebselforganizationfromcdmgravitationalgrowthusingtopologicalnullmodels",
-      "type": "prerequisite"
-    },
-    {
-      "source": "topologicaldataanalysistdaofpersistenthomologyinthemorphologicalevolutionofneuralnetworksvscosmicfilamentarynetworks",
-      "target": "distinguishingemergentcosmicwebselforganizationfromcdmgravitationalgrowthusingtopologicalnullmodels",
       "type": "prerequisite"
     },
     {
@@ -11331,8 +11363,13 @@
       "type": "prerequisite"
     },
     {
-      "source": "falsifiableheatdissipationandmutualinformationboundsoncorticalenergybudgetsusingcalorimetricandspiketraindatawithexplicitsiunittracingandprespecifiednullmodels",
-      "target": "falsifiablebremermannlandauerboundsonsustainedcomputationratesincorticaltissueadimensionallyconsistentcomparisonagainstdissipationlimitsincosmicwebgravitational",
+      "source": "topologicaldataanalysistdaofpersistenthomologyinthemorphologicalevolutionofneuralnetworksvscosmicfilamentarynetworks",
+      "target": "distinguishingemergentcosmicwebselforganizationfromcdmgravitationalgrowthusingtopologicalnullmodels",
+      "type": "prerequisite"
+    },
+    {
+      "source": "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization",
+      "target": "distinguishingemergentcosmicwebselforganizationfromcdmgravitationalgrowthusingtopologicalnullmodels",
       "type": "prerequisite"
     },
     {
@@ -11341,7 +11378,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization",
+      "source": "falsifiableheatdissipationandmutualinformationboundsoncorticalenergybudgetsusingcalorimetricandspiketraindatawithexplicitsiunittracingandprespecifiednullmodels",
+      "target": "falsifiablebremermannlandauerboundsonsustainedcomputationratesincorticaltissueadimensionallyconsistentcomparisonagainstdissipationlimitsincosmicwebgravitational",
+      "type": "prerequisite"
+    },
+    {
+      "source": "regardingthepmfcosmicwebgraphlaplacianhypothesishyp154",
       "target": "robustnessofcosmicwebpersistenthomologytoobservationalselectioneffectsandbaryonicfeedback",
       "type": "prerequisite"
     },
@@ -11351,12 +11393,12 @@
       "type": "prerequisite"
     },
     {
-      "source": "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm",
+      "source": "amultiscalepersistenthomologytestoftopologicaluniversalityincosmicwebselforganization",
       "target": "robustnessofcosmicwebpersistenthomologytoobservationalselectioneffectsandbaryonicfeedback",
       "type": "prerequisite"
     },
     {
-      "source": "regardingthepmfcosmicwebgraphlaplacianhypothesishyp154",
+      "source": "hydrodynamicsimulationsbaryonicfeedbacksfdmsidm",
       "target": "robustnessofcosmicwebpersistenthomologytoobservationalselectioneffectsandbaryonicfeedback",
       "type": "prerequisite"
     },

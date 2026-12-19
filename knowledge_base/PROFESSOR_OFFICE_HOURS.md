@@ -12,9 +12,30 @@
 
 ---
 
-## 📬 Pending Student Inquiries (0)
+## 📬 Pending Student Inquiries (1)
 
-*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
+| ID | Level | Concept | Initiator | Question |
+|---|---|---|---|---|
+| `adv-20261219-1e1620` | L2 | **Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints** | UniverseFlow Orchestrator | Concept 'Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
+
+### Detailed Inquiries
+
+#### 🔍 Inquiry: `adv-20261219-1e1620` — Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
+- **Timestamp**: `2026-12-19T01:24:21.029864+00:00`
+- **Level**: Level 2
+- **Reason Code**: `mathematical_flaw_or_inconsistency`
+- **Question**: Concept 'Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Scientific Rationale**: The Skeptic score of 5/5 meets the threshold, and the math score of 3/4 meets the approval floor. The identified errors are localized numerical or derivation corrections that are explicitly fixed in the debate and carried into the archive notes. They do not undermine the core comparison. More than 3 independent sources were used, and both theories are consistently labelled [THEORETICAL] because neither has a detection, only exclusion bounds.
+
+Math gate: approval blocked because the Math Physicist's tool-verified report contains math_status is MATH_FLAWED; 1 INCONSISTENT verdict(s); 2 STEP_INVALID verdict(s); 2 LIMIT_MISMATCH verdict(s). Correct the flagged equations/derivation steps and re-verify.
+- **Agent Blockers**:
+  * Researcher: Re-derive all Gμ, wake, lensing and Ω_str numbers with m_Pl and correct units
+  * Researcher: Restate the EDGES comparison using the correct T_gas floor
+  * Math Physicist: Rederive the magnetogenesis super-horizon mode solution A∝∫dτ/f² and the resulting B_λ0 estimate
+  * Math Physicist: Restore the ρ_c normalization in the GW spectrum (A5) and fix the Π_B normalization
+
+> **To answer**: `python scripts/consult_professor.py answer adv-20261219-1e1620 "Your guidance"`
+
 
 ---
 
