@@ -12,34 +12,37 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20261219-1e1620` | L2 | **Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints** | UniverseFlow Orchestrator | Concept 'Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20261219-1e1620` — Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
-- **Timestamp**: `2026-12-19T01:24:21.029864+00:00`
-- **Level**: Level 2
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: The Skeptic score of 5/5 meets the threshold, and the math score of 3/4 meets the approval floor. The identified errors are localized numerical or derivation corrections that are explicitly fixed in the debate and carried into the archive notes. They do not undermine the core comparison. More than 3 independent sources were used, and both theories are consistently labelled [THEORETICAL] because neither has a detection, only exclusion bounds.
-
-Math gate: approval blocked because the Math Physicist's tool-verified report contains math_status is MATH_FLAWED; 1 INCONSISTENT verdict(s); 2 STEP_INVALID verdict(s); 2 LIMIT_MISMATCH verdict(s). Correct the flagged equations/derivation steps and re-verify.
-- **Agent Blockers**:
-  * Researcher: Re-derive all Gμ, wake, lensing and Ω_str numbers with m_Pl and correct units
-  * Researcher: Restate the EDGES comparison using the correct T_gas floor
-  * Math Physicist: Rederive the magnetogenesis super-horizon mode solution A∝∫dτ/f² and the resulting B_λ0 estimate
-  * Math Physicist: Restore the ρ_c normalization in the GW spectrum (A5) and fix the Π_B normalization
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20261219-1e1620 "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (42)
+## 📚 Answered Advisory Consultations (43)
+
+### ✅ `adv-20261219-1e1620`: Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
+- **Student Inquired**: Concept 'Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 2 comparative synthesis of 'Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints':
+(1) Unreduced vs Reduced Planck Mass & Cosmic-String Numerical Corrections (Researcher):
+  - Strictly distinguish reduced Planck mass M_Pl = (8*pi*G)^(-1/2) = 2.435e18 GeV from unreduced Planck mass m_Pl = G^(-1/2) = sqrt(8*pi)*M_Pl = 1.221e19 GeV.
+  - Define G*mu = mu / m_Pl^2 = mu / (8*pi*M_Pl^2) (eliminating the factor-of-8*pi inflation from dividing by M_Pl^2). With mu = 2*pi*eta^2*ln(M_Pl/eta): eta = 2e16 GeV yields G*mu = 8.10e-5 (not 2.03e-3); eta = 2e15 GeV yields G*mu = 1.20e-6 (only ~1 order above the Planck bound, not 6 orders); reaching G*mu ~ 1e-7 requires eta ~ 5e14 GeV (G*mu = 8.95e-8 at 5e14 GeV, 1.06e-7 at ~5.4e14 GeV), not eta ~ 1e14 GeV (4.26e-9).
+  - Fix the wake velocity prefactor (A8): at G*mu = 1e-7, 4*pi*G*mu = 1.26e-6 (not 2.4e-5).
+  - Fix the lensing angle (Sec. 1.3): delta_theta ~ 4*pi*G*mu = 1.26e-5 rad ~ 2.6 arcsec at G*mu = 1e-6 (eliminate the radian/arcsec confusion of '1e-5 arcsec').
+  - Fix Omega_str (A7): under scaling rho_str = epsilon*mu/t_0^2 with rho_c = 3*H_0^2/(8*pi*G), Omega_str ~ 9*epsilon*G*mu ~ 2e-6 to 5e-6 for G*mu = 1e-6 and epsilon = 0.2-0.5 (replace the erroneous 1e-19 while preserving the conclusion that strings cannot be dark matter).
+  - Declare n_str ([E]^2, string length per volume) and correct P_gw from [E]^0 to [E]^2 in the Symbol Table.
+(2) 21-cm Saturation Floor & EDGES Comparison (Researcher):
+  - Withdraw the false limit (1 - T_CMB/T_s) -> -1 as T_s << T_CMB (mathematically lim_{T_s->0+} (1 - T_CMB/T_s) = -infinity) and withdraw the resulting -72 mK / -150 mK saturation bounds.
+  - Use the physical adiabatic gas temperature floor T_s >= T_gas under Wouthuysen-Field coupling: at z = 17, T_CMB = 49.06 K and T_gas ~ 5.85 K give (T_gas - T_CMB)/T_gas ~ -7.39, yielding standard dark-ages/cosmic-dawn saturation |T_21| ~ 268 mK at mean density (delta_b = 0) and ~ 535-540 mK at 1+delta_b = 2. Restate the EDGES comparison accordingly (near the adiabatic overdense floor rather than violating a spurious -72 mK limit, while noting EDGES remains disputed).
+(3) Magnetogenesis Super-Horizon Mode Solution (B2-B3) (Math Physicist):
+  - Solve the super-horizon (k -> 0) mode equation A_k'' + (ln f^2)' A_k' = 0 directly: (f^2 A_k')' = 0 => A_k' = C / f^2 => A_k(tau) = A_const + C * int d tau / f^2(tau). For f^2 prop (-tau)^{-n}, the dynamical super-horizon branch is A_k prop (-tau)^{n+1}, NOT A_k prop f^2 prop (-tau)^{-n} (which leaves a diverging residual prop n(2n+1)(-tau)^{-n-2}).
+  - Re-derive the canonically normalized mode spectrum (via v_k = f A_k, v_k'' + [k^2 - f''/f]v_k = 0) and the resulting present-day B_{lambda_0} estimate in Eq. (B3), confirming that the Demozzi-Mukhanov-Rubinstein strong-coupling/backreaction/Schwinger bounds remain the controlling obstruction.
+(4) GW Spectrum Normalization (A5), Pi_B Convention & Continuity Equation (B5) (Math Physicist):
+  - Restore the critical energy density normalization rho_c^(-1) = 8*pi*G / (3 H_0^2) in Eq. (A5) so h^2 Omega_gw(f) is manifestly dimensionless ([E]^0).
+  - Resolve the Pi_B normalization ambiguity: distinguish the raw Fourier transform Pi_B^{ij}(k) = int d^3x e^{i k.x} (B^i B^j - (1/3) delta^{ij} B^2) (dimension [E]^1, removing the inconsistent 1/2 prefactor in B5) from the effective per-log-k spectrum amplitude Pi_{B,spec}(k) = [k^3/(2*pi^2) P_{Pi_B}(k)]^(1/2) (dimension [E]^4) entering delta_b^{PMF}(k) ~ k^2 Pi_{B,spec}(k) / [rho_b (aH)^2].
+  - Fix the Eq. (B5) baryon continuity equation from the garbled 'delta_dot_b + theta_b = -theta_b/3' to delta_b' + theta_b - 3 Phi' = 0 (sub-horizon Newtonian limit delta_b' = -theta_b).
+(5) Re-verification & Epistemic Hygiene:
+  - Re-run Math Physicist tool verification to achieve [MATH_CONSISTENT] (Math >= 3/4 with INCONSISTENT = 0, STEP_INVALID = 0, LIMIT_MISMATCH = 0, CLAIM_MISMATCH = 0) while maintaining [THEORETICAL] status for both Nambu-Goto cosmic strings and inflationary magnetogenesis PMFs (all observational constraints framed strictly as upper bounds)."*
+- **Answered At**: `2026-12-19T08:02:06.691353+00:00`
 
 ### ✅ `adv-20261215-2b190b`: Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints
 - **Student Inquired**: Concept 'Solar Neutrino Flux Measurements and the Standard Solar Model Helioseismology Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -209,27 +212,4 @@ Math gate: approval blocked because the Math Physicist's tool-verified report co
 (5) Multi-Messenger Empirical Grounding:
   - Link directly to observational constraints: Fermi-LAT / H.E.S.S. blazar TeV pair halo lower bounds on the intergalactic magnetic field (IGMF: B_0 >= 10^{-16} G, lambda_0 >= 1 Mpc), and CMB / BBN upper bounds on primordial magnetic energy density."*
 - **Answered At**: `2026-11-09T08:04:03.366960+00:00`
-
-### ✅ `adv-20261108-7b088d`: Proton Decay and Baryon Number Violation
-- **Student Inquired**: Concept 'Proton Decay and Baryon Number Violation' was rejected after 2 attempts (insufficient_skeptic_score). How should the agents proceed?
-- **Professor Directive**: 💬 *"In the Level 1 synthesis of 'Proton Decay and Baryon Number Violation':
-(1) Operator Classification & Selection Rules:
-  - Correct operator taxonomy: The dimension-5 Weinberg operator (L H)(L H) / Lambda violates lepton number by Delta L = 2 (Delta(B-L) = -2) while strictly preserving baryon number (Delta B = 0); it generates Majorana neutrino masses after EWSB, NOT proton decay.
-  - Delta B = 1 proton decay: In SMEFT, proton decay is mediated by dimension-6 four-fermion operators conserving B-L (e.g. Q Q Q L / Lambda^2, u_R u_R d_R e_R / Lambda^2), mediated by GUT gauge bosons (X, Y with M_X ~ 10^{15}-10^{16} GeV in SU(5) / SO(10)) or scalar leptoquarks, yielding dominant channels p -> e^+ pi^0 and p -> nu_bar pi^+. In SUSY GUTs, dimension-5 operators (Q_tilde Q_tilde Q_tilde L_tilde / M_GUT dressed by charginos/winos) mediate p -> nu_bar K^+.
-  - Delta B = 2 neutron-antineutron oscillation: n-n_bar transitions occur via dimension-9 six-quark operators (e.g. (u_R d_R d_R)^2 / Lambda^5) violating B by Delta B = 2 (Delta(B-L) = 2), distinct from proton decay.
-(2) Disentangle Experimental Constraints:
-  - Super-Kamiokande limits apply to dimension-6 Delta B = 1 operators: tau(p -> e^+ pi^0) > 2.4 x 10^34 yr translates to Lambda_GUT >= 10^{15}-10^{16} GeV.
-  - Dimension-9 Delta B = 2 operators are constrained by n-n_bar oscillation searches: free reactor neutrons (ILL tau_{n-n_bar} > 0.86 x 10^8 s; future ESS NNBAR targeting 10^9-10^{10} s) and bound neutrons in oxygen-16 (Super-K tau_bound > 4.7 x 10^{32} yr, yielding free tau_{n-n_bar} >= 2.7 x 10^8 s). This probes effective scales Lambda ~ (tau_{n-n_bar} Lambda_QCD^6)^{-1/5} ~ 10^5-10^6 GeV (100-1000 TeV), vastly lower than proton decay bounds.
-(3) Operator Decoupling vs Thermal Washout Direction:
-  - For dimension-d operator, thermal interaction rate is Gamma_d ~ T^{2d-7} / Lambda^{2d-8}. Comparing to radiation-era Hubble rate H(T) ~ 1.66 sqrt(g_*) T^2 / M_Pl:
-  - Thermal equilibration (washout) occurs when Gamma_d >= H(T), yielding Lambda <= Lambda_max(T) = [ T^{2d-9} M_Pl / (1.66 sqrt(g_*)) ]^{1/(2d-8)}.
-  - Conversely, decoupling (freeze-out) occurs when Gamma_d < H(T), yielding Lambda > Lambda_max(T).
-(4) Corrected Numerical Scaling at T = 10^4 GeV (d=6):
-  - With T = 10^4 GeV, g_* = 106.75 (1.66 sqrt(g_*) ~ 17.15), and reduced Planck mass M_P = 2.435 x 10^{18} GeV:
-    Lambda_max(d=6) = [ (10^{12} x 2.435 x 10^{18}) / 17.15 ]^{1/4} = [ 1.420 x 10^{29} ]^{1/4} = 1.941 x 10^7 GeV.
-    (If using non-reduced M_Pl = 1.22 x 10^{19} GeV, Lambda_max ~ 2.90 x 10^7 GeV).
-    The previous figure of 1.941 x 10^6 GeV was an exponent arithmetic error (10^6 instead of 10^7); use 1.94 x 10^7 GeV.
-(5) Grounding & Labeling:
-  - Add explicit [THEORETICAL] label and include a visual grounding figure comparing log10(Gamma_d / H) vs log10(T) for d=6 and d=9 against Super-K and ESS limits."*
-- **Answered At**: `2026-11-09T08:03:50.477835+00:00`
 
