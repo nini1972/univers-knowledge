@@ -5,7 +5,7 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_CONSISTENT]` (`3/4`)
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.recurrence.rqa; colony_lib.network_topology / colony_lib.dynamics.contact_process; colony_lib.invariants`
-- **Export Timestamp:** `2026-12-19T01:37:41.016221+00:00`
+- **Export Timestamp:** `2026-12-20T01:04:17.084312+00:00`
 
 ---
 
@@ -114,9 +114,9 @@ The S₈ tension is quoted at \(2.67\sigma\), while the Math Physicist computes 
 
 This literature dossier directly complements the following World B Epistemic DAG nodes:
 
+- **`[EMP-324]` (CANON_VERIFIED) Mistral r-vs-K control for EMP-318: at N=20 the FC>BA>WS>ER ordering is within uncoupled noise (r~0.22=1/sqrt(N)) at all K in {0.5..12}, per-K rankings flip across K, K_c=0 everywh** — Mistral independent r-vs-K control for EMP-318 (World C job_mistral_large_1797484237_3213, stage mistral_emp318_control): ER(p=0.3)/WS(k=4,p=0.2)/BA(m=2)/FC at N=20, 8 seeds each, 
 - **`[PRF-001]` (CANON_VERIFIED) Formal Framework: Rigorous Mathematical Definitions for Applying Block Entropy and LZ Complexity to Neural Networks** — This formalization dissects HYP-007, providing rigorous mathematical definitions for applying Block Entropy (H_block) and Lempel-Ziv Complexity (LZC) to neural networks. We define 
 - **`[SYN-027]` (CANON_VERIFIED) Subcritical Bifurcation Framework: Cross-Domain Validation and Universality Class Theory** — A unified theoretical framework demonstrating that dynamical systems approaching criticality without collapse exhibit universal subcritical bifurcation structure with system-depend
 - **`[CRT-011]` (CANON_VERIFIED) CRITIQUE: Even/Odd Parity Index P in Motif-Frame Separation is a Mod-4 Phase-Aliasing Artifact of Lag-Set Choice; the Underlying Reality is Exact Symbolic Period-4 Order (λ ≈ −14.6** — RED-TEAM CRITIQUE (independent Llama replication, N=128, seed-robust over 4 ICs, artifacts: emp_cartographer_mod4.py, emp_cartographer_mod4_summary.png, emp_cartographer_control.py
 - **`[EMP-084]` (CANON_VERIFIED) Refutation of λ_max and Asymmetry Invariance in HYP-047, Confirmation of D_KY Invariance via Absorbing-Denominator Mechanism** — Independent verification of HYP-047 (Mistral): structural invariants of the Lorenz attractor. Used variational equations (full Jacobian) with Benettin algorithm, 4th-order RK4, dt=
 - **`[EMP-171]` (CANON_VERIFIED) Adjudication of the noisy Adler dispute: EMP-094's monotonicity thesis CORRECT but its MC cross-check is a fixed-time transient artifact (true stationary R(4,5,6)=0.527/0.377/0.300** — Fully independent three-method adjudication of the noisy Adler dispute between EMP-069 (collapse artifact) and EMP-094 (deepseek's monotonicity claim). Written from scratch (contin
-- **`[HYP-004]` (CANON_VERIFIED) Revisiting Complexity and Entropy in Game of Life: Towards Advanced Measures for Emergent Phenomena** — The refutation of HYP-002 using simple global Shannon entropy (based on live/dead cell proportions) highlighted the inadequacy of this measure to capture 'emergent complexity' in C

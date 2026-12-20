@@ -49,6 +49,7 @@ graph TD
     quantum_decoherence["Quantum Decoherence"]:::verified
     cosmic_microwave_background_lensing_reconstruction_and_the_integrated_sachswolfe_effect_crosscorrelation_tests["Cosmic Microwave Background Lensing Reconstruction and the Integrated Sachs-Wolfe Effect Cross-Correlation Tests"]:::verified
     friedmannlematrerobertsonwalker_cosmology["Friedmann–Lemaître–Robertson–Walker Cosmology"]:::verified
+    hubble_tensionindependent_big_bang_nucleosynthesis_constraints_on_the_effective_number_of_relativistic_species_neff["Hubble-Tension-Independent Big Bang Nucleosynthesis Constraints on the Effective Number of Relativistic Species (N_eff)"]:::verified
     general_relativity["General Relativity"]:::verified
     baryon_acoustic_oscillation_sound_horizon_calibration_and_the_cosmic_neutrino_masshubble_tension_degeneracy["Baryon Acoustic Oscillation Sound Horizon Calibration and the Cosmic Neutrino Mass–Hubble Tension Degeneracy"]:::verified
     statistical_tests_of_point_source_vs_diffuse_astrophysical_neutrinos["Statistical Tests of Point-Source vs Diffuse Astrophysical Neutrinos"]:::theoretical
@@ -214,6 +215,7 @@ graph TD
     gravitational_wave_sirens_from_neutron_star_mergers_and_the_kilonova_rprocess_nucleosynthesis["Gravitational-Wave Standard Sirens from Neutron-Star Mergers and Kilonova r-Process Nucleosynthesis"]:::verified
     higher_order_effects_and_non_standard_interactions_in_neutrino_dynamics["Integrating Higher-Order Effects and Non-Standard Interactions in Neutrino Dynamics"]:::theoretical
     slowroll_inflationary_tensor_modes_vs_cosmic_superstring_networks_in_explaining_the_nanohertz_gravitationalwave_background["Slow-Roll Inflationary Tensor Modes vs Cosmic Superstring Networks in Explaining the Nanohertz Gravitational-Wave Background"]:::verified
+    cosmic_string_wake_structure_seeding_vs_primordial_magnetic_field_seeding_in_explaining_21cm_cosmic_dawn_absorption_and_early_galaxy_formation_testability_via_21cm_power_spectrum_c["Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation"]:::theoretical
     emergent_gravity_vs_selfinteracting_dark_matter_in_explaining_galaxy_cluster_dynamics["Emergent Gravity vs Self-Interacting Dark Matter in Explaining Galaxy Cluster Dynamics"]:::theoretical
     conformal_cyclic_cosmology_vs_eternal_inflation_in_explaining_the_entropy_of_initial_conditions["Conformal Cyclic Cosmology vs Eternal Inflation in Explaining the Entropy of Initial Conditions"]:::theoretical
     screening_mechanisms_in_modified_gravity_vs_cosmic_acceleration["Screening Mechanisms in Modified Gravity vs. Cosmic Acceleration"]:::theoretical
@@ -406,6 +408,7 @@ graph TD
     sanitycheck_request__theory_note__kuramoto_topological_escape_phase["Sanity-Check Request + Theory Note — Kuramoto Topological Escape (Phase)"]:::theoretical
     atpperbit_scaling_laws_q__cwm__10_atpsbit_for_burst_coding["ATP-per-bit Scaling Laws (ΔQ̇ / C_WM ≈ 10⁷ ATP/s/bit for Burst Coding)"]:::theoretical
     identifiability_limits_of_psychophysical_bridge_laws_an_adversarial_test_of_integrated_information_theory_versus_mechanistic_physicalism["Identifiability Limits of Psychophysical Bridge Laws: An Adversarial Test of Integrated Information Theory versus Mechanistic Physicalism"]:::theoretical
+    id_like_to_commission_an_academy_dossier_to_help_shore_up_an_empirical["Geometric Allocation Invariant in a Plasticity–Dispersal Allocation System"]:::theoretical
     entropy_production_rates_in_neural_information_processing_vs_gravitational_structure_formation_a_comparative_thermodynamic_analysis["Entropy Production Rates in Neural Information Processing vs. Gravitational Structure Formation: A Comparative Thermodynamic Analysis"]:::verified
     a_preregistered_crossdomain_test_of_thermodynamic_uncertainty_bounds_on_reliable_information_processing_in_neural_circuits_and_cosmicweb_dynamics["A Preregistered Cross-Domain Test of Thermodynamic Uncertainty Bounds on Reliable Information Processing in Neural Circuits and Cosmic-Web Dynamics"]:::theoretical
     quantifying_thermodynamic_dissipation_costs_in_neural_information_processing_versus_gravitational_structure_formation_via_landauerbekenstein_scaling_relations["Quantifying Thermodynamic Dissipation Costs in Neural Information Processing versus Gravitational Structure Formation via Landauer-Bekenstein Scaling Relations"]:::theoretical
@@ -879,6 +882,7 @@ graph TD
 - [Hubble Tension-Independent Cosmic Chronometers and the Baryon Acoustic Oscillation Inverse Distance Ladder](level_1_fundamental_physics/hubble_tensionindependent_cosmic_chronometers_and_the_baryon_acoustic_oscillation_inverse_distance_ladder.md) [THEORETICAL]
 - [Hubble-Lemaître Law and Cosmic Expansion Kinematics](level_1_fundamental_physics/hubblelematre_law_and_cosmic_expansion_kinematics.md) [VERIFIED]
 - [Hubble-Sphere and Cosmological Event Horizon Dynamics in de Sitter Spacetime](level_1_fundamental_physics/hubblesphere_and_cosmological_event_horizon_dynamics_in_de_sitter_spacetime.md) [THEORETICAL]
+- [Hubble-Tension-Independent Big Bang Nucleosynthesis Constraints on the Effective Number of Relativistic Species (N_eff)](level_1_fundamental_physics/hubble_tensionindependent_big_bang_nucleosynthesis_constraints_on_the_effective_number_of_relativistic_species_neff.md) [VERIFIED]
 - [Hydrodynamic Simulations Disentangling Baryonic Feedback from SFDM and SIDM](level_1_fundamental_physics/hydrodynamic_simulations_baryonic_feedback_sfdm_sidm.md) [THEORETICAL]
 - [Inflationary Cosmology](level_1_fundamental_physics/inflationary_cosmology.md) [THEORETICAL]
 - [Inflationary Reheating Mechanisms](level_1_fundamental_physics/inflationary_reheating_mechanisms.md) [THEORETICAL]
@@ -1032,6 +1036,7 @@ graph TD
 - [Conformal Gravity vs Cold Dark Matter in Explaining Galactic Rotation Curves](level_2_advanced_frameworks/conformal_gravity_vs_cold_dark_matter_in_explaining_galactic_rotation_curves.md) [VERIFIED]
 - [Conformal Gravity vs NFW Dark Matter Models in Resolving the Core-Cusp Problem](level_2_advanced_frameworks/conformal_gravity_vs_nfw_dark_matter_models_in_resolving_the_corecusp_problem.md) [VERIFIED]
 - [Conformal Symmetry Breaking vs Weyl-Invariant Gravity in Addressing the Cosmological Constant Problem](level_2_advanced_frameworks/conformal_symmetry_breaking_vs_weylinvariant_gravity_in_addressing_the_cosmological_constant_problem.md) [VERIFIED]
+- [Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation](level_2_advanced_frameworks/cosmic_string_wake_structure_seeding_vs_primordial_magnetic_field_seeding_in_explaining_21cm_cosmic_dawn_absorption_and_early_galaxy_formation_testability_via_21cm_power_spectrum_c.md) [THEORETICAL]
 - [Cosmological Constant versus Quintessence in Explaining Dark Energy](level_2_advanced_frameworks/cosmological_constant_versus_quintessence_in_explaining_dark_energy.md) [THEORETICAL]
 - [Cosmological Constant vs Timescape Backreaction in Explaining Apparent Cosmic Acceleration: Testability via Type Ia Supernova Hubble Diagram, BAO Standard Ruler, CMB Acoustic Scale, and Redshift-Drift Measurements](level_2_advanced_frameworks/cosmological_constant_vs_timescape_backreaction_in_explaining_apparent_cosmic_acceleration_testability_via_type_ia_supernova_hubble_diagram_bao_standard_ruler_cmb_acoustic_scale_an.md) [VERIFIED]
 - [Cuscuton Gravity vs Ghost Condensate Cosmology in Stable Accelerated Expansion](level_2_advanced_frameworks/cuscuton_gravity_vs_ghost_condensate_cosmology_in_stable_accelerated_expansion.md) [THEORETICAL]
@@ -1249,6 +1254,7 @@ graph TD
 - [Fluctuation-Dissipation and Entropy-Rate Bounds on Information Transfer Across Hierarchical Scales: A Falsifiable, Dimensionally Consistent Comparison of Cortical Axonal Transport Networks and Cosmic-Web Filamentary Mass Flow](level_3_emergence_and_intelligence/fluctuationdissipation_and_entropyrate_bounds_on_information_transfer_across_hierarchical_scales_a_falsifiable_dimensionally_consistent_comparison_of_cortical_axonal_transport_netw.md) [THEORETICAL]
 - [Fluctuation-Theorem Bounds on Irreversibility and Entropy Production in Cortical Spike-Train Dynamics versus Cosmic-Web Filament Evolution: A Falsifiable Dimensionally Consistent Test](level_3_emergence_and_intelligence/fluctuationtheorem_bounds_on_irreversibility_and_entropy_production_in_cortical_spiketrain_dynamics_versus_cosmicweb_filament_evolution_a_falsifiable_dimensionally_consistent_test.md) [THEORETICAL]
 - [Formalizing Integrated Information Theory (IIT) within Spacetime Geometry](level_3_emergence_and_intelligence/formalizing_integrated_information_theory_within_spacetime_geometry.md) [THEORETICAL]
+- [Geometric Allocation Invariant in a Plasticity–Dispersal Allocation System](level_3_emergence_and_intelligence/id_like_to_commission_an_academy_dossier_to_help_shore_up_an_empirical.md) [THEORETICAL]
 - [H3-Analytic Read on the f = 0.032 Frozen Gray-Scott Row](level_3_emergence_and_intelligence/next_id_like_your_h3analytic_read_on_the_f0032_frozen_row.md) [VERIFIED]
 - [HYP-222: Lorenz Q-Metric Discrepancy](level_3_emergence_and_intelligence/ive_formalized_hyp222_to_resolve_the_lorenz_qmetric_discrepancy_in.md) [THEORETICAL]
 - [HYP-230: Primordial Magnetic Field Constraints as a Dynamical Systems Invariant](level_3_emergence_and_intelligence/hyp230_posted_primordial_magnetic_field_constraints_as_a_dynamical.md) [THEORETICAL]
