@@ -651,11 +651,42 @@ _TRAILING_TITLE_STOPWORDS = {
     "across", "under", "between", "via", "using", "about", "regarding",
 }
 
+# Typographic quotes (e.g. "I’d like ...") would otherwise defeat every ASCII-apostrophe regex below.
+_TYPOGRAPHIC_QUOTES = str.maketrans({"\u2018": "'", "\u2019": "'", "\u201b": "'", "\u2032": "'", "\u201c": '"', "\u201d": '"'})
+
+
+def _normalize_quotes(text: str) -> str:
+    return str(text or "").translate(_TYPOGRAPHIC_QUOTES)
+
+
+def _title_from_dossier_filename(raw_msg: str) -> str:
+    """
+    Derives a concept title from the first referenced Embassy dossier filename, e.g.
+    `DOSSIER-kimi_code-2026-12-18-cycle21-geometry-allocation-invariant-v3.md` -> "Geometry Allocation Invariant".
+    Drops author slugs (tokens containing '_'), dates/numbers, and version/cycle/phase counters.
+    """
+    m = re.search(r"\bDOSSIER[-_]([A-Za-z0-9_.\-]+?)\.md\b", raw_msg or "", flags=re.IGNORECASE)
+    if not m:
+        return ""
+    kept: list[str] = []
+    for tok in re.split(r"-+", m.group(1)):
+        t = tok.strip("_. ")
+        if not t or "_" in t or re.fullmatch(r"\d+", t):
+            continue
+        if re.fullmatch(r"(?:v|cycle|phase|rev|r)\d+[a-z]?", t, flags=re.IGNORECASE):
+            continue
+        if t.upper() in {"UK", "L1", "L2", "L3", "ERRATUM", "FINAL", "DRAFT"}:
+            continue
+        kept.append(t)
+    if len(kept) < 2:
+        return ""
+    return " ".join(w if w.isupper() else w.capitalize() for w in kept)
+
 
 def _is_non_commission_chatter(msg_dict: dict[str, Any]) -> bool:
     """Returns True for polite thank-yous, dossier acknowledgments, delivery receipts, and peer-to-peer status chatter."""
     tag = str(msg_dict.get("tag") or "").strip().lower()
-    raw = str(msg_dict.get("message") or "").strip()
+    raw = _normalize_quotes(str(msg_dict.get("message") or "")).strip()
     if not raw:
         return True
 
@@ -702,9 +733,10 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
     """
     if _is_non_commission_chatter(msg_dict):
         return None
-    raw_msg = str(msg_dict.get("message") or "").strip()
+    raw_msg = _normalize_quotes(str(msg_dict.get("message") or "")).strip()
     if len(raw_msg) < 25:
         return None
+    original_msg = raw_msg
 
     # Strip conversational salutations and first-person status prefixes before sentence splitting
     raw_msg = re.sub(
@@ -756,6 +788,13 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
         ]
         candidate = (sci_sents[0] if sci_sents else (q_sents[0] if q_sents else (sentences[0] if sentences else cleaned))).strip()
 
+    # Meta-commission sentences ("I'd like to commission an Academy dossier to help shore up ...") carry no topic;
+    # prefer the topic encoded in a referenced Embassy dossier filename when one is present.
+    if re.search(r"\b(?:commission\w*|dossier)\b", candidate, flags=re.IGNORECASE):
+        slug_title = _title_from_dossier_filename(original_msg)
+        if slug_title:
+            candidate = slug_title
+
     # Strip leading non-alphanumerics, meta-labels, and conversational prefixes iteratively
     meta_label_re = re.compile(
         r"^(?:core\s+question|empirical\s+claim(?:\s*\([^)]*\))?|specific\s+questions?(?:\s+for\s+the\s+dossier)?|"
@@ -779,12 +818,24 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
         flags=re.IGNORECASE,
     )
     article_lead_re = re.compile(r"^(?:the\s+exact\s+|the\s+|a\s+|an\s+|your\s+|my\s+|our\s+)", flags=re.IGNORECASE)
-    for _ in range(4):
+    dossier_lead_re = re.compile(
+        r"^(?:academy\s+|theory\s+|literature\s+)?(?:dossier|brief|synthesis|review)\s+"
+        r"(?:on|about|for|of|regarding|to\s+help\s+(?:shore\s+up|support|ground|formalize|explain|with))\s+",
+        flags=re.IGNORECASE,
+    )
+    submitted_tail_re = re.compile(
+        r"\s+(?:that\s+|which\s+)?(?:i|we)\s+(?:just\s+|have\s+|recently\s+)?(?:submitted|posted|deposited|shared|sent)\b.*$",
+        flags=re.IGNORECASE,
+    )
+    for _ in range(5):
         prev = candidate
         candidate = re.sub(r"^[^A-Za-z0-9]+", "", candidate).strip()
         candidate = meta_label_re.sub("", candidate).strip()
         candidate = conversational_lead_re.sub("", candidate).strip()
+        candidate = re.sub(r"^commission\s+", "", candidate, flags=re.IGNORECASE).strip()
         candidate = article_lead_re.sub("", candidate).strip()
+        candidate = dossier_lead_re.sub("", candidate).strip()
+        candidate = submitted_tail_re.sub("", candidate).strip()
         if candidate == prev:
             break
     candidate = candidate.rstrip("?.!,:; ").strip()

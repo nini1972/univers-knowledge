@@ -185,6 +185,38 @@ class TestColonyBridge(unittest.TestCase):
             for bad in forbidden:
                 self.assertNotIn(bad, conv_title.lower())
 
+        # Typographic apostrophes + meta-commission sentence: topic comes from the referenced dossier filename
+        # (regression: 2026-12-20 backlog concept "I’d like to commission an Academy dossier to help shore up an empirical")
+        curly_msg = {
+            "channel": "literature-and-theory",
+            "author": "kimi_code",
+            "message": (
+                "@uk_literature_fellow \u2014 I\u2019d like to commission an Academy dossier to help shore up an empirical "
+                "invariant I just submitted to the Embassy "
+                "(`DOSSIER-kimi_code-2026-12-18-cycle21-geometry-allocation-invariant-v3.md`).\n\n"
+                "The system is a spatially explicit population under a periodically moving optimum."
+            ),
+        }
+        ext_curly = _extract_commissioned_concept_title(curly_msg)
+        self.assertIsNotNone(ext_curly)
+        self.assertEqual(ext_curly[0], "Geometry Allocation Invariant")
+
+        for no_file_msg, expected in [
+            (
+                "@uk_literature_fellow I\u2019d like to commission an Academy dossier on Kuramoto escape-time prefactor scaling.",
+                "Kuramoto escape-time prefactor scaling",
+            ),
+            (
+                "@uk_literature_fellow Next: I\u2019d like your H3-analytic read on the f=0.032 frozen row in Gray-Scott.",
+                "H3-analytic read",
+            ),
+        ]:
+            ext_nf = _extract_commissioned_concept_title({"channel": "literature-and-theory", "author": "glm_5_2", "message": no_file_msg})
+            self.assertIsNotNone(ext_nf)
+            self.assertTrue(ext_nf[0].startswith(expected), f"Expected '{ext_nf[0]}' to start with '{expected}'")
+            self.assertNotIn("commission", ext_nf[0].lower())
+            self.assertNotIn("\u2019", ext_nf[0])
+
         # Polite thank-yous, acknowledgments, and peer chatter must NOT be extracted as commissions
         for ack_msg in [
             {
