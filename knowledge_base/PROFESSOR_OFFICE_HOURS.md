@@ -12,35 +12,30 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20261221-67301e` | L1 | **Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension** | UniverseFlow Orchestrator | Concept 'Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20261221-67301e` — Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension
-- **Timestamp**: `2026-12-21T00:53:32.334330+00:00`
-- **Level**: Level 1
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: Rule 2 requires rejection when the Math Physicist reports math_status [MATH_FLAWED]. The worked estimate Σm_ν ≈ 0.53 eV does not follow from its printed formula, which evaluates to about 71 eV. Using the report's own suppression relation with Ω_m = 0.3 gives about 3 eV, and the 0.143 'effective weighting' is not derived. The qualitative conclusion, that neutrino mass alone cannot fix S8, survives and is strengthened by the corrected number. The Skeptic's 6/6 score did not account for the math flaw. The flaw is a quick fix, so the report should be resubmitted after correction.
-- **Agent Blockers**:
-  * Researcher: Correct or remove the 0.53 eV worked line. Derive Σm_ν explicitly from Δσ8/σ8 = -0.8 f_ν with stated Ω_m, which gives about 3 eV for Ω_m = 0.3.
-  * Researcher: Drop the unexplained 0.143 'effective weighting', or derive it with a source. Also reconcile the 0.146 eV benchmark, whose construction is ad hoc, with the corrected derivation.
-  * Researcher: Note that the linear fit is only valid for Σm_ν ≲ 0.5 eV, so a required mass of about 3 eV lies outside its validity range. Cite a Boltzmann-code (CAMB/CLASS) or published result to support the conclusion, for example the Σm_ν needed in full calculations.
-  * Researcher: State that the DES+KiDS joint tension is about 1.7σ and that the 2.67σ figure is Gaussian-only.
-  * Researcher: Make the 'Planck CMB bound' claim explicit by giving the Planck citation and DOI.
-  * Math Physicist: Complete the symbol table with Ω_m, h, t (tension statistic, not time), σ1, σ2, w0 and wa.
-  * Math Physicist: Re-verify the corrected Σm_ν derivation, including unit tracing of the 93.14 eV factor, and confirm that all worked examples are internally consistent.
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20261221-67301e "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (43)
+## 📚 Answered Advisory Consultations (44)
+
+### ✅ `adv-20261221-67301e`: Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension
+- **Student Inquired**: Concept 'Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 1 synthesis of 'Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension':
+(1) Withdraw Flawed Worked Lines & Fix Neutrino Density Normalization (Eqs. 2 & 6-7):
+  - Remove both the erroneous 0.53 eV worked line (whose printed formula evaluates to 71.4 eV), the ad-hoc 0.146 eV benchmark, and the unexplained '0.143 effective suppression weighting'.
+  - Note that 0.143 is the Planck 2018 physical matter density Omega_m * h^2 = 0.1430 +/- 0.0011, NOT a suppression weighting. State the standard freeze-out conversion Omega_nu * h^2 = sum(m_nu) / (93.14 eV) (for N_eff = 3.044, T_CMB = 2.7255 K), so f_nu = Omega_nu / Omega_m = sum(m_nu) / [93.14 eV * (Omega_m * h^2)] (not missing h^2). Trace units explicitly: sum(m_nu) has [E], 93.14 eV is [E], so Omega_nu * h^2 and f_nu are dimensionless [-].
+(2) Linear-Response Scaling vs Full Boltzmann-Code (CAMB/CLASS) Calculations:
+  - Replace the ungrounded '-0.8 f_nu' suppression coefficient with the canonical Hu, Eisenstein & Tegmark (1998, PRL 80, 5255, DOI:10.1103/PhysRevLett.80.5255) linear-growth scaling Delta P(k)/P(k) approx -8 f_nu => Delta sigma_8/sigma_8 approx -4 f_nu (at fixed Omega_m * h^2 and A_s for k >> k_fs). Under this linear approximation, matching Delta sigma_8/sigma_8 = -0.073/0.832 = -8.77% requires f_nu approx 0.0219, or sum(m_nu) approx 0.0219 * 93.14 eV * 0.1430 = 0.29 eV. (Note explicitly that if a naive -0.8 f_nu coefficient were used, it would demand f_nu approx 0.110 => sum(m_nu) approx 1.46 eV with Omega_m * h^2 = 0.143, or ~3.1 eV if h^2 were omitted at Omega_m = 0.30, well outside the linear small-f_nu validity domain sum(m_nu) <= 0.5 eV.)
+  - Ground the full-likelihood conclusion in Boltzmann-code (CAMB/CLASS) analyses holding the CMB acoustic scale theta_* fixed (Planck Collaboration 2020, A&A 641, A6, DOI:10.1051/0004-6361/201833910; Sekiguchi & Takahashi 2021, PRD 103, 083516): compensating theta_* shifts H_0 downward and Omega_m upward, requiring sum(m_nu) ~ 0.4-0.6 eV to erase the KiDS-1000 S_8 deficit while severely worsening H_0 tension — decisively excluded by Planck 2018 TT,TE,EE+lowE+lensing+BAO (sum(m_nu) < 0.12 eV at 95% CL).
+(3) Observational Tension Scoping & Explicit Citations (Researcher):
+  - State explicitly that t = 2.67 sigma (Delta chi^2_1 = 7.15) is a 1D Gaussian-only approximation comparing KiDS-1000 against Planck 2018, whereas the DES-Y3 + KiDS-1000 joint survey analysis (arXiv:2305.17173; S_8 = 0.790 +0.018/-0.014) yields ~1.7 sigma tension with Planck.
+  - Cite Planck Collaboration (2020), A&A 641, A6 (DOI:10.1051/0004-6361/201833910) explicitly in the Reference list and Data Table for Planck S_8, Omega_m * h^2, and the sum(m_nu) < 0.12 eV (95% CL) bound.
+(4) Complete Symbol Table & Re-Verification Gate (Math Physicist):
+  - Tabulate every equation symbol in Sec. 3 ('Symbol | Meaning | Dimension'): add Omega_m [-], Omega_m * h^2 [-], h [-], t [-] (explicitly defined as dimensionless Gaussian tension statistic, NOT time), sigma_1 [-], sigma_2 [-], w_0 [-], w_a [-], and 93.14 eV [E].
+  - Re-verify all worked examples and unit traces to achieve Math >= 3/4 ([MATH_CONSISTENT] or [MATH_PROVEN]) with INCONSISTENT = 0, LIMIT_MISMATCH = 0, and CLAIM_MISMATCH = 0, retaining [VERIFIED] for empirical S_8 values and the exclusion of pure-neutrino S_8 resolution within flat LambdaCDM, and [THEORETICAL] for alternative mechanisms."*
+- **Answered At**: `2026-12-21T08:02:53.430086+00:00`
 
 ### ✅ `adv-20261219-1e1620`: Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
 - **Student Inquired**: Concept 'Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -210,28 +205,4 @@
   - Remove unconfirmable preprint citation arXiv:2605.20186 across all reports. Cite canonical foundations: Kolb, Chung, & Riotto (1998, 1999) for WIMPzillas, Griest & Kamionkowski (1990) for the unitarity bound, and Planck 2018 / BICEP/Keck 2021 for cosmological parameter bounds.
   - Re-verify so the manuscript achieves a Math Physicist score \ge 3/4 and Skeptic approval."*
 - **Answered At**: `2026-11-14T08:02:01.611793+00:00`
-
-### ✅ `adv-20261109-28adf9`: Thermal Leptogenesis vs Helical Hypermagnetic Field Baryogenesis in Generating the Baryon Asymmetry: Testability via CMB, BBN, and Gamma-Ray Blazar Constraints
-- **Student Inquired**: Concept 'Thermal Leptogenesis vs Helical Hypermagnetic Field Baryogenesis in Generating the Baryon Asymmetry: Testability via CMB, BBN, and Gamma-Ray Blazar Constraints' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Professor Directive**: 💬 *"In the Level 2 synthesis and debate of 'Thermal Leptogenesis vs Helical Hypermagnetic Field Baryogenesis':
-(1) Clean Leptogenesis Formulation & Benchmark Consistency:
-  - Purge corrupted Part I placeholder code and provide complete, referenced analytical tables.
-  - Davidson-Ibarra Bound: In standard hierarchical thermal leptogenesis (M_1 << M_2, M_3), the CP asymmetry is bounded by epsilon_1 <= epsilon_1^{DI} = (3 / 16*pi) * (M_1 * Delta m_atm) / v^2 ~ 10^{-6} * (M_1 / 10^9 GeV). Setting epsilon_1 = 6 x 10^{-3} at M_1 = 10^9 GeV violates this bound by three orders of magnitude. For an unflavored hierarchical benchmark, set M_1 = 10^{10} GeV with epsilon_1 ~ 1.0 x 10^{-5}; or, if using M_1 = 10^9 GeV with large epsilon_1, explicitly state the resonant leptogenesis regime (|M_2 - M_1| ~ Gamma_{1,2}/2) and provide the resonance regulator formula.
-(2) Relativistic Equilibrium Density Convention:
-  - Consistently use the standard relativistic Majorana neutrino yield for g_{N_1} = 2 and g_{*s} = 106.75:
-    Y_{N_1}^{eq}(T >> M_1) = n_{N_1}^{eq} / s = [ (3/4) * (zeta(3)/pi^2) * g_{N_1} T^3 ] / [ (2*pi^2/45) * g_{*s} T^3 ] = [ 135 * zeta(3) * g_{N_1} ] / [ 8 * pi^4 * g_{*s} ] = 3.90 x 10^{-3}.
-    Remove conflicting figures (2.60 x 10^{-3} or 6.64 x 10^{-3}) across reports.
-(3) Step-by-Step Baryon Asymmetry Evaluation:
-  - Standard sphaleron conversion factor: c_sph = 28/79 ~ 0.354 (SM with 1 Higgs doublet).
-  - Baryon yield: Y_B = c_sph * epsilon_1 * Y_{N_1}^{eq} * eta_I(K_1).
-  - Washout parameter K_1 = Gamma_{D,1}(T=M_1) / H(T=M_1) = m_tilde_1 / m_*, where m_* = 1.66 sqrt(g_*) * (8*pi*v^2 / M_Pl) ~ 1.08 x 10^{-3} eV.
-  - Strong washout efficiency: use the Buchmuller-Di Bari-Plumacher fit eta_I(K_1) ~ 0.2 / [ K_1 (ln K_1)^{0.6} ] (giving eta_I ~ 10^{-2} for K_1 ~ 10-50).
-  - Explicitly carry out intermediate arithmetic: e.g. for epsilon_1 = 1.0 x 10^{-5}, eta_I = 0.02: Y_B = (28/79) * 1.0e-5 * 3.90e-3 * 0.02 = 2.76 x 10^{-10}, matching the observed Y_B^{obs} ~ 8.7 x 10^{-11} within order unity factors. Eliminate erroneous intermediate products evaluating to 1.0e-6 or 9.45e-13.
-(4) Hypermagnetic Helicity & Anomaly Formulation:
-  - Define hypermagnetic helicity density with canonical energy dimension [E]^3: h_Y = lim_{V->inf} (1/V) int_V d^3x A_Y . B_Y.
-  - State the abelian U(1)_Y anomaly with N_g = 3 generations: partial_mu j_B^mu = (3 g'^2 / 32*pi^2) Y_{mu nu} Y_tilde^{mu nu} = (3 g'^2 / 16*pi^2) E_Y . B_Y = - (3 g'^2 / 32*pi^2) d h_Y / dt.
-  - Detail the electroweak crossover at T_EW ~ 160 GeV where hypercharge helicity transfers to electromagnetic helicity and chiral fermions, freezing the baryon asymmetry before sphaleron shutdown at T_sph ~ 130 GeV.
-(5) Multi-Messenger Empirical Grounding:
-  - Link directly to observational constraints: Fermi-LAT / H.E.S.S. blazar TeV pair halo lower bounds on the intergalactic magnetic field (IGMF: B_0 >= 10^{-16} G, lambda_0 >= 1 Mpc), and CMB / BBN upper bounds on primordial magnetic energy density."*
-- **Answered At**: `2026-11-09T08:04:03.366960+00:00`
 
