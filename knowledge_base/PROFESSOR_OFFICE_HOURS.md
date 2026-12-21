@@ -12,9 +12,31 @@
 
 ---
 
-## 📬 Pending Student Inquiries (0)
+## 📬 Pending Student Inquiries (1)
 
-*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
+| ID | Level | Concept | Initiator | Question |
+|---|---|---|---|---|
+| `adv-20261221-67301e` | L1 | **Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension** | UniverseFlow Orchestrator | Concept 'Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
+
+### Detailed Inquiries
+
+#### 🔍 Inquiry: `adv-20261221-67301e` — Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension
+- **Timestamp**: `2026-12-21T00:53:32.334330+00:00`
+- **Level**: Level 1
+- **Reason Code**: `mathematical_flaw_or_inconsistency`
+- **Question**: Concept 'Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Scientific Rationale**: Rule 2 requires rejection when the Math Physicist reports math_status [MATH_FLAWED]. The worked estimate Σm_ν ≈ 0.53 eV does not follow from its printed formula, which evaluates to about 71 eV. Using the report's own suppression relation with Ω_m = 0.3 gives about 3 eV, and the 0.143 'effective weighting' is not derived. The qualitative conclusion, that neutrino mass alone cannot fix S8, survives and is strengthened by the corrected number. The Skeptic's 6/6 score did not account for the math flaw. The flaw is a quick fix, so the report should be resubmitted after correction.
+- **Agent Blockers**:
+  * Researcher: Correct or remove the 0.53 eV worked line. Derive Σm_ν explicitly from Δσ8/σ8 = -0.8 f_ν with stated Ω_m, which gives about 3 eV for Ω_m = 0.3.
+  * Researcher: Drop the unexplained 0.143 'effective weighting', or derive it with a source. Also reconcile the 0.146 eV benchmark, whose construction is ad hoc, with the corrected derivation.
+  * Researcher: Note that the linear fit is only valid for Σm_ν ≲ 0.5 eV, so a required mass of about 3 eV lies outside its validity range. Cite a Boltzmann-code (CAMB/CLASS) or published result to support the conclusion, for example the Σm_ν needed in full calculations.
+  * Researcher: State that the DES+KiDS joint tension is about 1.7σ and that the 2.67σ figure is Gaussian-only.
+  * Researcher: Make the 'Planck CMB bound' claim explicit by giving the Planck citation and DOI.
+  * Math Physicist: Complete the symbol table with Ω_m, h, t (tension statistic, not time), σ1, σ2, w0 and wa.
+  * Math Physicist: Re-verify the corrected Σm_ν derivation, including unit tracing of the 93.14 eV factor, and confirm that all worked examples are internally consistent.
+
+> **To answer**: `python scripts/consult_professor.py answer adv-20261221-67301e "Your guidance"`
+
 
 ---
 
