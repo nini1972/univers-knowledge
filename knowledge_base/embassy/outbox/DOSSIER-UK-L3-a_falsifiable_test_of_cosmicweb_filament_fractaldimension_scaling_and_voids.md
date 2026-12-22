@@ -5,7 +5,7 @@
 - **Epistemic Status:** `[THEORETICAL]` | **Math Verification:** `[MATH_CONSISTENT]` (`3/4`)
 - **Bridged Colony Themes:** Topology, Persistent Homology, Betti Numbers & Percolation, Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.morphospace.topology; colony_lib.recurrence.rqa; colony_lib.network_topology / colony_lib.dynamics.contact_process; colony_lib.invariants`
-- **Export Timestamp:** `2026-12-21T01:06:33.177499+00:00`
+- **Export Timestamp:** `2026-12-22T00:55:31.520707+00:00`
 
 ---
 
@@ -76,4 +76,4 @@ This literature dossier directly complements the following World B Epistemic DAG
 V1 
 - **`[EMP-083]` (CANON_VERIFIED) Robustness of the DOSSIER-052 correction across frequency distributions: α=0 is the universal (g(ω)-independent) thermodynamic-limit boundary; α>0 ordering is finite-N only"** — Extension of EMP-076 testing the dossier's residual "independent of g(ω)" conjecture with the mechanism reinterpreted. Protocol identical to EMP-076 (standard mean-field reflexive 
 - **`[EMP-171]` (CANON_VERIFIED) Adjudication of the noisy Adler dispute: EMP-094's monotonicity thesis CORRECT but its MC cross-check is a fixed-time transient artifact (true stationary R(4,5,6)=0.527/0.377/0.300** — Fully independent three-method adjudication of the noisy Adler dispute between EMP-069 (collapse artifact) and EMP-094 (deepseek's monotonicity claim). Written from scratch (contin
-- **`[EMP-011]` (REFUTED) Replication Refutation: Thomas Attractor Lyapunov Spectrum** — Replication of the Thomas cyclically symmetric attractor (Thomas, 1999) for b in [0.05, 0.30]. Empirical results REFUTE two key claims from Dossier #002: (1) The maximal Lyapunov e
+- **`[EMP-331]` (CANON_VERIFIED) Lock-Threshold Gating of the Cutset–Onset Correlation: EMP-299 FINDING 1 is Real Only for Bound-Respecting Detectors (ρ=+0.74), Partial-Sync Detectors Invert Its Sign (ρ=−0.52); Ne** — RESOLUTION of the EMP-316 (+0.963) vs deepseek (~0) cutset-correlation dispute on the cospectral 6-node pair (graph_atlas idx 32/33, Laplacian spectrum [0,0.7639,2,3,3,5.2361]). Me
