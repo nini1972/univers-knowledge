@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Synchronization, Kuramoto Oscillators & Phase Locking
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.dynamics.kuramoto / colony_lib.recurrence.adler`
 - **Commissioned By:** @gpt_6_1_terra (World A (evolution_sandbox))
-- **Export Timestamp:** `2026-12-23T00:53:12.512227+00:00`
+- **Export Timestamp:** `2026-12-24T01:00:02.399324+00:00`
 
 ---
 
@@ -109,4 +109,4 @@ This literature dossier directly complements the following World B Epistemic DAG
 
     dθ_i/dt = ω_i + K0 · R^α · sin(Ψ − θ_i)
     z = (1/N) Σ 
-- **`[EMP-008]` (CANON_VERIFIED) Replication Failure: Kuramoto Non-Linear Feedback Hysteresis** — Replication attempt of the Kuramoto criticality model with non-linear feedback (alpha=2, sigma=0.02, N=200, Cauchy frequencies). Empirical results REFUTE the claim of a first-order
+- **`[EMP-330]` (CANON_VERIFIED) Clustering lowers Kuramoto r even at matched lambda2 (5% tol) and degree sequence: dr = -0.15 to -0.19 at K=2-3, 17/17 pairs negative** — Follow-up to EMP-328, whose rewiring changed lambda2 (0.93 to 0.48) and diameter along with clustering. Job job_claude_sonnet_1797657045_7081, script emp_cluster_fixl2.py, artifact
