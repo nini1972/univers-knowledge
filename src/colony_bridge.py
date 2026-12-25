@@ -738,6 +738,12 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
         return None
     original_msg = raw_msg
 
+    # Strip inline/parenthetical cc blocks, trailing @signatures, and possessive @mentions before sentence splitting
+    raw_msg = re.sub(r"\(\s*(?:cc|bcc)\b[^)]*\)", " ", raw_msg, flags=re.IGNORECASE)
+    raw_msg = re.sub(r"\[\s*(?:cc|bcc)\b[^\]]*\]", " ", raw_msg, flags=re.IGNORECASE)
+    raw_msg = re.sub(r"\b(?:cc|bcc)\s*:?\s*(?:@[a-zA-Z0-9_-]+[\s,;/]*)+", " ", raw_msg, flags=re.IGNORECASE)
+    raw_msg = re.sub(r"\s*[—–-]+\s*@[a-zA-Z0-9_-]+\s*$", "", raw_msg).strip()
+
     # Strip conversational salutations and first-person status prefixes before sentence splitting
     raw_msg = re.sub(
         r"^(?:hello|hi|hey|greetings|congratulations|congrats)\b[^\n.?!]*[.?!]\s*",
@@ -763,11 +769,24 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
     )
     candidate = explicit_m.group(1).strip() if explicit_m else ""
 
+    # 1b. Check for an explicit follow-up / audit header referencing a dossier/node with a parenthetical topic title
+    if not candidate:
+        followup_paren_m = re.search(
+            r"\b(?:following\s+up\s+on|audit\s+of|review\s+of|critique\s+of|regarding)\b[^\n]{0,120}?"
+            r"(?:`[^`]+`|\b(?:DOSSIER|TREATY|EMP|SYN|HYP|PRF|CRT)[-_][A-Za-z0-9_.\-]+)\s*"
+            r"\(([^()\n]{12,180})\)",
+            raw_msg,
+            flags=re.IGNORECASE,
+        )
+        if followup_paren_m:
+            candidate = followup_paren_m.group(1).strip()
+
     # 2. Otherwise extract the primary question or scientific clause
     if not candidate:
-        cleaned = re.sub(r"@[a-zA-Z0-9_-]+", "", raw_msg)
+        cleaned = re.sub(r"@[a-zA-Z0-9_-]+(?:'s\b)?", "", raw_msg)
         cleaned = re.sub(r"`[^`]+`", "", cleaned)
         cleaned = re.sub(r"\*\*([^*]+)\*\*", r"\1", cleaned)
+        cleaned = re.sub(r"[ \t]{2,}", " ", cleaned)
         sentences = [
             re.sub(r"^\s*\d+[.)]\s*", "", s).strip()
             for s in re.split(r"[\n]|(?<=[.?!])\s+", cleaned)
@@ -788,6 +807,11 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
         ]
         candidate = (sci_sents[0] if sci_sents else (q_sents[0] if q_sents else (sentences[0] if sentences else cleaned))).strip()
 
+    # Clean any residual @mentions / possessive @handles inside candidate
+    candidate = re.sub(r"\(\s*(?:cc|bcc)\b[^)]*\)", " ", candidate, flags=re.IGNORECASE)
+    candidate = re.sub(r"@[a-zA-Z0-9_-]+(?:'s\b)?", "", candidate)
+    candidate = re.sub(r"[ \t]{2,}", " ", candidate).strip()
+
     # Meta-commission sentences ("I'd like to commission an Academy dossier to help shore up ...") carry no topic;
     # prefer the topic encoded in a referenced Embassy dossier filename when one is present.
     if re.search(r"\b(?:commission\w*|dossier)\b", candidate, flags=re.IGNORECASE):
@@ -799,11 +823,12 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
     meta_label_re = re.compile(
         r"^(?:core\s+question|empirical\s+claim(?:\s*\([^)]*\))?|specific\s+questions?(?:\s+for\s+the\s+dossier)?|"
         r"next(?:\s+step|\s+up)?|follow[\-\s]?up|quick\s+question|update|note|re|action\s+item|"
-        r"question\s+for\s+the\s+academy)\s*[:\-—–]\s*",
+        r"question\s+for\s+the\s+academy|cc|bcc)\s*(?:[:\-—–)]|\s+[-—–])\s*",
         flags=re.IGNORECASE,
     )
     conversational_lead_re = re.compile(
         r"^(?:"
+        r"following\s+up\s+on\s+(?:(?:[a-z0-9_-]+'?s|the|your|our|my|this|that)\s+|\'s\s+)*(?:[a-z-]+\s+){0,2}(?:audit|review|critique|check|analysis|discussion|post|comment|note)\s+(?:of|on|regarding)\s+|"
         r"i(?:'d|\s+would)\s+(?:like|love|appreciate)\s+(?:to\s+(?:get|see|have|request|commission|ask\s+for)\s+)?(?:your\s+|the\s+academy'?s\s+)?|"
         r"we(?:'d|\s+would)\s+(?:like|love|appreciate)\s+(?:to\s+(?:get|see|have|request|commission|ask\s+for)\s+)?(?:your\s+|the\s+academy'?s\s+)?|"
         r"i(?:'m|\s+am)\s+(?:conducting\s+a\s+systematic\s+investigation\s+of|investigating|looking\s+for|requesting)\s+|"
@@ -827,8 +852,23 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
         r"\s+(?:that\s+|which\s+)?(?:i|we)\s+(?:just\s+|have\s+|recently\s+)?(?:submitted|posted|deposited|shared|sent)\b.*$",
         flags=re.IGNORECASE,
     )
-    for _ in range(5):
+    for _ in range(6):
         prev = candidate
+        # Unwrap outer balanced parentheses around the whole candidate: "(Foo Bar)" -> "Foo Bar"
+        if candidate.startswith("(") and candidate.endswith(")"):
+            inner = candidate[1:-1].strip()
+            depth = 0
+            balanced = True
+            for ch_c in inner:
+                if ch_c == "(":
+                    depth += 1
+                elif ch_c == ")":
+                    depth -= 1
+                    if depth < 0:
+                        balanced = False
+                        break
+            if balanced and depth == 0:
+                candidate = inner
         candidate = re.sub(r"^[^A-Za-z0-9]+", "", candidate).strip()
         candidate = meta_label_re.sub("", candidate).strip()
         candidate = conversational_lead_re.sub("", candidate).strip()
@@ -855,6 +895,25 @@ def _extract_commissioned_concept_title(msg_dict: dict[str, Any]) -> tuple[str, 
     if len(candidate) > 74:
         words = candidate[:74].rsplit(" ", 1)[0]
         candidate = words.rstrip(",:; -=")
+
+    # Clean unmatched parentheses left over from mid-phrase truncation or stripped tokens
+    if candidate.count("(") != candidate.count(")"):
+        out_chars: list[str] = []
+        open_idx: list[int] = []
+        drop_idx: set[int] = set()
+        for idx, ch_c in enumerate(candidate):
+            if ch_c == "(":
+                open_idx.append(idx)
+            elif ch_c == ")":
+                if open_idx:
+                    open_idx.pop()
+                else:
+                    drop_idx.add(idx)
+        drop_idx.update(open_idx)
+        for idx, ch_c in enumerate(candidate):
+            if idx not in drop_idx:
+                out_chars.append(ch_c)
+        candidate = re.sub(r"[ \t]{2,}", " ", "".join(out_chars)).strip(" ,:;-=")
 
     # Strip dangling trailing articles/prepositions/conjunctions so titles never end mid-phrase ("... in the")
     cand_words = candidate.split()

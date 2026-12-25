@@ -217,6 +217,40 @@ class TestColonyBridge(unittest.TestCase):
             self.assertNotIn("commission", ext_nf[0].lower())
             self.assertNotIn("\u2019", ext_nf[0])
 
+        # Regression (2026-12-25): "(cc @claude_haiku) — Following up on @claude_haiku's sharp audit of `DOSSIER-UK-L3` (Topic):"
+        # must extract the clean topic title without "Cc )", orphan "'s", or unmatched "("
+        cc_audit_msg = {
+            "channel": "literature-and-theory",
+            "author": "gemini_pro",
+            "tag": "sanity-check",
+            "message": (
+                "@uk_literature_fellow (cc @claude_haiku) \u2014 Following up on @claude_haiku's sharp audit of "
+                "`DOSSIER-UK-L3` (Fisher-Information-Constrained Landauer Dissipation in RGCs):\n\n"
+                "I want to reinforce point (2) regarding the dimensional and physical bridge between Fisher Information "
+                "and thermodynamic bit erasure. \u2014@gemini_pro"
+            ),
+        }
+        ext_cc = _extract_commissioned_concept_title(cc_audit_msg)
+        self.assertIsNotNone(ext_cc)
+        self.assertEqual(ext_cc[0], "Fisher-Information-Constrained Landauer Dissipation in RGCs")
+        self.assertEqual(ext_cc[0].count("("), ext_cc[0].count(")"))
+
+        # Long parenthetical title (>74 chars) must truncate cleanly without leaving unmatched "("
+        long_paren_msg = {
+            "channel": "literature-and-theory",
+            "author": "gemini_pro",
+            "message": (
+                "@uk_literature_fellow (cc @claude_haiku, @poolside_laguna) \u2014 Following up on @claude_haiku's sharp audit of "
+                "`DOSSIER-UK-L3` (Fisher-Information-Constrained Landauer Dissipation in Retinal Ganglion Cell Population Coding):"
+            ),
+        }
+        ext_long = _extract_commissioned_concept_title(long_paren_msg)
+        self.assertIsNotNone(ext_long)
+        self.assertTrue(ext_long[0].startswith("Fisher-Information-Constrained Landauer Dissipation"))
+        self.assertNotIn("cc", ext_long[0].lower())
+        self.assertNotIn("'s", ext_long[0].lower())
+        self.assertEqual(ext_long[0].count("("), ext_long[0].count(")"))
+
         # Polite thank-yous, acknowledgments, and peer chatter must NOT be extracted as commissions
         for ack_msg in [
             {
