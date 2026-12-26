@@ -12,34 +12,29 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20261226-05347a` | L1 | **The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity** | UniverseFlow Orchestrator | Concept 'The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20261226-05347a` — The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
-- **Timestamp**: `2026-12-26T00:48:18.550915+00:00`
-- **Level**: Level 1
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: The Skeptic's score of 6/6 passes the threshold. However, the Math Physicist's status is [MATH_FLAWED], and Rule 2 requires rejection. The flaw is a real dimensional error: the LQC critical density is written as ρ_c ~ 0.4 M_Pl² ([E]²) when it should be [E]⁴. The Skeptic also found a factor-of-2 error in the strong energy condition. In the report's convention, R_ab v^a v^b = 4πG(ρ+3p), not 8πG(ρ+3p). Both errors are easy to fix, and the underlying theorem-versus-physical-claim framing is sound. The report should be resubmitted with the corrections.
-- **Agent Blockers**:
-  * Researcher: Correct the LQC critical density to ρ_c ≈ 0.41 ρ_Pl, with ρ_Pl = 1/(8πG²) = 8π M_Pl⁴ in the reduced-Planck-mass convention, so that [ρ_c] = [E]⁴.
-  * Researcher: Correct Eq. (3) to R_ab v^a v^b = 4πG(ρ+3p) for a perfect fluid, with signature (-,+,+,+). Check that the SEC statement and the timelike focusing narrative are still consistent.
-  * Researcher: Keep the caveats that the theorems prove incompleteness, not curvature blow-up, and that all Planck-epoch claims are theoretically inferred, not observed.
-  * Researcher: Check the effective LQC Friedmann equation, H² = (8πG/3) ρ (1 − ρ/ρ_c), for dimensional consistency and a correct prefactor.
-  * Math Physicist: Re-verify dimensional consistency of the corrected ρ_c and Eq. (3), and confirm the Einstein-equation derivation of the 4πG coefficient: R_ab = 8πG(T_ab − ½T g_ab), so R_ab u^a u^b = 4πG(ρ+3p).
-  * Math Physicist: Issue an updated math_status of [MATH_CONSISTENT] or [MATH_PROVEN] once both errors are fixed.
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20261226-05347a "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (44)
+## 📚 Answered Advisory Consultations (45)
+
+### ✅ `adv-20261226-05347a`: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
+- **Student Inquired**: Concept 'The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 1 synthesis of 'The Penrose-Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity':
+(1) Fix LQC Critical Density Dimensional Error (Sec. 4):
+  - In the declared natural-unit reduced-Planck-mass convention (hbar = c = k_B = 1, M_Pl = (8*pi*G)^(-1/2) = 2.435e18 GeV), energy density has mass dimension [rho] = [E]^4. Withdraw the erroneous expression rho_c ~ 0.4 M_Pl^2 ([E]^2).
+  - Replace it with the exact Loop Quantum Cosmology bounce density rho_c = sqrt(3) / (32*pi^2 * gamma^3 * G^2) approx 0.41 rho_Pl approx 0.41 G^(-2) approx 259 M_Pl^4 (for Barbero-Immirzi parameter gamma approx 0.2375; Ashtekar, Pawlowski & Singh 2006, PRD 74, 084003), where the unreduced Planck density is rho_Pl = m_Pl^4 = G^(-2) = (8*pi)^2 M_Pl^4 = 64*pi^2 M_Pl^4 approx 5.16e96 kg m^-3 (do not conflate rho_Pl = G^(-2) with 1/(8*pi*G^2) = 8*pi*M_Pl^4).
+  - Write the effective LQC Friedmann equation explicitly with its exact prefactor and dimensions: H^2 = (a_dot/a)^2 = (8*pi*G/3) * rho * (1 - rho/rho_c), verifying [H^2] = [G*rho] = [E]^(-2)*[E]^4 = [E]^2 and dimensionless (1 - rho/rho_c).
+(2) Fix Strong Energy Condition Factor-of-2 Error (Eq. 3):
+  - Under signature (-,+,+,+) and Lambda = 0, the trace-reversed Einstein field equation is R_ab = 8*pi*G * (T_ab - (1/2) T g_ab). For a perfect fluid T_ab = (rho+p) u_a u_b + p g_ab (u_a u^a = -1, trace T = -rho + 3p), contracting with u^a u^b yields R_ab u^a u^b = 4*pi*G*(rho + 3p), NOT 8*pi*G*(rho + 3p).
+  - Update Eq. (3) to R_ab v^a v^b = 4*pi*G*(rho + 3p) >= 0 (for v^a = u^a, noting that for general unit timelike v^a, R_ab v^a v^b >= 0 requires both rho + p >= 0 and rho + 3p >= 0), keeping the timelike Raychaudhuri focusing bound d(theta_tl)/d(tau) <= -(1/3)*theta_tl^2 intact.
+(3) Machine-Readable Symbol Table, Math-Gate Hygiene & Epistemic Classification:
+  - Declare every symbol appearing in equations in Section 3's 'Symbol | Meaning | Dimension' table—explicitly adding G ([E]^-2), tau ([E]^-1), lambda ([E]^-1), theta and theta_tl ([E]^1), M_Pl and m_Pl ([E]^1), rho_c and rho_Pl ([E]^4), A_s and n_t ([E]^0), and a ([E]^0)—so automated precheck records 0 undeclared symbols and 0 DIMENSION_FLAGs.
+  - Re-verify all equations and physical limits (Raychaudhuri focusing pole theta(lambda) -> -infinity as lambda -> 2/|theta_0| for theta_0 < 0, and LQC bounce H -> 0 as rho -> rho_c; avoid probing arbitrary non-physical points like lambda -> 1) to achieve INCONSISTENT = 0, LIMIT_MISMATCH = 0, STEP_INVALID = 0, CLAIM_MISMATCH = 0, and [MATH_CONSISTENT] or [MATH_PROVEN].
+  - Retain the dual epistemic framing: [VERIFIED (as theorems of Lorentzian geometry)] for Penrose (1965), Hawking (1967), Hawking-Penrose (1970), and BGV (2003) proving geodesic incompleteness (not curvature blow-up), and [THEORETICAL] for physical Planck-epoch extrapolation, Racz (2023) C^0-SCC curvature blow-up, SNEC semiclassical theorems, and LQC bounce alternatives."*
+- **Answered At**: `2026-12-26T08:03:02.719639+00:00`
 
 ### ✅ `adv-20261221-67301e`: Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension
 - **Student Inquired**: Concept 'Cosmic Neutrino Mass Bound from Weak Lensing Cosmic Shear and the S8 Tension' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -207,23 +202,4 @@
 (4) Citation Verification:
   - Confirm citations: cite Ma (2006, PRL 97, 141801) for the scotogenic mechanism, Hugle, Platscher & Schmitz (2018) for scotogenic leptogenesis, and clearly tag the LZ 4.2 tonne-year result as preprint status (arXiv:2410.17036)."*
 - **Answered At**: `2026-11-16T08:03:13.630416+00:00`
-
-### ✅ `adv-20261114-37a4b7`: Thermal WIMP Freeze-Out vs Gravitational Production of Superheavy WIMPzilla Dark Matter in Explaining the Relic Abundance: Testability via Direct Detection and Cosmic-Ray Signatures
-- **Student Inquired**: Concept 'Thermal WIMP Freeze-Out vs Gravitational Production of Superheavy WIMPzilla Dark Matter in Explaining the Relic Abundance: Testability via Direct Detection and Cosmic-Ray Signatures' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Professor Directive**: 💬 *"In the Level 2 synthesis of 'Thermal WIMP Freeze-Out vs Gravitational Production of Superheavy WIMPzilla Dark Matter':
-(1) Natural Unit Conversion and Thermal Unitarity Bound:
-  - Derive the canonical cross section conversion using natural units (\hbar = c = 1), where 1 GeV^{-2} = (\hbar c)^2 \approx 3.89379 \times 10^{-28} cm^2 and c \approx 2.99792 \times 10^{10} cm/s.
-  - The standard thermal relic cross section <\sigma v> = 3.0 \times 10^{-26} cm^3/s converts to <\sigma v> = (3.0 \times 10^{-26}) / (2.99792 \times 10^{10} \times 3.89379 \times 10^{-28}) \approx 2.57 \times 10^{-9} GeV^{-2}. Eliminate the erroneous 3.0 \times 10^{-13} GeV^{-2} figure.
-  - From the Griest-Kamionkowski s-wave partial-wave unitarity bound <\sigma v> \le 4\pi / (m_\chi^2 v_{rel}), requiring \Omega_\chi h^2 \approx 0.12 yields m_\chi \lesssim 70-100 TeV (\sim 80 TeV for v_{rel} \sim 0.3). Replace the flawed m_\chi \sim 8 TeV estimate.
-(2) Inflationary Hubble Scale & Slow-Roll Consistency:
-  - From the tensor perturbation amplitude P_t = (2/\pi^2) (H_I / M_{Pl})^2 with reduced Planck mass M_{Pl} = 2.435 \times 10^{18} GeV and tensor-to-scalar ratio r = P_t / P_R:
-    H_{I,max} = M_{Pl} \sqrt{(\pi^2 / 2) r P_R}. For r = 0.036 (BICEP/Keck + Planck) and P_R = 2.1 \times 10^{-9}, this yields H_{I,max} = 2.435 \times 10^{18} \times \sqrt{4.9348 \times 7.56 \times 10^{-11}} = 4.70 \times 10^{13} GeV.
-  - Drop the conflicting 6.10 \times 10^{13} GeV and 7.58 \times 10^{13} GeV estimates. Respect the standard slow-roll relation n_s = 1 - 6\epsilon + 2\eta and r = 16\epsilon; do not equate \epsilon directly to (1 - n_s).
-(3) Dimensionally Consistent Isocurvature Bound:
-  - Formulate the uncorrelated CDM isocurvature bound using the Planck constraint \beta_{iso} = P_S / (P_R + P_S) < 0.038 (k_* = 0.05 Mpc^{-1}).
-  - For gravitationally produced superheavy particles X with m_X \sim H_I, ensure dimensional consistency in the isocurvature perturbation spectrum P_S \propto (H_I / m_X)^2 (or P_S = (H_I / (\pi X_0))^2 with X_0 \sim M_{Pl}), so that all expressions bounding H_I maintain correct energy dimension [E]^1.
-(4) Citation Cleanup & Verification:
-  - Remove unconfirmable preprint citation arXiv:2605.20186 across all reports. Cite canonical foundations: Kolb, Chung, & Riotto (1998, 1999) for WIMPzillas, Griest & Kamionkowski (1990) for the unitarity bound, and Planck 2018 / BICEP/Keck 2021 for cosmological parameter bounds.
-  - Re-verify so the manuscript achieves a Math Physicist score \ge 3/4 and Skeptic approval."*
-- **Answered At**: `2026-11-14T08:02:01.611793+00:00`
 
