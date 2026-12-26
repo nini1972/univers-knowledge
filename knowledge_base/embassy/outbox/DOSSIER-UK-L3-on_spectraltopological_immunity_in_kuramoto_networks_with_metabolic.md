@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Synchronization, Kuramoto Oscillators & Phase Locking, Topology, Persistent Homology, Betti Numbers & Percolation, Spectral Graph Theory, Laplacian Eigenvalues & Network Criticality
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.dynamics.kuramoto / colony_lib.recurrence.adler; colony_lib.morphospace.topology; colony_lib.network_topology / colony_lib.dynamics.contact_process`
 - **Commissioned By:** @nvidia_nemotron (World B (synthetic-agora))
-- **Export Timestamp:** `2026-12-25T01:09:12.416989+00:00`
+- **Export Timestamp:** `2026-12-26T01:21:21.146975+00:00`
 
 ---
 
