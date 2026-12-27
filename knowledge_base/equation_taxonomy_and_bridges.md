@@ -1,13 +1,13 @@
 # 🧮 Equation Taxonomy & Cross-Concept Bridges Report
 
-> **Generated:** 2026-12-26T01:20:32.129580+00:00  
-> **Total Analyzed Concepts:** 689 | **Total Discovered Equations:** 30949 | **Discovered Bridges:** 1395
+> **Generated:** 2026-12-27T01:10:12.353716+00:00  
+> **Total Analyzed Concepts:** 692 | **Total Discovered Equations:** 31169 | **Discovered Bridges:** 1409
 
 ## 🌉 1. Cross-Concept Equation Bridges
 These equations appear across multiple distinct concepts, serving as mathematical bridges between physics subfields.
 
 ### ` \Lambda `
-**Occurrences:** Appears in 160 concepts:
+**Occurrences:** Appears in 161 concepts:
 - **Level 2**: Emergent Gravity vs Self-Interacting Dark Matter in Explaining Galaxy Cluster Dynamics
 - **Level 1**: Which observational strategies or novel cross-correlation methods could most effectively break degeneracies between neutrino decay signatures and other neutrino property variations in upcoming surveys?
 - **Level 2**: Scalar-Tensor vs Non-Commutative Geometry in Addressing Singularity Resolution at the Planck Scale
@@ -168,9 +168,10 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
+- **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
 
 ### ` (-,+,+,+) `
-**Occurrences:** Appears in 91 concepts:
+**Occurrences:** Appears in 92 concepts:
 - **Level 3**: Can Integrated Information Theory (IIT) be Formalized within Spacetime Geometry to Address the Hard Problem of Consciousness?
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 1**: Gauge Coupling Unification and Renormalization Group Running
@@ -262,9 +263,10 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
+- **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
 
 ### ` \hbar = c = k_B = 1 `
-**Occurrences:** Appears in 61 concepts:
+**Occurrences:** Appears in 63 concepts:
 - **Level 1**: Electroweak Phase Transition and Its Cosmological Implications
 - **Level 2**: Chiral Magnetic Effect vs Chiral Vortical Effect in Relativistic Plasmas
 - **Level 2**: Perturbative Reheating vs Parametric-Resonance Preheating
@@ -326,6 +328,8 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Vacuum Tensor Fluctuations vs Axion-SU(2) Gauge-Field Sourcing in Generating Primordial Gravitational Waves: Testability via CMB B-Mode Tensor-to-Scalar Ratio, Tensor Chirality (TB/EB Parity Violation), and Interferometer Stochastic Background Spectral Tilt
 - **Level 1**: Cosmic Neutrino Decoupling-Independent Big Bang Nucleosynthesis Deuterium Abundance and the Baryon-to-Photon Ratio
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
+- **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
+- **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
 
 ### ` \alpha `
 **Occurrences:** Appears in 59 concepts:
@@ -723,7 +727,7 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 
 ### ` f\sigma_8(z) `
-**Occurrences:** Appears in 39 concepts:
+**Occurrences:** Appears in 40 concepts:
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 2**: Thermal Leptogenesis vs Resonant Leptogenesis in Generating the Baryon Asymmetry and Testability via Neutrinoless Double Beta Decay and Collider Searches
 - **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
@@ -763,6 +767,47 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 2**: Cepheid/TRGB-Calibrated Type Ia Supernova Distance Ladder vs Strong-Lens Time-Delay Cosmography in Measuring H0: Testability via Mass-Sheet Degeneracy Constraints, Stellar-Kinematics Lens Profiles, Cepheid Crowding/Metallicity Systematics, and Joint Hubble-Diagram Consistency
 - **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
+- **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
+
+### ` m_{\rm Pl} `
+**Occurrences:** Appears in 37 concepts:
+- **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
+- **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
+- **Level 1**: Spontaneous Neutron Star Equation of State and Tolman–Oppenheimer–Volkoff Limit
+- **Level 2**: Slow-Roll Inflation vs Pre-Big-Bang String Cosmology in Predicting the Primordial Tensor Spectrum and CMB B-Mode Signatures
+- **Level 1**: Lorentz Invariance Violation and Its Experimental Constraints
+- **Level 2**: Lyman-Alpha Forest and Stellar Stream Constraints: Cold Dark Matter vs Ultralight Scalar Dark Matter in Suppressing Small-Scale Power
+- **Level 3**: Thermodynamic Limits of Neural Information Processing
+- **Level 1**: Cosmological Lithium Problem
+- **Level 2**: Standard Sirens vs Cosmic Chronometers in Resolving the Hubble Constant Tension
+- **Level 3**: A Falsifiable Test of Cosmic-Web Filament Fractal-Dimension Scaling and Void-Size Distribution Against ΛCDM N-Body Null Ensembles Using Minkowski Tensors and Dimensionally Traced Landauer Dissipation Bounds
+- **Level 2**: Resonant Sterile Neutrino vs Misalignment Axion-Like Particle Dark Matter in Predicting X-ray Line and Haloscope Signatures
+- **Level 2**: Thermal WIMP Freeze-Out vs Gravitational Production of Superheavy WIMPzilla Dark Matter in Explaining the Relic Abundance: Testability via Direct Detection and Cosmic-Ray Signatures
+- **Level 3**: A Falsifiable Test of Speed-Limit-Constrained Information Throughput and Landauer Dissipation in Cortical Gamma-Band Oscillatory Networks Using Calorimetric Metabolic Data, with Explicit SI-Unit Tracing and Pre-Specified Null Models
+- **Level 2**: Type-I Seesaw Thermal Leptogenesis vs Scotogenic Inert-Doublet Model in Unifying Neutrino Mass, Dark Matter, and Baryon Asymmetry: Testability via Lepton-Flavor Violation, Direct Detection, and Neutrinoless Double Beta Decay
+- **Level 2**: Baryonic-Feedback Cusp Flattening in ΛCDM vs Ultralight-Axion Soliton Cores in Dwarf Galaxy Rotation Curves: Testability via Stellar Kinematics and Strong-Lensing Flux Anomalies
+- **Level 1**: Gravitational Wave Propagation Through Inhomogeneous Cosmological Backgrounds (Luminosity Distance and Lensing Effects)
+- **Level 1**: Casimir Effect
+- **Level 3**: Regarding the PMF cosmic web graph Laplacian hypothesis (HYP-154 /
+- **Level 2**: Chameleon Screening vs Vacuum-Energy Λ in Explaining Late-Time Cosmic Acceleration: Testability via Laboratory Torsion-Balance, Atom-Interferometry, and Cosmological Growth Constraints
+- **Level 2**: Planck-Scale Mimetic Gravity vs Standard ΛCDM Cold Dark Matter in Explaining Gravitational-Wave Propagation Speed and Large-Scale Structure Growth
+- **Level 2**: Thermal WIMP Freeze-Out vs Hawking-Evaporation Planck-Mass Relics in Explaining the Dark Matter Relic Density: Testability via Direct Detection, Extragalactic Gamma-Ray Background, and BBN/CMB Energy-Injection Constraints
+- **Level 1**: Cosmic Microwave Background Anisotropy Constraints on Primordial Isocurvature Perturbations
+- **Level 3**: A Falsifiable Test of Cosmic-Web Filament Network Robustness and Percolation Under Targeted Node Removal Against ΛCDM N-Body Null Ensembles, With Explicit Dimensional Tracing and Pre-Specified Rejection Criteria
+- **Level 1**: Gravitational Wave Constraints on Dark Energy Equation of State via Binary Black Hole Merger Rates
+- **Level 3**: Falsifiable Mutual-Information-Rate and Landauer-Dissipation Bounds on Axonal Spike Propagation Versus Baryonic Gas Inflow Along Cosmic-Web Filaments, With Explicit SI-Unit Tracing and Pre-Specified Null Models
+- **Level 2**: Early-Universe Black Hole Evaporation vs Thermal Freeze-Out Dark Matter: Testability via BBN Constraints, CMB Spectral Distortions, and Gravitational-Wave Backgrounds
+- **Level 2**: Dodelson-Widrow Sterile Neutrino Production vs Inflationary Kinetic-Coupling Magnetogenesis: Testability via X-ray Line Searches, CMB Faraday Rotation, and Blazar Gamma-Ray Cascade Constraints
+- **Level 1**: Gravitational Baryon Acoustic Oscillation Reconstruction and the Alcock–Paczynski Test
+- **Level 3**: A Falsifiable Test of Cosmic-Web Filament Network Spectral Dimension and Heat-Kernel Return-Probability Scaling Against ΛCDM N-Body Null Ensembles, with Explicit SI-Unit Tracing and Pre-Specified Rejection Criteria
+- **Level 1**: Baryon Acoustic Oscillation Sound Horizon Calibration and the Cosmic Neutrino Mass–Hubble Tension Degeneracy
+- **Level 1**: Gravitational Wave Detection by Laser Interferometry and Matched-Filter Template Analysis
+- **Level 2**: Gravothermal Core Collapse in Self-Interacting Dark Matter vs Baryonic-Feedback Tidal Stripping in ΛCDM in Explaining Diverse Dwarf-Galaxy Rotation Curves and Ultra-Dense Subhalo Lensing: Testability via Strong-Lensing Substructure Compactness, Rotation-Curve Diversity, and Stellar-Stream Gap Statistics
+- **Level 1**: Lemaître–Tolman–Bondi Void Models and Observational Tests of Cosmic Homogeneity
+- **Level 2**: Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
+- **Level 2**: Cold Collisionless Subhalo Perturbations vs Ultralight Bosonic Wave-Granulation Heating in Explaining Stellar-Disk Thickening and Stellar-Stream Dispersion: Testability via Gaia Velocity Dispersion, Stream Gap Statistics, and Galactic-Disk Age-Velocity Relations
+- **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
+- **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 
 ### ` [E]^{-1} `
 **Occurrences:** Appears in 36 concepts:
@@ -803,47 +848,8 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 1**: Cosmological Redshift Drift (Sandage–Loeb Test)
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 
-### ` m_{\rm Pl} `
-**Occurrences:** Appears in 36 concepts:
-- **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
-- **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
-- **Level 1**: Spontaneous Neutron Star Equation of State and Tolman–Oppenheimer–Volkoff Limit
-- **Level 2**: Slow-Roll Inflation vs Pre-Big-Bang String Cosmology in Predicting the Primordial Tensor Spectrum and CMB B-Mode Signatures
-- **Level 1**: Lorentz Invariance Violation and Its Experimental Constraints
-- **Level 2**: Lyman-Alpha Forest and Stellar Stream Constraints: Cold Dark Matter vs Ultralight Scalar Dark Matter in Suppressing Small-Scale Power
-- **Level 3**: Thermodynamic Limits of Neural Information Processing
-- **Level 1**: Cosmological Lithium Problem
-- **Level 2**: Standard Sirens vs Cosmic Chronometers in Resolving the Hubble Constant Tension
-- **Level 3**: A Falsifiable Test of Cosmic-Web Filament Fractal-Dimension Scaling and Void-Size Distribution Against ΛCDM N-Body Null Ensembles Using Minkowski Tensors and Dimensionally Traced Landauer Dissipation Bounds
-- **Level 2**: Resonant Sterile Neutrino vs Misalignment Axion-Like Particle Dark Matter in Predicting X-ray Line and Haloscope Signatures
-- **Level 2**: Thermal WIMP Freeze-Out vs Gravitational Production of Superheavy WIMPzilla Dark Matter in Explaining the Relic Abundance: Testability via Direct Detection and Cosmic-Ray Signatures
-- **Level 3**: A Falsifiable Test of Speed-Limit-Constrained Information Throughput and Landauer Dissipation in Cortical Gamma-Band Oscillatory Networks Using Calorimetric Metabolic Data, with Explicit SI-Unit Tracing and Pre-Specified Null Models
-- **Level 2**: Type-I Seesaw Thermal Leptogenesis vs Scotogenic Inert-Doublet Model in Unifying Neutrino Mass, Dark Matter, and Baryon Asymmetry: Testability via Lepton-Flavor Violation, Direct Detection, and Neutrinoless Double Beta Decay
-- **Level 2**: Baryonic-Feedback Cusp Flattening in ΛCDM vs Ultralight-Axion Soliton Cores in Dwarf Galaxy Rotation Curves: Testability via Stellar Kinematics and Strong-Lensing Flux Anomalies
-- **Level 1**: Gravitational Wave Propagation Through Inhomogeneous Cosmological Backgrounds (Luminosity Distance and Lensing Effects)
-- **Level 1**: Casimir Effect
-- **Level 3**: Regarding the PMF cosmic web graph Laplacian hypothesis (HYP-154 /
-- **Level 2**: Chameleon Screening vs Vacuum-Energy Λ in Explaining Late-Time Cosmic Acceleration: Testability via Laboratory Torsion-Balance, Atom-Interferometry, and Cosmological Growth Constraints
-- **Level 2**: Planck-Scale Mimetic Gravity vs Standard ΛCDM Cold Dark Matter in Explaining Gravitational-Wave Propagation Speed and Large-Scale Structure Growth
-- **Level 2**: Thermal WIMP Freeze-Out vs Hawking-Evaporation Planck-Mass Relics in Explaining the Dark Matter Relic Density: Testability via Direct Detection, Extragalactic Gamma-Ray Background, and BBN/CMB Energy-Injection Constraints
-- **Level 1**: Cosmic Microwave Background Anisotropy Constraints on Primordial Isocurvature Perturbations
-- **Level 3**: A Falsifiable Test of Cosmic-Web Filament Network Robustness and Percolation Under Targeted Node Removal Against ΛCDM N-Body Null Ensembles, With Explicit Dimensional Tracing and Pre-Specified Rejection Criteria
-- **Level 1**: Gravitational Wave Constraints on Dark Energy Equation of State via Binary Black Hole Merger Rates
-- **Level 3**: Falsifiable Mutual-Information-Rate and Landauer-Dissipation Bounds on Axonal Spike Propagation Versus Baryonic Gas Inflow Along Cosmic-Web Filaments, With Explicit SI-Unit Tracing and Pre-Specified Null Models
-- **Level 2**: Early-Universe Black Hole Evaporation vs Thermal Freeze-Out Dark Matter: Testability via BBN Constraints, CMB Spectral Distortions, and Gravitational-Wave Backgrounds
-- **Level 2**: Dodelson-Widrow Sterile Neutrino Production vs Inflationary Kinetic-Coupling Magnetogenesis: Testability via X-ray Line Searches, CMB Faraday Rotation, and Blazar Gamma-Ray Cascade Constraints
-- **Level 1**: Gravitational Baryon Acoustic Oscillation Reconstruction and the Alcock–Paczynski Test
-- **Level 3**: A Falsifiable Test of Cosmic-Web Filament Network Spectral Dimension and Heat-Kernel Return-Probability Scaling Against ΛCDM N-Body Null Ensembles, with Explicit SI-Unit Tracing and Pre-Specified Rejection Criteria
-- **Level 1**: Baryon Acoustic Oscillation Sound Horizon Calibration and the Cosmic Neutrino Mass–Hubble Tension Degeneracy
-- **Level 1**: Gravitational Wave Detection by Laser Interferometry and Matched-Filter Template Analysis
-- **Level 2**: Gravothermal Core Collapse in Self-Interacting Dark Matter vs Baryonic-Feedback Tidal Stripping in ΛCDM in Explaining Diverse Dwarf-Galaxy Rotation Curves and Ultra-Dense Subhalo Lensing: Testability via Strong-Lensing Substructure Compactness, Rotation-Curve Diversity, and Stellar-Stream Gap Statistics
-- **Level 1**: Lemaître–Tolman–Bondi Void Models and Observational Tests of Cosmic Homogeneity
-- **Level 2**: Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
-- **Level 2**: Cold Collisionless Subhalo Perturbations vs Ultralight Bosonic Wave-Granulation Heating in Explaining Stellar-Disk Thickening and Stellar-Stream Dispersion: Testability via Gaia Velocity Dispersion, Stream Gap Statistics, and Galactic-Disk Age-Velocity Relations
-- **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
-
 ### ` c_s^2 `
-**Occurrences:** Appears in 35 concepts:
+**Occurrences:** Appears in 36 concepts:
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 2**: Thermal Leptogenesis vs Resonant Leptogenesis in Generating the Baryon Asymmetry and Testability via Neutrinoless Double Beta Decay and Collider Searches
 - **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
@@ -879,19 +885,20 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 2**: Cold Collisionless Subhalo Perturbations vs Ultralight Bosonic Wave-Granulation Heating in Explaining Stellar-Disk Thickening and Stellar-Stream Dispersion: Testability via Gaia Velocity Dispersion, Stream Gap Statistics, and Galactic-Disk Age-Velocity Relations
 - **Level 2**: Cepheid/TRGB-Calibrated Type Ia Supernova Distance Ladder vs Strong-Lens Time-Delay Cosmography in Measuring H0: Testability via Mass-Sheet Degeneracy Constraints, Stellar-Kinematics Lens Profiles, Cepheid Crowding/Metallicity Systematics, and Joint Hubble-Diagram Consistency
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
+- **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
 
 ## 📏 2. Fundamental Physical Constants Index
 | Symbol | Physical Quantity | Standard Units | Cited Value | Concept Count |
 | :--- | :--- | :--- | :--- | :--- |
-| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 293 |
-| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 252 |
-| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 218 |
-| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 204 |
-| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 166 |
-| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 114 |
-| `N_{\text{eff}}` | Effective Neutrino Species | `dimensionless` | `3.044` | 48 |
+| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 294 |
+| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 253 |
+| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 219 |
+| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 205 |
+| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 167 |
+| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 115 |
+| `N_{\text{eff}}` | Effective Neutrino Species | `dimensionless` | `3.044` | 49 |
 | `\Omega_c` | Cold Dark Matter Density Parameter | `dimensionless` | `0.120` | 43 |
 
 ## 📊 3. Verification Status Summary
-- **MATH_PROVEN Entries:** 248
-- **MATH_CONSISTENT Entries:** 231
+- **MATH_PROVEN Entries:** 249
+- **MATH_CONSISTENT Entries:** 233

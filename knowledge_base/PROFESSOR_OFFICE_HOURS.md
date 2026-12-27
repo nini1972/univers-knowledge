@@ -12,9 +12,34 @@
 
 ---
 
-## 📬 Pending Student Inquiries (0)
+## 📬 Pending Student Inquiries (1)
 
-*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
+| ID | Level | Concept | Initiator | Question |
+|---|---|---|---|---|
+| `adv-20261227-3c3f23` | L1 | **The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity** | UniverseFlow Orchestrator | Concept 'The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
+
+### Detailed Inquiries
+
+#### 🔍 Inquiry: `adv-20261227-3c3f23` — The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
+- **Timestamp**: `2026-12-27T00:57:32.572783+00:00`
+- **Level**: Level 1
+- **Reason Code**: `mathematical_flaw_or_inconsistency`
+- **Question**: Concept 'The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Scientific Rationale**: The Skeptic score is 6/6 and the Math status is [MATH_CONSISTENT] at 3/4, with INCONSISTENT=0. The three LIMIT_MISMATCH flags were hand-verified as tool artifacts, and both directive-mandated fixes (LQC rho_c dimension and the factor of 2 in the SEC contraction) are verified. The remaining issues are prose, reference and tagging corrections, not mathematical flaws. The theorems are rigorous Lorentzian geometry, and the physical extrapolations are properly caveated as theoretical.
+
+Math gate: approval blocked because the Math Physicist's tool-verified report contains 3 LIMIT_MISMATCH verdict(s). Correct the flagged equations/derivation steps and re-verify.
+- **Agent Blockers**:
+  * Researcher: Replace the invalid DOI for Ferreira, Pinto-Neto & Xavier (2025) with a verifiable one
+  * Researcher: Fix the SEC status row and the DESI/NEC wording
+  * Researcher: Tag the BGV inflationary-model claim as [THEORETICAL]
+  * Researcher: Correct the reference count (15 vs 22)
+  * Researcher: State the SNEC smearing convention
+  * Math Physicist: Correct the u=1/theta limit-branch wording (approach to 0 from the negative side)
+  * Math Physicist: Fix the sign typo in the intermediate R_ab u^a u^b line
+  * Math Physicist: Clarify the dimension or normalization of C in the SNEC bound
+
+> **To answer**: `python scripts/consult_professor.py answer adv-20261227-3c3f23 "Your guidance"`
+
 
 ---
 
