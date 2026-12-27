@@ -290,6 +290,56 @@ class TestSymbolicDerivation(unittest.TestCase):
         self.assertIn("Symbolic Derivation Verifier", names)
         self.assertIn("Physics Calculator & Tension Evaluator", names)
 
+    def test_symbolic_limit_point_shares_positive_assumptions(self):
+        res = self._run(
+            [],
+            [{"expr": "(8*pi*G/3)*rho*(1 - rho/rho_c)", "var": "rho", "point": "rho_c", "expected": "0"}],
+        )
+        self.assertEqual(res["limit_checks"][0]["verdict"], "LIMIT_VERIFIED", res)
+        self.assertEqual(res["invalid_steps"], 0, res)
+
+    def test_one_sided_pole_limit_dir_and_suffix(self):
+        res_dir = self._run(
+            [],
+            [{"expr": "-3*alpha/(3 - alpha*tau)", "var": "tau", "point": "3/alpha", "dir": "-", "expected": "-oo"}],
+        )
+        self.assertEqual(res_dir["limit_checks"][0]["verdict"], "LIMIT_VERIFIED", res_dir)
+
+        res_suffix = self._run(
+            [],
+            [{"expr": "-3*alpha/(3 - alpha*tau)", "var": "tau", "point": "(3/alpha)^-", "expected": "-oo"}],
+        )
+        self.assertEqual(res_suffix["limit_checks"][0]["verdict"], "LIMIT_VERIFIED", res_suffix)
+
+        res_ambig = self._run(
+            [],
+            [{"expr": "-3*alpha/(3 - alpha*tau)", "var": "tau", "point": "3/alpha", "expected": "-oo"}],
+        )
+        self.assertEqual(res_ambig["limit_checks"][0]["verdict"], "LIMIT_UNDECIDABLE", res_ambig)
+        self.assertEqual(res_ambig["invalid_steps"], 0, res_ambig)
+
+        res_wrong = self._run(
+            [],
+            [{"expr": "-3*alpha/(3 - alpha*tau)", "var": "tau", "point": "3/alpha", "expected": "5"}],
+        )
+        self.assertEqual(res_wrong["limit_checks"][0]["verdict"], "LIMIT_MISMATCH", res_wrong)
+        self.assertEqual(res_wrong["invalid_steps"], 1, res_wrong)
+
+    def test_planck_mass_G_equivalence_in_limit(self):
+        res_ok = self._run(
+            [],
+            [{"expr": "sqrt(3)/(32*pi**2*gamma**3*G**2) * a", "var": "a", "point": "1", "expected": "2*sqrt(3)*M_Pl**4/gamma**3"}],
+        )
+        self.assertEqual(res_ok["limit_checks"][0]["verdict"], "LIMIT_VERIFIED", res_ok)
+        self.assertEqual(res_ok["invalid_steps"], 0, res_ok)
+
+        res_bad = self._run(
+            [],
+            [{"expr": "sqrt(3)/(32*pi**2*gamma**3*G**2) * a", "var": "a", "point": "1", "expected": "M_Pl**4/gamma**3"}],
+        )
+        self.assertEqual(res_bad["limit_checks"][0]["verdict"], "LIMIT_MISMATCH", res_bad)
+        self.assertEqual(res_bad["invalid_steps"], 1, res_bad)
+
 
 class TestSafetyHelpers(unittest.TestCase):
     def test_parser_rejects_python_escapes(self):

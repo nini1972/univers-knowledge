@@ -1077,7 +1077,9 @@ class SymbolicDerivationInput(BaseModel):
         description=(
             "Optional JSON list of asymptotic/perturbative limit checks, each a dict: "
             "{\"expr\": \"w0 + wa*(1 - a)\", \"var\": \"a\", \"point\": 1, \"expected\": \"w0\"} "
-            "(supports point='oo' or '0' or '1' to verify early-time a->0, present-day a->1, high-T, or super-horizon k->0 limits)."
+            "(supports point='oo' or '0' or '1' to verify early-time a->0, present-day a->1, high-T, or super-horizon k->0 limits). "
+            "For one-sided limits/poles, pass optional \"dir\": \"+\" or \"-\" (e.g. "
+            "{\"expr\": \"-3*alpha/(3 - alpha*tau)\", \"var\": \"tau\", \"point\": \"3/alpha\", \"dir\": \"-\", \"expected\": \"-oo\"})."
         )
     )
 
@@ -1286,22 +1288,49 @@ class SymbolicDerivationTool(BaseTool):
             return expr.subs(mapping) if mapping else expr
 
         expr_sym = _positive(safe_sympy_parse(self._clean_for_sympy(expr_raw), local))
-        pt_text = str(pt_raw).strip().lower()
+        pt_str = str(pt_raw).strip()
+        if dir_raw == "+-":
+            m_dir = re.match(r"^(.*?)\^\s*\{?\s*([+-])\s*\}?$", pt_str)
+            if m_dir:
+                pt_str = m_dir.group(1).strip()
+                dir_raw = m_dir.group(2)
+            elif pt_str in ("0+", "0-"):
+                dir_raw = pt_str[-1]
+                pt_str = "0"
+
+        pt_text = pt_str.lower()
         if pt_text in ("oo", "inf", "infinity", "+oo"):
             pt_sym = sp.oo
         elif pt_text in ("-oo", "-inf", "-infinity"):
             pt_sym = -sp.oo
         else:
-            pt_sym = safe_sympy_parse(self._clean_for_sympy(str(pt_raw)))
+            pt_sym = _positive(safe_sympy_parse(self._clean_for_sympy(pt_str), local))
 
-        if pt_sym in (sp.oo, -sp.oo) or dir_raw == "+-":
+        exp_sym = None
+        if exp_raw is not None and str(exp_raw).strip() != "":
+            exp_sym = _positive(safe_sympy_parse(self._clean_for_sympy(str(exp_raw)), local))
+
+        if pt_sym in (sp.oo, -sp.oo):
             computed = sp.simplify(sp.limit(expr_sym, var_sym, pt_sym))
-        else:
+        elif dir_raw != "+-":
             computed = sp.simplify(sp.limit(expr_sym, var_sym, pt_sym, dir=dir_raw))
+        else:
+            lim_plus = sp.simplify(sp.limit(expr_sym, var_sym, pt_sym, dir="+"))
+            lim_minus = sp.simplify(sp.limit(expr_sym, var_sym, pt_sym, dir="-"))
+            if lim_plus == lim_minus:
+                computed = lim_plus
+            elif exp_sym is None or lim_plus == exp_sym or lim_minus == exp_sym:
+                return (
+                    lim_plus,
+                    exp_sym,
+                    None,
+                    f"one-sided limit differs (left={lim_minus}, right={lim_plus}); specify dir='-' or '+' explicitly",
+                )
+            else:
+                computed = lim_plus
 
-        if exp_raw is None or str(exp_raw).strip() == "":
+        if exp_sym is None:
             return computed, None, None, self._undecided_reason(computed)
-        exp_sym = _positive(safe_sympy_parse(self._clean_for_sympy(str(exp_raw)), local))
         undecided = self._undecided_reason(computed) or self._undecided_reason(exp_sym)
         if undecided:
             diff = None
@@ -1312,6 +1341,20 @@ class SymbolicDerivationTool(BaseTool):
             if diff is sp.nan:
                 diff = None
                 undecided = "difference of infinite quantities is undefined"
+            elif diff != 0:
+                syms_by_name = {s.name: s for s in diff.free_symbols}
+                if "G" in syms_by_name and any(
+                    k in syms_by_name for k in ("M_Pl", "MPl", "m_Pl", "mPl")
+                ):
+                    planck_subs = {}
+                    for k in ("M_Pl", "MPl"):
+                        if k in syms_by_name:
+                            planck_subs[syms_by_name[k]] = 1 / sp.sqrt(8 * sp.pi * syms_by_name["G"])
+                    for k in ("m_Pl", "mPl"):
+                        if k in syms_by_name:
+                            planck_subs[syms_by_name[k]] = 1 / sp.sqrt(syms_by_name["G"])
+                    if sp.simplify(diff.subs(planck_subs)) == 0:
+                        diff = 0
         return computed, exp_sym, diff, undecided
 
     def _run(self, concept: str, derivation_steps: str = "[]", limits_json: str = "[]") -> str:
