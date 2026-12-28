@@ -1,7 +1,7 @@
 # 🧮 Equation Taxonomy & Cross-Concept Bridges Report
 
-> **Generated:** 2026-12-27T01:10:12.353716+00:00  
-> **Total Analyzed Concepts:** 692 | **Total Discovered Equations:** 31169 | **Discovered Bridges:** 1409
+> **Generated:** 2026-12-28T01:00:45.244309+00:00  
+> **Total Analyzed Concepts:** 695 | **Total Discovered Equations:** 31391 | **Discovered Bridges:** 1417
 
 ## 🌉 1. Cross-Concept Equation Bridges
 These equations appear across multiple distinct concepts, serving as mathematical bridges between physics subfields.
@@ -171,7 +171,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
 
 ### ` (-,+,+,+) `
-**Occurrences:** Appears in 92 concepts:
+**Occurrences:** Appears in 93 concepts:
 - **Level 3**: Can Integrated Information Theory (IIT) be Formalized within Spacetime Geometry to Address the Hard Problem of Consciousness?
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 1**: Gauge Coupling Unification and Renormalization Group Running
@@ -264,9 +264,10 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
 - **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
+- **Level 2**: Free-Streaming Stable Massive Neutrinos vs Invisible Neutrino Decay to Dark Radiation in Relaxing Cosmological Neutrino Mass Bounds: Testability via CMB Lensing, BAO, Weak-Lensing Growth, and KATRIN Beta-Decay Endpoint Measurements
 
 ### ` \hbar = c = k_B = 1 `
-**Occurrences:** Appears in 63 concepts:
+**Occurrences:** Appears in 64 concepts:
 - **Level 1**: Electroweak Phase Transition and Its Cosmological Implications
 - **Level 2**: Chiral Magnetic Effect vs Chiral Vortical Effect in Relativistic Plasmas
 - **Level 2**: Perturbative Reheating vs Parametric-Resonance Preheating
@@ -330,9 +331,10 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 - **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
+- **Level 2**: Free-Streaming Stable Massive Neutrinos vs Invisible Neutrino Decay to Dark Radiation in Relaxing Cosmological Neutrino Mass Bounds: Testability via CMB Lensing, BAO, Weak-Lensing Growth, and KATRIN Beta-Decay Endpoint Measurements
 
 ### ` \alpha `
-**Occurrences:** Appears in 59 concepts:
+**Occurrences:** Appears in 60 concepts:
 - **Level 2**: Symmetric Teleparallel Gravity vs Metric-Affine f(R) Gravity in Addressing Late-Time Cosmic Acceleration
 - **Level 1**: What experimental advancements or novel observational signatures could most effectively distinguish between Higgs Portal Dark Matter and Sterile Neutrino Dark Matter in the next decade?
 - **Level 1**: Can the dimensional consistency be conclusively verified using advanced symbolic methods beyond current automated tools?
@@ -392,6 +394,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
 - **Level 2**: Cold Collisionless Subhalo Perturbations vs Ultralight Bosonic Wave-Granulation Heating in Explaining Stellar-Disk Thickening and Stellar-Stream Dispersion: Testability via Gaia Velocity Dispersion, Stream Gap Statistics, and Galactic-Disk Age-Velocity Relations
 - **Level 3**: A Falsifiable Test of Fisher-Information-Constrained Landauer Dissipation in Retinal Ganglion Cell Population Coding Using Calorimetric Metabolic Measurements, with Explicit SI-Unit Tracing and Pre-Specified Null Models
+- **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 
 ### ` \gamma `
 **Occurrences:** Appears in 46 concepts:
@@ -492,7 +495,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 3**: Falsifiable Mutual-Information-Rate and Landauer-Dissipation Bounds on Axonal Spike Propagation Versus Baryonic Gas Inflow Along Cosmic-Web Filaments, With Explicit SI-Unit Tracing and Pre-Specified Null Models
 
 ### ` M_{\rm Pl} `
-**Occurrences:** Appears in 45 concepts:
+**Occurrences:** Appears in 46 concepts:
 - **Level 2**: Randall-Sundrum vs. ADD Models in Hierarchy Problem Resolution: Comparative Analysis of Phenomenological Signatures
 - **Level 2**: Inflationary Vacuum Fluctuations vs Cosmic String Networks as Sources of Primordial Gravitational Waves
 - **Level 2**: Perturbative Reheating vs Parametric-Resonance Preheating
@@ -538,9 +541,10 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Cosmic String Wake Structure Seeding vs Primordial Magnetic Field Seeding in Explaining 21-cm Cosmic Dawn Absorption and Early Galaxy Formation: Testability via 21-cm Power Spectrum, CMB Temperature Anisotropy Bounds (Gμ), and Faraday Rotation Constraints
 - **Level 2**: Cold Collisionless Subhalo Perturbations vs Ultralight Bosonic Wave-Granulation Heating in Explaining Stellar-Disk Thickening and Stellar-Stream Dispersion: Testability via Gaia Velocity Dispersion, Stream Gap Statistics, and Galactic-Disk Age-Velocity Relations
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
+- **Level 2**: Free-Streaming Stable Massive Neutrinos vs Invisible Neutrino Decay to Dark Radiation in Relaxing Cosmological Neutrino Mass Bounds: Testability via CMB Lensing, BAO, Weak-Lensing Growth, and KATRIN Beta-Decay Endpoint Measurements
 
 ### ` \hbar=c=k_B=1 `
-**Occurrences:** Appears in 45 concepts:
+**Occurrences:** Appears in 46 concepts:
 - **Level 2**: Chiral Magnetic Effect vs Chiral Vortical Effect in Relativistic Plasmas
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
@@ -586,6 +590,7 @@ These equations appear across multiple distinct concepts, serving as mathematica
 - **Level 2**: Large-Mixing-Angle MSW Flavor Conversion vs Non-Standard Neutrino Interactions in Explaining the Solar Neutrino Day-Night Asymmetry and the Low-Energy Spectral Upturn: Testability via Super-Kamiokande Day-Night Data, Borexino pp/⁷Be/pep Rates, and COHERENT Coherent Elastic Neutrino-Nucleus Scattering Constraints
 - **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
+- **Level 2**: Free-Streaming Stable Massive Neutrinos vs Invisible Neutrino Decay to Dark Radiation in Relaxing Cosmological Neutrino Mass Bounds: Testability via CMB Lensing, BAO, Weak-Lensing Growth, and KATRIN Beta-Decay Endpoint Measurements
 
 ### ` [E]^1 `
 **Occurrences:** Appears in 45 concepts:
@@ -684,7 +689,7 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 3**: Thermodynamic Uncertainty Relations as Bounds on Reliable Information Processing in Neural Circuits and Cosmic-Web Dynamics
 
 ### ` [E]^0 `
-**Occurrences:** Appears in 40 concepts:
+**Occurrences:** Appears in 41 concepts:
 - **Level 2**: Thermal Inflation vs Thermal Trapping in Early-Universe Cosmology
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
@@ -725,9 +730,10 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 1**: Cosmic Neutrino Decoupling-Independent Big Bang Nucleosynthesis Deuterium Abundance and the Baryon-to-Photon Ratio
 - **Level 1**: Cosmological Redshift Drift (Sandage–Loeb Test)
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
+- **Level 2**: Free-Streaming Stable Massive Neutrinos vs Invisible Neutrino Decay to Dark Radiation in Relaxing Cosmological Neutrino Mass Bounds: Testability via CMB Lensing, BAO, Weak-Lensing Growth, and KATRIN Beta-Decay Endpoint Measurements
 
 ### ` f\sigma_8(z) `
-**Occurrences:** Appears in 40 concepts:
+**Occurrences:** Appears in 41 concepts:
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 2**: Thermal Leptogenesis vs Resonant Leptogenesis in Generating the Baryon Asymmetry and Testability via Neutrinoless Double Beta Decay and Collider Searches
 - **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
@@ -768,9 +774,10 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
 - **Level 2**: Standard Thermal Neutrino Decoupling vs Lepton-Asymmetric Flavor-Dependent Decoupling in Predicting N_eff, Primordial Helium-4 Abundance, and CMB Damping-Tail Constraints: Testability via Planck/ACT/SPT N_eff Measurements, BBN Yp Determinations, and CMB-S4 Forecasts
 - **Level 2**: Type-II Triplet Seesaw vs Linear Seesaw in Neutrino Mass Generation: Testability via Doubly-Charged Scalar Searches at the LHC, Charged Lepton Flavor Violation (μ→eγ, μ→3e, μ–e Conversion), and Heavy-Neutrino Collider Signatures
+- **Level 2**: Free-Streaming Stable Massive Neutrinos vs Invisible Neutrino Decay to Dark Radiation in Relaxing Cosmological Neutrino Mass Bounds: Testability via CMB Lensing, BAO, Weak-Lensing Growth, and KATRIN Beta-Decay Endpoint Measurements
 
 ### ` m_{\rm Pl} `
-**Occurrences:** Appears in 37 concepts:
+**Occurrences:** Appears in 38 concepts:
 - **Level 2**: Canonical Quintessence vs K-Essence in Explaining Cosmic Acceleration
 - **Level 2**: Phase-Transition Sound Waves vs Cosmic Defect Networks in Sourcing the Nanohertz-to-Millihertz Stochastic Gravitational Wave Background
 - **Level 1**: Spontaneous Neutron Star Equation of State and Tolman–Oppenheimer–Volkoff Limit
@@ -808,6 +815,7 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 - **Level 2**: Cold Collisionless Subhalo Perturbations vs Ultralight Bosonic Wave-Granulation Heating in Explaining Stellar-Disk Thickening and Stellar-Stream Dispersion: Testability via Gaia Velocity Dispersion, Stream Gap Statistics, and Galactic-Disk Age-Velocity Relations
 - **Level 2**: Zero-Lepton-Asymmetry Standard BBN vs Degenerate-Neutrino BBN in Explaining Primordial Helium-4 and Deuterium Abundances: Testability via CMB N_eff, Y_p Measurements, and Neutrino Oscillation-Equilibrated Chemical Potentials
 - **Level 1**: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
+- **Level 2**: Free-Streaming Stable Massive Neutrinos vs Invisible Neutrino Decay to Dark Radiation in Relaxing Cosmological Neutrino Mass Bounds: Testability via CMB Lensing, BAO, Weak-Lensing Growth, and KATRIN Beta-Decay Endpoint Measurements
 
 ### ` [E]^{-1} `
 **Occurrences:** Appears in 36 concepts:
@@ -890,15 +898,15 @@ Bell's Theorem and Loophole-Free Tests of Local Realism
 ## 📏 2. Fundamental Physical Constants Index
 | Symbol | Physical Quantity | Standard Units | Cited Value | Concept Count |
 | :--- | :--- | :--- | :--- | :--- |
-| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 294 |
-| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 253 |
-| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 219 |
-| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 205 |
-| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 167 |
-| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 115 |
-| `N_{\text{eff}}` | Effective Neutrino Species | `dimensionless` | `3.044` | 49 |
+| `c` | Speed of Light | `m/s` | `2.998 x 10^8` | 295 |
+| `G` | Gravitational Constant | `m^3 kg^-1 s^-2` | `6.674 x 10^-11` | 255 |
+| `\Lambda` | Cosmological Constant | `m^-2` | `1.089 x 10^-52` | 220 |
+| `\hbar` | Reduced Planck Constant | `J s` | `1.054 x 10^-34` | 206 |
+| `M_{\text{Pl}}` | Planck Mass | `GeV` | `1.22 x 10^19` | 168 |
+| `a_0` | MOND Acceleration Scale | `m s^-2` | `1.2 x 10^-10` | 116 |
+| `N_{\text{eff}}` | Effective Neutrino Species | `dimensionless` | `3.044` | 50 |
 | `\Omega_c` | Cold Dark Matter Density Parameter | `dimensionless` | `0.120` | 43 |
 
 ## 📊 3. Verification Status Summary
-- **MATH_PROVEN Entries:** 249
-- **MATH_CONSISTENT Entries:** 233
+- **MATH_PROVEN Entries:** 250
+- **MATH_CONSISTENT Entries:** 235
