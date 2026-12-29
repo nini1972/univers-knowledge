@@ -385,3 +385,114 @@ def attach_precheck(research_tasks: list, math_task, on_result=None) -> None:
         return None
 
     last.callback = _callback
+
+
+# ---------------------------------------------------------------------------
+# Roman L4 Catalog Hygiene Audit (Pre-Flight Check for Skeptic)
+# ---------------------------------------------------------------------------
+
+_ROMAN_CONTEXT_RE = re.compile(r"\b(?:roman|stpubdata|hlwas|hltds|gbtds)\b", re.IGNORECASE)
+_ROMAN_TOPO_CLAIM_RE = re.compile(
+    r"(?:\bbetti[-_ ]?0\b|β_?0|\blaplacian\b|\blambda_?1\b|λ_?1|_cat\.parquet|\bl4\s+catalog\b|\bpoisson\s+null)",
+    re.IGNORECASE,
+)
+_FOOTPRINT_MASK_RE = re.compile(
+    r"(?:s_region|rotated.{0,25}(?:footprint|detector|polygon|chip)|geometry[- ]matched|footprint[- ]matched)",
+    re.IGNORECASE,
+)
+_HALO_FLAG_MASK_RE = re.compile(
+    r"(?:image_flags|bright[- ]star\s+halo|halo\s+mask|diffraction|deblending.{0,25}(?:mask|excis|exclud|remov)|apply_hygiene_masks\s*=\s*true)",
+    re.IGNORECASE,
+)
+
+
+def audit_roman_catalog_claims(research_text: str) -> dict:
+    """Detect Roman L4 catalog / topological clustering claims lacking mandatory s_region or halo masking."""
+    text = str(research_text or "")
+    has_roman = bool(_ROMAN_CONTEXT_RE.search(text))
+    has_topo = bool(_ROMAN_TOPO_CLAIM_RE.search(text))
+    triggered = has_roman and has_topo
+    if not triggered:
+        return {
+            "triggered": False,
+            "has_footprint_mask": False,
+            "has_halo_and_flag_mask": False,
+            "warnings": [],
+        }
+    has_footprint = bool(_FOOTPRINT_MASK_RE.search(text))
+    has_halo_flag = bool(_HALO_FLAG_MASK_RE.search(text))
+    warnings: list[str] = []
+    if not has_footprint:
+        warnings.append(
+            "Missing rotated detector footprint null-matching: cite `meta.wcsinfo.s_region` polygon "
+            "(or geometry-matched / footprint-matched) Poisson null sampling rather than an axis-aligned bbox."
+        )
+    if not has_halo_flag:
+        warnings.append(
+            "Missing bright-star halo and flag hygiene: document `image_flags == 0` filtering and "
+            "bright-star diffraction/deblending halo masking (`apply_hygiene_masks=True`)."
+        )
+    return {
+        "triggered": True,
+        "has_footprint_mask": has_footprint,
+        "has_halo_and_flag_mask": has_halo_flag,
+        "warnings": warnings,
+    }
+
+
+def format_roman_hygiene_for_prompt(audit: dict) -> str:
+    """Format the Roman L4 catalog hygiene audit block for the Skeptic's task prompt."""
+    a = audit or {}
+    if not a.get("triggered"):
+        return ""
+    warnings = a.get("warnings") or []
+    if not warnings:
+        return (
+            "\n\nAUTOMATED ROMAN CATALOG HYGIENE AUDIT: PASS — Draft references Roman catalog/topology "
+            "metrics and documents both rotated `s_region` footprint matching and `image_flags`/bright-star halo masking."
+        )
+    lines = [
+        "",
+        "",
+        "AUTOMATED ROMAN CATALOG HYGIENE AUDIT: ACTION REQUIRED",
+        "- This draft cites Nancy Grace Roman L4 catalog or topological clustering metrics (`Betti-0`, `λ₁`, Poisson nulls).",
+        "- Missing mandatory artifact-hygiene markers:",
+    ]
+    for w in warnings:
+        lines.append(f"  * {w}")
+    lines.append(
+        "- SKEPTIC DIRECTIVE: Challenge any unmasked Roman `Betti-0` or Laplacian `λ₁` z-score as "
+        "`[ARTIFACT-CONTAMINATED]` unless rotated `s_region` polygon null-matching and "
+        "`image_flags == 0` + bright-star halo masking are explicitly applied."
+    )
+    return "\n".join(lines)
+
+
+def attach_roman_hygiene_audit(research_tasks: list, skeptic_task, on_result=None) -> None:
+    """Chain a deterministic Roman L4 catalog hygiene check onto the last research task callback."""
+    if not research_tasks or skeptic_task is None:
+        return
+    last = research_tasks[-1]
+    previous_cb = getattr(last, "callback", None)
+
+    def _callback(output):
+        try:
+            texts = []
+            for t in research_tasks[:-1]:
+                out = getattr(t, "output", None)
+                if out is not None and getattr(out, "raw", None):
+                    texts.append(str(out.raw))
+            texts.append(str(getattr(output, "raw", output) or ""))
+            audit = audit_roman_catalog_claims("\n\n".join(texts))
+            block = format_roman_hygiene_for_prompt(audit)
+            if block:
+                skeptic_task.description = f"{skeptic_task.description}{block}"
+            if on_result:
+                on_result(audit)
+        except Exception as exc:  # never break the crew
+            print(f"[ROMAN HYGIENE AUDIT] Warning: {exc}")
+        if previous_cb:
+            return previous_cb(output)
+        return None
+
+    last.callback = _callback

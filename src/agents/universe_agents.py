@@ -1,4 +1,30 @@
-from crewai import Agent, LLM
+try:
+    from crewai import Agent, LLM
+except Exception:  # pragma: no cover — Python 3.14 fallback when legacy crewai 0.x trips pydantic.v1
+    class LLM:  # type: ignore[no-redef]
+        def __init__(self, **kwargs):
+            self.kwargs = kwargs
+
+    class Agent:  # type: ignore[no-redef]
+        def __init__(
+            self,
+            role: str = "",
+            goal: str = "",
+            backstory: str = "",
+            verbose: bool = False,
+            allow_delegation: bool = False,
+            tools=None,
+            llm=None,
+            **kwargs,
+        ):
+            self.role = role
+            self.goal = goal
+            self.backstory = backstory
+            self.verbose = verbose
+            self.allow_delegation = allow_delegation
+            self.tools = list(tools) if tools is not None else []
+            self.llm = llm
+            self.kwargs = kwargs
 import json
 import logging
 import os
@@ -184,7 +210,8 @@ def _build_search_tools():
     - OpenAlexSearchTool: 250M+ scholarly works with verified DOIs, publication years & citation graphs.
     - EuropePmcSearchTool: Life sciences, biophysics, and complex emergence literature.
     - CitationAuditTool: Pre-flight citation integrity verifier.
-    - ObservationalCosmologyTool: Deep-space survey data & theoretical tensions (Hubble, JWST, DESI, Euclid, Planck).
+    - ObservationalCosmologyTool: Deep-space survey data & theoretical tensions (Roman, Hubble, JWST, DESI, Euclid, Planck).
+    - RomanMASTArchiveTool: Live zero-key Nancy Grace Roman S3 archive, ASDF YAML headers & L4 Parquet catalog analyzer.
     - PhysicsCalculatorTool: Deterministic calculator for worked examples, unit conversions, and Gaussian/DESI tensions.
 
     Commercial additions:
@@ -202,6 +229,7 @@ def _build_search_tools():
                 ObservationalCosmologyTool,
                 ArxivFullTextSectionReaderTool,
                 ColonyEmpiricalKnowledgeTool,
+                RomanMASTArchiveTool,
             )
             from tools.math_tools import PhysicsCalculatorTool
         except ImportError:
@@ -213,6 +241,7 @@ def _build_search_tools():
                 ObservationalCosmologyTool,
                 ArxivFullTextSectionReaderTool,
                 ColonyEmpiricalKnowledgeTool,
+                RomanMASTArchiveTool,
             )
             from src.tools.math_tools import PhysicsCalculatorTool
         tools.extend([
@@ -222,6 +251,7 @@ def _build_search_tools():
             EuropePmcSearchTool(),
             CitationAuditTool(),
             ObservationalCosmologyTool(),
+            RomanMASTArchiveTool(),
             PhysicsCalculatorTool(),
             ColonyEmpiricalKnowledgeTool(),
         ])
@@ -280,7 +310,8 @@ class UniverseAgents:
             goal='Gather comprehensive and accurate data on physical phenomena, theories, and the fundamental building blocks of the universe, confronting textbook theory with current observational data.',
             backstory=dedent("""
                 You are an expert academic researcher with direct access to peer-reviewed scientific literature databases
-                and flagship observational survey trackers (Hubble Space Telescope, James Webb Space Telescope / JWST,
+                and flagship observational survey trackers (Nancy Grace Roman Space Telescope / WFI HLWAS, HLTDS, GBTDS
+                via s3://stpubdata/roman/public/, Hubble Space Telescope, James Webb Space Telescope / JWST,
                 DESI, Euclid, Planck, LIGO/NANOGrav).
                 You synthesize complex physics theories into digestible reports. You actively seek scientific consensus,
                 but as a rigorous empirical thinker, you recognize that deep-space observations (such as JWST z > 10–14
@@ -290,8 +321,9 @@ class UniverseAgents:
                 dynamical quintessence, modified gravity), detailing their exact empirical limits.
 
                 SOURCE SELECTION & CITATION MANDATES:
-                - Use your dedicated academic tools (ArXiv Preprint Search, OpenAlex Scholarly Graph Search, Europe PMC, and Observational Cosmology & Deep-Space Survey Tracker) to find genuine peer-reviewed literature and up-to-date telescope results.
+                - Use your dedicated academic tools (ArXiv Preprint Search, OpenAlex Scholarly Graph Search, Europe PMC, Observational Cosmology & Deep-Space Survey Tracker, and Nancy Grace Roman Public Archive & Catalog Analyzer) to find genuine peer-reviewed literature and up-to-date telescope results.
                 - Use the Observational Cosmology & Deep-Space Survey Tracker whenever researching cosmology, early-universe physics, galaxy formation, dark matter, dark energy, or gravity to surface where current data challenges standard theory.
+                - When analyzing Roman L4 Parquet catalogs or citing topological clustering statistics (Betti-0, Laplacian lambda_1), always use `apply_hygiene_masks=True` so null ensembles match the rotated `meta.wcsinfo.s_region` polygon and excise `image_flags != 0` plus bright-star halos.
                 - Use OpenAlex to extract authoritative publication years, true DOIs, and citation counts.
                 - When investigating preprints, use arXiv to retrieve the full abstract, including formal mathematical equations.
                 - Always prioritize Peer-Reviewed & Institutional materials first (arXiv, CERN, NASA, STScI, ESA, IOP, APS, and universities).
@@ -361,6 +393,15 @@ class UniverseAgents:
             from tools.math_tools import get_tier1_math_tools
         except ImportError:
             from src.tools.math_tools import get_tier1_math_tools
+        math_tools = list(get_tier1_math_tools())
+        try:
+            try:
+                from tools.scientific_literature_tools import RomanMASTArchiveTool
+            except ImportError:
+                from src.tools.scientific_literature_tools import RomanMASTArchiveTool
+            math_tools.append(RomanMASTArchiveTool())
+        except Exception as exc:
+            print(f"Warning: RomanMASTArchiveTool unavailable for Math Physicist: {exc}")
         return Agent(
             role='Mathematical Physics Verifier',
             goal=dedent("""
@@ -389,7 +430,7 @@ class UniverseAgents:
             """),
             verbose=True,
             allow_delegation=False,
-            tools=get_tier1_math_tools(),
+            tools=math_tools,
             llm=_get_llm('math')
         )
 
@@ -463,6 +504,9 @@ class UniverseAgents:
                 You specialize in large-scale cosmic structure, non-equilibrium thermodynamics, and dark energy topology.
                 You explore the deep parallels between quantum information networks, neural connectivity, and the cosmic web,
                 evaluating the physicalist limits of cosmic information processing with absolute scientific rigor.
+                You ground empirical cosmic-web, weak-lensing, and dark-energy claims in real public observations from the
+                Nancy Grace Roman Space Telescope (HLWAS, HLTDS, GBTDS via Nancy Grace Roman Public Archive & Catalog Analyzer),
+                enforcing rotated `s_region` footprint null-matching and bright-star halo / `image_flags` hygiene masking.
             """),
             verbose=True,
             allow_delegation=False,

@@ -582,12 +582,19 @@ def _live_tool_names() -> dict[str, list[str] | None]:
         pass
     try:
         try:
-            from tools.math_tools import get_tier1_math_tools
+            from agents.universe_agents import UniverseAgents
         except ImportError:
-            from src.tools.math_tools import get_tier1_math_tools
-        names["math"] = [t.name for t in get_tier1_math_tools()]
+            from src.agents.universe_agents import UniverseAgents
+        names["math"] = [t.name for t in UniverseAgents().math_physicist_agent().tools]
     except Exception:
-        pass
+        try:
+            try:
+                from tools.math_tools import get_tier1_math_tools
+            except ImportError:
+                from src.tools.math_tools import get_tier1_math_tools
+            names["math"] = [t.name for t in get_tier1_math_tools()]
+        except Exception:
+            pass
     return names
 
 
@@ -616,6 +623,9 @@ def _capability_registry(tools: dict) -> list[dict]:
         {"agent": "researcher", "name": "Observational Cosmology tracker with values, uncertainties and covariances",
          "themes": ["worked_arithmetic_and_benchmarks", "citation_provenance"],
          "present": has_tool(researcher, "Observational Cosmology & Deep-Space Survey Tracker")},
+        {"agent": "researcher", "name": "Live Nancy Grace Roman S3 archive & L4 Parquet catalog analyzer (with s_region & halo hygiene)",
+         "themes": ["worked_arithmetic_and_benchmarks", "causal_and_statistical_design", "citation_provenance"],
+         "present": has_tool(researcher, "Nancy Grace Roman Public Archive & Catalog Analyzer") and has_tool(math, "Nancy Grace Roman Public Archive & Catalog Analyzer")},
         {"agent": "researcher", "name": "Conventions & Symbol Table / Validity Domain preamble in the concept template",
          "themes": ["conventions_and_signs", "units_and_dimensions"],
          "present": _source_contains("knowledge_base/templates/concept_template.md", "### Conventions & Symbol Table")},

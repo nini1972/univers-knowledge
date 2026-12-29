@@ -1,4 +1,26 @@
-﻿from crewai import Task
+﻿try:
+    from crewai import Task
+except Exception:  # pragma: no cover — Python 3.14 fallback when legacy crewai 0.x trips pydantic.v1
+    class Task:  # type: ignore[no-redef]
+        def __init__(
+            self,
+            description: str = "",
+            expected_output: str = "",
+            agent=None,
+            context=None,
+            async_execution: bool = False,
+            callback=None,
+            output=None,
+            **kwargs,
+        ):
+            self.description = description
+            self.expected_output = expected_output
+            self.agent = agent
+            self.context = context
+            self.async_execution = async_execution
+            self.callback = callback
+            self.output = output
+            self.kwargs = kwargs
 from textwrap import dedent
 
 try:
@@ -88,7 +110,8 @@ class UniverseTasks:
                 - Use your dedicated academic tools:
                   * ArXiv Preprint Search: to find preprints and read complete abstracts with formal mathematical formulas.
                   * OpenAlex Scholarly Graph Search: to find highly-cited peer-reviewed papers, authentic DOIs, and verified publication years.
-                  * Observational Cosmology & Deep-Space Survey Tracker: to retrieve flagship telescope data (Hubble/HST, JWST, DESI, Euclid, Planck, NANOGrav/LIGO) with quantitative central values, error bars, and covariance matrices.
+                  * Observational Cosmology & Deep-Space Survey Tracker: to retrieve flagship telescope data (Nancy Grace Roman Space Telescope, Hubble/HST, JWST, DESI, Euclid, Planck, NANOGrav/LIGO) with quantitative central values, error bars, and covariance matrices.
+                  * Nancy Grace Roman Public Archive & Catalog Analyzer: to query live zero-key Roman L2/L3/L4 metadata (s3://stpubdata/roman/public/, 53+ in-orbit commissioning programs across HLWAS, HLTDS, and GBTDS) and compute hygiene-masked L4 Parquet ellipticity, Betti-0, and k-NN Laplacian lambda_1 benchmarks. Whenever citing Roman catalog clustering or topology z-scores, ALWAYS use `apply_hygiene_masks=True` (rotated `meta.wcsinfo.s_region` polygon null-matching + `image_flags == 0` + bright-star halo masking).
                   * Physics Calculator & Tension Evaluator: to deterministically compute any worked numerical example, GeV^-1 to meter/second conversion, or Gaussian/DESI tension (sigma / delta_chi2) before writing the number into your draft.
                   * Europe PMC Literature Search: to cross-reference open-access peer-reviewed literature and biophysics.
                   * Colony & Agora Empirical Discovery Search: to cross-reference autonomous numerical simulations, CANON_VERIFIED scaling laws, and REFUTED hypotheses from World A (evolution_sandbox) and World B (synthetic-agora).
@@ -165,6 +188,7 @@ class UniverseTasks:
                 EPISTEMIC & CONVENTION AUDIT DIRECTIVES:
                 - Verify that model-dependent predictions are explicitly tagged `[MODEL-DEPENDENT: ...]` with their required stability/kinetic/identification assumptions rather than asserted as `[GENERAL]` truths.
                 - Check that the report's equations and units match the declared `### Conventions & Symbol Table` and the Math Physicist's verification report.
+                - Where Roman (HLWAS/HLTDS/GBTDS), JWST, HST, DESI, Euclid, or Planck catalog clustering or persistent-homology `z`-scores are cited, verify rotated `s_region` footprint null-matching and `image_flags == 0` + bright-star halo masking before accepting the claim as cosmological rather than `[ARTIFACT-CONTAMINATED]`.
 
                 You MUST fill out and include this exact markdown checklist and score at the end of your report:
 
@@ -491,7 +515,7 @@ class UniverseTasks:
 
                 Evaluate both theories based on:
                 1. Mathematical consistency (unifying both theories under a single shared metric signature, unit basis, and Symbol Table, and referencing the Math Physicist's verification report).
-                2. Alignment with existing empirical data (e.g., General Relativity, Quantum Mechanics, Planck, DESI, JWST, HST, LIGO/GW170817) with explicit quantitative observables (such as $c_s^2$, $w(a)$, $f\\sigma_8(z)$, or $S_8$).
+                2. Alignment with existing empirical data (e.g., General Relativity, Quantum Mechanics, Roman HLWAS/HLTDS/GBTDS, Planck, DESI, JWST, HST, Euclid, LIGO/GW170817) with explicit quantitative observables (such as $c_s^2$, $w(a)$, $f\\sigma_8(z)$, or $S_8$), verifying `s_region` + bright-star halo masking whenever catalog clustering / persistent-homology `z`-scores are cited.
                 3. Major flaws, stability conditions, or unprovable assumptions in each â€” explicitly distinguishing `[GENERAL]` results from `[MODEL-DEPENDENT: ...]` parameterizations.
                 Highlight which theory (if either) has stronger current consensus.
                 Assign status based on evidence: use [VERIFIED] if the analysis is grounded in experimentally confirmed physics, or [THEORETICAL] only if both theories genuinely lack any direct experimental support.

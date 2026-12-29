@@ -33,8 +33,36 @@ DEFAULT_CONCEPTS = [
     "String Theory vs Loop Quantum Gravity",
     "The Higgs Field & Mass Generation",
     "Black Hole Information Paradox",
-    "The Standard Model of Particle Physics"
+    "The Standard Model of Particle Physics",
+    "Nancy Grace Roman Cosmic-Web Topology & Dynamical Dark Energy (HLWAS/HLTDS vs ΛCDM)",
 ]
+
+
+def _get_observational_grounding_brief(concept: str) -> str:
+    """Return concise offline telescope benchmarks from _OBSERVATIONAL_TENSIONS_DB for cosmology debates."""
+    q_lower = str(concept or "").lower()
+    if not any(k in q_lower for k in (
+        "roman", "hlwas", "hltds", "gbtds", "cosmic web", "dark energy", "dark matter",
+        "hubble", "jwst", "desi", "s8", "lensing", "microlensing", "pbh", "inflation", "galaxy", "mond",
+    )):
+        return ""
+    try:
+        try:
+            from tools.scientific_literature_tools import _OBSERVATIONAL_TENSIONS_DB
+        except ImportError:
+            from src.tools.scientific_literature_tools import _OBSERVATIONAL_TENSIONS_DB
+    except Exception:
+        return ""
+
+    matched = [e for e in _OBSERVATIONAL_TENSIONS_DB if any(k in q_lower for k in e["keywords"])]
+    if not matched:
+        return ""
+    lines = ["OBSERVATIONAL TELEMETRY BENCHMARKS (offline verified):"]
+    for item in matched[:2]:
+        lines.append(f"- {item['title']} ({item['observatories']})")
+        for qb in item.get("quantitative_benchmarks", [])[:2]:
+            lines.append(f"  * {qb}")
+    return "\n".join(lines)
 
 def sanitize_json_text(text):
     """Surgical regex extraction to get a clean JSON block from a markdown response."""
@@ -133,6 +161,46 @@ class MockDebateGenerator:
                     "agent": "grill_student",
                     "role": "The Skeptical Student Explorer",
                     "text": "The Bullet Cluster indeed presents a massive hurdle for modified gravity, as gravitational lensing points to a collisionless mass source separate from visible gas. However, CDM's lack of direct laboratory detection and its 'cuspy halo' issues keep the debate alive. Our verdict: Dark Matter remains the leading cosmological paradigm with a solid 65% score, but remains theoretical until a physical particle is captured in a detector."
+                }
+            ]
+        elif "roman" in concept_lower or "hlwas" in concept_lower or "cosmic web" in concept_lower:
+            score = 81
+            verdict = "Roman WFI commissioning catalogs confirm sharp morphology and star/galaxy separation, but topological z-scores require rotated s_region polygon and bright-star halo hygiene before testing w0-wa or cosmic-web deviations."
+            turns = [
+                {
+                    "agent": "grill_student",
+                    "role": "The Skeptical Student Explorer",
+                    "text": "Today we examine the Nancy Grace Roman Space Telescope's wide-field commissioning data (HLWAS 1086, HLTDS 1062, GBTDS 1054) and whether persistent homology and high-z supernovae can falsify flat ΛCDM. Grog, Oracle—show your evidence!"
+                },
+                {
+                    "agent": "caveman",
+                    "role": "Grog the Caveman",
+                    "text": "UG! Grog squint at sky picture! Bright star make spiky fire rings, chip sit crooked like tilted rock slab! Grog count pebbles near bright torch and yell 'BIG CLUMP!'—no, torch broke rock into crumbs! First sweep bright crumbs and match crooked frame before claiming sky web bend! 🔥"
+                },
+                {
+                    "agent": "oracle",
+                    "role": "The Transcendent Oracle",
+                    "text": r"Grog's earthy eye pierces a genuine systematic. Unmasked raw detections contaminate the Betti-0 persistence integral $\mathcal{A}_{\beta_0} = \int \frac{\beta_0(\epsilon)}{N}\,d\epsilon$ via diffraction-spike fragmentation and corner depletion. Yet once masked onto the exact rotated `s_region` ICRS polygon with `image_flags == 0` and bright-star halo exclusion, Roman's HLWAS+HLTDS program tests dynamical dark energy $w(a) = w_0 + w_a(1 - a)$ and weak-lensing growth $S_8 = \sigma_8 (\Omega_m / 0.3)^{0.5}$ with unprecedented statistical power."
+                },
+                {
+                    "agent": "grill_student",
+                    "role": "The Skeptical Student Explorer",
+                    "text": "Sharp catch by Grog: comparing a rotated detector footprint against an axis-aligned Poisson box or unmasked diffraction spikes produces spurious z-scores! Oracle, how do we verify the clean catalog before running 2027 HLWAS grism redshifts?"
+                },
+                {
+                    "agent": "caveman",
+                    "role": "Grog the Caveman",
+                    "text": "Easy! Draw fence around tilted rock, paint mud circle over every bright torch, throw out cracked pebbles (`image_flags != 0`), then scatter fake pebbles inside EXACT same fenced shape! Only if real pebbles still cluster different than fake pebbles does Grog believe cosmic web talk! 🪨"
+                },
+                {
+                    "agent": "oracle",
+                    "role": "The Transcendent Oracle",
+                    "text": r"Indeed, thy mud-circle prescription is exact rejection-sampled null conditioning on $\Omega_{\mathrm{eff}} = \mathcal{P}_{s\_\mathrm{region}} \setminus \bigcup_i B(x_i, r_{\mathrm{halo}})$. With normalized graph-Laplacian connectivity $\lambda_1(L_{\mathrm{norm}})$ and $z$-binned Type Ia supernova distances $d_L(z) = (1+z) \int_0^z \frac{c\,dz'}{H(z')}$, Roman separates cosmic-web geometry and dark-energy evolution from detector artifacts."
+                },
+                {
+                    "agent": "grill_student",
+                    "role": "The Skeptical Student Explorer",
+                    "text": "Consensus reached: commissioning Level 4 Parquet catalogs validate WFI PSF sharpness and star/galaxy separation immediately, while cosmological claims on Betti-0, λ₁, S₈, and w₀–wₐ demand s_region + halo-masked nulls and 2027 multi-tile redshift coverage. Epistemic score: 81/100."
                 }
             ]
         else:
@@ -267,9 +335,11 @@ def run_real_llm_debate(concept: str) -> dict:
         return response.choices[0].message.content.strip()
 
     # --- Turn 1: grill_student introduction ---
+    obs_brief = _get_observational_grounding_brief(concept)
+    obs_clause = f"\n\nGround the debate in these verified observational benchmarks:\n{obs_brief}" if obs_brief else ""
     prompt_student_init = (
         f"Introduce the scientific topic '{concept}' and pose a fundamental challenge that pits raw sensory observation against mathematical abstraction. "
-        "Ask Grog the Caveman and the Transcendent Oracle to state their starting positions. Speak in a sharp, inquisitive student tone."
+        f"Ask Grog the Caveman and the Transcendent Oracle to state their starting positions. Speak in a sharp, inquisitive student tone.{obs_clause}"
     )
     student_intro = get_completion(student_instructions, prompt_student_init)
     turns.append({

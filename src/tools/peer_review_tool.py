@@ -30,8 +30,18 @@ import re
 from pathlib import Path
 from typing import Literal, Optional, Type
 
-from crewai.tools import BaseTool
 from pydantic import BaseModel, Field
+try:
+    from crewai.tools import BaseTool
+except Exception:  # pragma: no cover — Python 3.14 fallback when legacy crewai 0.x trips pydantic.v1
+    class BaseTool(BaseModel):  # type: ignore[no-redef]
+        name: str = ""
+        description: str = ""
+        args_schema: Optional[Type[BaseModel]] = None
+        model_config = {"arbitrary_types_allowed": True, "extra": "allow"}
+
+        def run(self, *args, **kwargs):
+            return self._run(*args, **kwargs)
 
 try:
     from workflow_contracts import PeerReviewResolution

@@ -2,9 +2,28 @@ import asyncio
 import os
 import json
 import re
-from crewai.tools import BaseTool
-from mcp import ClientSession, StdioServerParameters
-from mcp.client.stdio import stdio_client
+try:
+    from crewai.tools import BaseTool
+except Exception:  # pragma: no cover — Python 3.14 fallback when legacy crewai 0.x trips pydantic.v1
+    from typing import Optional, Type
+    from pydantic import BaseModel
+
+    class BaseTool(BaseModel):  # type: ignore[no-redef]
+        name: str = ""
+        description: str = ""
+        args_schema: Optional[Type[BaseModel]] = None
+        model_config = {"arbitrary_types_allowed": True, "extra": "allow"}
+
+        def run(self, *args, **kwargs):
+            return self._run(*args, **kwargs)
+
+try:
+    from mcp import ClientSession, StdioServerParameters
+    from mcp.client.stdio import stdio_client
+except Exception:  # pragma: no cover
+    ClientSession = None  # type: ignore[assignment]
+    StdioServerParameters = None  # type: ignore[assignment]
+    stdio_client = None  # type: ignore[assignment]
 
 
 def _resolve_nanobanana_binary(root_dir: str) -> str:

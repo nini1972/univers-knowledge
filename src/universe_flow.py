@@ -90,9 +90,9 @@ except ImportError:
     from src.equation_logger import log_equations
 
 try:
-    from math_precheck import attach_precheck, run_math_precheck, summarize_precheck
+    from math_precheck import attach_precheck, attach_roman_hygiene_audit, run_math_precheck, summarize_precheck
 except ImportError:
-    from src.math_precheck import attach_precheck, run_math_precheck, summarize_precheck
+    from src.math_precheck import attach_precheck, attach_roman_hygiene_audit, run_math_precheck, summarize_precheck
 
 try:
     from evaluation_logger import (
@@ -698,6 +698,7 @@ class UniverseFlow(Flow[UniverseState]):
         self.state.math_precheck = {}
         research_tasks = crew_tasks[:crew_tasks.index(math_task)]
         attach_precheck(research_tasks, math_task, on_result=lambda pre: setattr(self.state, "math_precheck", pre))
+        attach_roman_hygiene_audit(research_tasks, skeptic_task)
 
         eval_crew = Crew(
             agents=crew_agents,
