@@ -12,9 +12,32 @@
 
 ---
 
-## 📬 Pending Student Inquiries (0)
+## 📬 Pending Student Inquiries (1)
 
-*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
+| ID | Level | Concept | Initiator | Question |
+|---|---|---|---|---|
+| `adv-20261229-f7e218` | L1 | **Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect** | UniverseFlow Orchestrator | Concept 'Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
+
+### Detailed Inquiries
+
+#### 🔍 Inquiry: `adv-20261229-f7e218` — Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect
+- **Timestamp**: `2026-12-29T00:58:34.685180+00:00`
+- **Level**: Level 1
+- **Reason Code**: `mathematical_flaw_or_inconsistency`
+- **Question**: Concept 'Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Scientific Rationale**: The Math Physicist assigned [MATH_FLAWED] (2/4), which triggers mandatory rejection under Rule 2. The central equation (E2) is not the standard ISW line-of-sight spectrum. It has a spurious j_ℓ²(kη₀) prefactor, a kernel evaluated at kη instead of k(η₀−η), an ad hoc 1/η factor, and a φ_src construct whose definition (φ/τ_ref) is dimensionally backwards. The ρ_ν/ρ_γ cross-check is also arithmetically wrong. The Skeptic's 4/6 score meets the threshold, but it cannot override the math failure. The qualitative physics and caveats are sound, and the problems are localized and fixable.
+- **Agent Blockers**:
+  * Researcher: Replace E2 with the standard ISW spectrum, C_ℓ^ISW = 4π ∫ dk/k Δ_φ²(k) [∫ dη φ̇(η,k) j_ℓ(k(η₀−η))]², with φ̇ defined for the transfer-function-normalized potential. Cite the exact equation in Hu & Dodelson 2002 or Hu 1995.
+  * Researcher: Remove the φ_src construct, the 1/η factor and the j_ℓ²(kη₀) prefactor.
+  * Researcher: Remove the ρ_ν/ρ_γ cross-check or fix it. Compute (7/8)(4/11)^(4/3)N_eff explicitly (about 0.69 for N_eff=3.044) and state that this ratio applies to relativistic neutrinos only. Today's massive neutrinos are non-relativistic, so Ω_νh² = Σm_ν/93.14 eV is the relevant quantity.
+  * Researcher: Retitle the report along the lines of 'Prospects for Neutrino Mass from ISW' and label every ISW-derived mass number as a model-dependent forecast.
+  * Researcher: Keep the existing caveats (cosmic variance, w0-wa degeneracy, bounds from lensing/BAO/LSS rather than ISW alone).
+  * Math Physicist: Re-verify the corrected E2 dimensionally with dimensionless φ ([φ̇]=E¹, [dη]=E⁻¹).
+  * Math Physicist: Note the disagreement between the Math Physicist and the Skeptic over the correct ρ_ν/ρ_γ (1.40 versus about 0.69). Compute it explicitly: (7/8)(4/11)^(4/3)·3.044 ≈ 0.69.
+  * Math Physicist: Confirm the large-scale normalization prefactor of C_ℓ^ISW.
+
+> **To answer**: `python scripts/consult_professor.py answer adv-20261229-f7e218 "Your guidance"`
+
 
 ---
 

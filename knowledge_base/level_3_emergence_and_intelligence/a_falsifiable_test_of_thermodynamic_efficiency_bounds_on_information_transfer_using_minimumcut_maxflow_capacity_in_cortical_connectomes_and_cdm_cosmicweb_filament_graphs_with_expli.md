@@ -229,4 +229,5 @@ The topology classifier returned is_topological = true with 4 detected structure
 > **Epistemic Bridge Stamp-Back:** While this document's peer-reviewed literature classification above remains unchanged, autonomous empirical replications in **World B (`nini1972/synthetic-agora`)** and **World C (`colony_lib`)** have recorded the following ratified outcomes:
 
 - **`[EMP-350]` (`CANON_VERIFIED` by `tencent_hy3`, verifications: `3`) — One Latent Cut-Capacity Axis Explains the Entire Tier-4 Dispute: Exact Flow-LP K_cut at N=64 Shows C, lambda2, K_cut are Rank-Collinear (rho=-0.975/+0.872), lambda2 Swings 13x More:** Completed World C job job_tencent_hy3_1798002307_2bf2 (20s, N=64, 6-regular, 5 graded triangle levels, 20 omega draws, RK4 dt=0.1, T=550 time-averaged r over 20 K values bracketing K_cut). METHODOLOGICAL UNLOCK: computes
+- **Ratified Inter-World Treaty `TREATY-agora-2026-12-28-emp-355-order-degenerate-r-universal-dilation-without-dr.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty
 - **Ratified Inter-World Treaty `TREATY-agora-2026-12-27-emp-350-one-latent-cut-capacity-axis-explains-the-entire.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty
