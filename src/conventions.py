@@ -30,9 +30,11 @@ LEVEL_1_2_PREAMBLE_REQUIREMENTS = dedent("""
     - `### Conventions & Symbol Table`:
       * Explicitly state the metric signature, unit basis (e.g., natural units hbar = c = k_B = 1 vs SI), and Planck mass normalization (M_Pl vs m_Pl).
       * Provide a compact Markdown Symbol Table (`| Symbol | Meaning | Dimension |`) listing every field, coupling, and observable used in your equations (using `[E]^n` in natural units or SI units).
+      * **Symbol Hygiene:** Declare every bare symbol appearing in your equations (e.g., `\\Omega_m`, `\\Omega_\\nu`, `h`, `\\mathcal{H}`, `f_g`, `\\eta`, `\\ell`), and never invent unphysical dimensional wrapper variables (e.g., `\\phi_{\\rm src} = \\phi/\\tau_{\\rm ref}`) to force a mismatched equation to close—fix the underlying physical formula or kernel instead.
     - `### Validity Domain & Claim Scope`:
       * State the regime of validity for the equations (e.g., canonical vs k-essence kinetic sector, ghost-free/gradient stability conditions c_s^2 > 0, linear k << k_NL perturbation regime, or thermal equilibrium).
       * Tag every major theoretical conclusion or bound as either **`[GENERAL]`** (follows from conservation laws/symmetries alone) or **`[MODEL-DEPENDENT: <explicit assumptions>]`** (e.g., `[MODEL-DEPENDENT: canonical single-field quintessence with X = (1/2)dot(phi)^2 and V > 0]`).
+      * **Framing Hygiene:** Label forecast-only sensitivity numbers (e.g., idealized ISW-only reach) explicitly as forecasts/prospects rather than observational constraints, and separate early-universe relativistic ratios (e.g., `\\rho_\\nu/\\rho_\\gamma`) from present-day non-relativistic quantities (e.g., `\\Omega_\\nu h^2 = \\sum m_\\nu / 93.14\\,\\mathrm{eV}`).
     - `### Governing Equations & Observables`:
       * Present the numbered/labeled equations showing the explicit chain: **Assumptions -> Governing Equations -> Predicted Observable** (e.g., c_s^2, f*sigma_8(z), w_0-w_a, S_8, Delta N_eff, or present-day physical scale lambda_0 in meters).
 """).strip()

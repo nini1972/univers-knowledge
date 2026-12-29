@@ -124,11 +124,12 @@ def _parse_dimension_cell(cell: str, header: str) -> float | None:
 
 def _split_symbols(cell: str) -> list[str]:
     c = cell.replace("$", "").replace("`", "").replace("**", "").strip()
+    # Remove parenthesized argument lists (e.g. \phi(\eta, \mathbf{k})) before splitting on commas
+    c = re.sub(r"\([^()]*\)", "", c)
     out = []
     for part in re.split(r"\s*(?:,|;|/|\bor\b|\band\b)\s*", c):
         # Drop an inline definition: "w \equiv p/\rho" -> "w", "m_\phi = \sqrt{V''}" -> "m_\phi"
         part = re.split(r"\s*(?::=|=|\\equiv|\\approx|\\simeq|\\sim)\s*", part.strip(), maxsplit=1)[0]
-        part = re.sub(r"\(.*\)$", "", part.strip())  # V(\phi) -> V
         part = part.rstrip("\\ ").strip()
         if part and len(part) <= 40:
             out.append(part)
@@ -180,6 +181,7 @@ _LATEX_IGNORED_CMDS = (
     | {
         "frac", "dfrac", "tfrac", "sqrt", "left", "right", "big", "Big", "bigg", "Bigg",
         "partial", "nabla", "infty", "pm", "mp", "dots", "cdots", "ldots", "quad", "qquad",
+        "checkmark", "boxed", "dot", "ddot", "rm", "bf", "it",
     }
 )
 
@@ -200,8 +202,11 @@ def find_undeclared_symbols(equations: list[str], symbol_table: dict[str, float]
     missing: list[str] = []
     seen_norm: set[str] = set()
     for eq in equations or []:
+        # Strip inline dimensional annotations like [E]^0, [E]^{-1}, [E]^{1}, and \boxed{...} wrappers
+        s = re.sub(r"\[\s*E\s*\]\s*(?:\^\s*\{?\s*-?\d+(?:/\d+)?\s*\}?)?", " ", str(eq or ""))
+        s = re.sub(r"\\boxed\s*\{", "{", s)
         # Strip \mathrm{...} / \text{...} wrappers that are pure words (>3 letters)
-        s = re.sub(r"\\(?:mathrm|text|operatorname)\{[A-Za-z\s]{4,}\}", " ", str(eq or ""))
+        s = re.sub(r"\\(?:mathrm|text|operatorname)\{[A-Za-z\s]{4,}\}", " ", s)
         for m in token_re.finditer(s):
             tok = m.group(1).strip()
             if tok.startswith("\\"):
