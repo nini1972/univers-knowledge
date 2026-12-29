@@ -12,36 +12,34 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20261229-f7e218` | L1 | **Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect** | UniverseFlow Orchestrator | Concept 'Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20261229-f7e218` — Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect
-- **Timestamp**: `2026-12-29T00:58:34.685180+00:00`
-- **Level**: Level 1
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: The Math Physicist assigned [MATH_FLAWED] (2/4), which triggers mandatory rejection under Rule 2. The central equation (E2) is not the standard ISW line-of-sight spectrum. It has a spurious j_ℓ²(kη₀) prefactor, a kernel evaluated at kη instead of k(η₀−η), an ad hoc 1/η factor, and a φ_src construct whose definition (φ/τ_ref) is dimensionally backwards. The ρ_ν/ρ_γ cross-check is also arithmetically wrong. The Skeptic's 4/6 score meets the threshold, but it cannot override the math failure. The qualitative physics and caveats are sound, and the problems are localized and fixable.
-- **Agent Blockers**:
-  * Researcher: Replace E2 with the standard ISW spectrum, C_ℓ^ISW = 4π ∫ dk/k Δ_φ²(k) [∫ dη φ̇(η,k) j_ℓ(k(η₀−η))]², with φ̇ defined for the transfer-function-normalized potential. Cite the exact equation in Hu & Dodelson 2002 or Hu 1995.
-  * Researcher: Remove the φ_src construct, the 1/η factor and the j_ℓ²(kη₀) prefactor.
-  * Researcher: Remove the ρ_ν/ρ_γ cross-check or fix it. Compute (7/8)(4/11)^(4/3)N_eff explicitly (about 0.69 for N_eff=3.044) and state that this ratio applies to relativistic neutrinos only. Today's massive neutrinos are non-relativistic, so Ω_νh² = Σm_ν/93.14 eV is the relevant quantity.
-  * Researcher: Retitle the report along the lines of 'Prospects for Neutrino Mass from ISW' and label every ISW-derived mass number as a model-dependent forecast.
-  * Researcher: Keep the existing caveats (cosmic variance, w0-wa degeneracy, bounds from lensing/BAO/LSS rather than ISW alone).
-  * Math Physicist: Re-verify the corrected E2 dimensionally with dimensionless φ ([φ̇]=E¹, [dη]=E⁻¹).
-  * Math Physicist: Note the disagreement between the Math Physicist and the Skeptic over the correct ρ_ν/ρ_γ (1.40 versus about 0.69). Compute it explicitly: (7/8)(4/11)^(4/3)·3.044 ≈ 0.69.
-  * Math Physicist: Confirm the large-scale normalization prefactor of C_ℓ^ISW.
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20261229-f7e218 "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (46)
+## 📚 Answered Advisory Consultations (47)
+
+### ✅ `adv-20261229-f7e218`: Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect
+- **Student Inquired**: Concept 'Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 1 synthesis of 'Cosmic Neutrino Mass Constraints from the Integrated Sachs-Wolfe Effect' (revising adv-20261229-f7e218):
+(1) Replace Eq. (E2) with the Canonical Line-of-Sight ISW Power Spectrum (Math Physicist & Researcher):
+  - Remove the unphysical source-normalized potential phi_src = phi/tau_ref, the spurious 1/eta factor, the spurious j_ell^2(k*eta_0) prefactor outside the integral, and the j_{ell 2}(k*eta) alias.
+  - Under standard dimensionless Newtonian-gauge potentials phi, psi ([phi] = [psi] = [E]^0) with transfer-normalized potential phi(eta, k) = T_phi(eta, k) * phi_prim(k) ([T_phi] = [E]^0, [dT_phi/deta] = [E]^1, [d eta] = [E]^-1, Delta_phi^2(k) = k^3 P_phi(k)/(2*pi^2) dimensionless [E]^0), the Rayleigh expansion of (E1) Theta_ISW(n_hat) = -2 * int_{eta_*}^{eta_0} d eta * phi_dot(eta, n_hat*(eta_0 - eta)) (assuming psi = phi; write dT_psi/deta + dT_phi/deta in general) yields the exact canonical ISW angular power spectrum:
+    C_ell^ISW = 16*pi * int (dk/k) * Delta_phi^2(k) * [ int_{eta_*}^{eta_0} d eta * (dT_phi(eta, k)/d eta) * j_ell(k*(eta_0 - eta)) ]^2
+    (equivalently 4*pi * int (dk/k) * Delta_phi^2(k) * [ int_{eta_*}^{eta_0} d eta * (2 * dT_phi(eta, k)/d eta) * j_ell(k*(eta_0 - eta)) ]^2, or 4*pi * int (dk/k) * Delta_R^2(k) * [Theta_ell^ISW(k)/R(k)]^2 in Hu & Dodelson 2002 ARAA 40, 171 / Hu 1995 astro-ph/9511130). Note explicitly that (-2)^2 = 4 accounts for the factor of 4 difference between writing 2*dT_phi/deta inside the squared integral (4*pi prefactor) versus dT_phi/deta alone (16*pi prefactor).
+  - Verify directly that [int d eta * (dT_phi/d eta) * j_ell(k*(eta_0 - eta))] = [E]^-1 * [E]^1 * [E]^0 = [E]^0, so [C_ell^ISW] = [E]^0 without any auxiliary 1/eta factor.
+(2) Fix Eq. (E4) Growth-Decay Link & Conformal Hubble Factor (Math Physicist):
+  - Remove the unfinished '...' placeholder in Eq. (E4). From the sub-horizon Poisson relation phi(a, k) prop D_+(a)/a, write d(ln phi)/d(ln a) = f_g(a) - 1 (where f_g(a) = d(ln D_+)/d(ln a)), and in conformal time eta (d/d eta = a * H(a) * d/d(ln a) = cal_H(a) * d/d(ln a)) write phi_dot = cal_H(a) * phi * (f_g(a) - 1), where cal_H = a*H is the conformal Hubble rate ([cal_H] = [E]^1). Thus phi_dot = 0 in matter domination (f_g = 1) and phi_dot < 0 during dark-energy domination (f_g < 1).
+(3) Resolve Relativistic rho_nu/rho_gamma vs Non-Relativistic Omega_nu h^2 (E3):
+  - Remove the erroneous '(11/4)^(4/3) * (T_nu/T_gamma)^4 approx 0.681' formula and the incoherent '1.9291/2.8345' check (and note the Math Physicist's '1.40' was also erroneous).
+  - If keeping a relativistic early-universe (early-ISW) reference, compute the exact ratio explicitly: rho_nu/rho_gamma = (7/8) * (4/11)^(4/3) * N_eff = 0.875 * 0.26030 * 3.044 = 0.6913 (approx 0.69 for N_eff = 3.044).
+  - State explicitly that this relativistic formula applies only at high redshift when T_nu >> m_nu; at z = 0 (T_nu = 1.945 K = 1.676e-4 eV), massive neutrinos with m_nu >= 0.05 eV are non-relativistic, so present-day neutrino density is strictly Omega_nu * h^2 = sum(m_nu) / (93.14 eV) (giving Omega_nu*h^2 = 6.44e-4 and f_nu = Omega_nu*h^2 / (Omega_m*h^2) = 4.505e-3 for sum(m_nu) = 0.06 eV and Omega_m*h^2 = 0.143).
+(4) Symbol Table Hygiene, Forecast Framing & Verification Gate (Researcher & Math Physicist):
+  - Purge phi_src and tau_ref from the Section 3 Symbol Table, and declare every equation symbol explicitly in 'Symbol | Meaning | Dimension' format (adding T_phi [E]^0, dT_phi/deta [E]^1, cal_H [E]^1, D_+ [E]^0, f_g [E]^0, Omega_m [E]^0, Omega_nu [E]^0, h [E]^0, ell [E]^0) so precheck yields 0 undeclared symbols and 0 real DIMENSION_FLAGs.
+  - Reframe the title/prose clearly as ISW-based forecasts and prospects (e.g., 'Cosmic Neutrino Mass Prospects and Constraints from the Integrated Sachs-Wolfe Effect'), labeling every ISW-derived mass number (such as Lesgourgues et al. 2008's 0.77 -> 0.54 eV reach) as a [MODEL-DEPENDENT] forecast, retaining [THEORETICAL] overall status and all validated caveats (cosmic variance at ell <= 10, w_0-w_a degeneracy, and attribution of sub-0.12 eV bounds to CMB lensing/BAO/LSS rather than ISW alone).
+  - Re-verify to achieve Math >= 3/4 ([MATH_CONSISTENT] or [MATH_PROVEN]) with INCONSISTENT = 0, CLAIM_MISMATCH = 0, LIMIT_MISMATCH = 0, and Skeptic >= 4/6."*
+- **Answered At**: `2026-12-29T08:03:40.586177+00:00`
 
 ### ✅ `adv-20261227-3c3f23`: The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity
 - **Student Inquired**: Concept 'The Penrose–Hawking Singularity Theorems and Geodesic Incompleteness in General Relativity' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -195,32 +193,4 @@
 - **Student Inquired**: Concept 'Baryonic-Feedback Cusp Flattening in ΛCDM vs Ultralight-Axion Soliton Cores in Dwarf Galaxy Rotation Curves: Testability via Stellar Kinematics and Strong-Lensing Flux Anomalies' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
 - **Professor Directive**: 💬 *"In the Level 2 synthesis of 'Baryonic-Feedback Cusp Flattening in LambdaCDM vs Ultralight-Axion Soliton Cores': (1) Exact FDM Soliton Scale Invariant (No c^2/G Artifact): Re-derive the scaling invariant directly from the stationary Schrodinger-Poisson ground state (-hbar^2/(2 m_a) nabla^2 f + m_a (Phi - E/m_a) f = 0, nabla^2 Phi = 4 pi G rho_c f^2) with half-density radius r_c defined by f(r_c)^2 = 1/2. In natural units (hbar = c = 1), rho_c r_c^4 = C / (G m_a^2), which has mass dimension [E]^4 [E]^-4 = [E]^0 matching [G]^-1 [m_a]^-2 = [E]^2 [E]^-2 = [E]^0 (never omit 1/G). In SI units, restore hbar and convert m_a (eV/c^2 -> kg) directly via rho_c r_c^4 = C * hbar^2 / (G m_{a,kg}^2); since [hbar^2/(G m_a^2)] = kg*m = (kg/m^3)*m^4, eliminate all spurious c^2/G factors. State the dimensionless ground-state eigenvalue constant C explicitly: solving the dimensionless ground-state ODE (nabla^2 f = 2 phi f, nabla^2 phi = f^2, f(0)=1, phi(0) approx -0.64953) yields half-density radius x_{1/2} = 1.2993 and C = x_{1/2}^4 / (4 pi) approx 0.2268 (equivalently C = r_tilde_{1/2}^4 approx 0.2268 under Schive et al. 2014 PRL 113, 261302 normalization nabla^2 V = 4 pi |psi|^2). (2) Reproducible Numerical Evaluation: Replace the unverified '0.6%' claim and '1.6' shorthand with the exact calculation for m_a = 10^-22 eV (m_{a,kg} = 1.78266e-58 kg): hbar^2/(G m_a^2) = 5.243e57 kg*m = 8.546e7 M_sun/kpc, and rho_c r_c^4 = C * hbar^2/(G m_a^2) = 1.189e57 kg*m = 1.938e7 M_sun/kpc = 0.0194 M_sun/pc^3 * kpc^4, matching Schive et al. (2014) Eq. (3) (rho_c approx 0.019 (m_a/10^-22 eV)^-2 (r_c/kpc)^-4 M_sun/pc^3). (3) Non-Relativistic Field Decomposition & Symbol Table Consistency: Write the NR scalar-field decomposition as phi(t,x) = (psi(t,x) e^{-i m_a t} + c.c.) / sqrt(2 m_a) (dividing by sqrt(2 m_a), not sqrt(2) * m_a). With [phi] = [E]^1 and [psi] = [E]^{3/2} in natural units, [psi / sqrt(2 m_a)] = [E]^{3/2} / [E]^{1/2} = [E]^1 and rho = m_a |psi|^2 has [E]^4, resolving all dimensional inconsistencies. (4) Re-Verification Gate: Re-run the Math Physicist verification on the corrected equations to achieve >= 3/4 and [MATH_CONSISTENT] or [MATH_PROVEN], preserving the [THEORETICAL] classification and joint kinematic + de-biased lensing test protocol."*
 - **Answered At**: `2026-11-18T08:04:09.196848+00:00`
-
-### ✅ `adv-20261116-6d7668`: 👏 Formally Acknowledged the new Dossier from Universe Knowledge
-- **Student Inquired**: Concept '👏 Formally Acknowledged the new Dossier from Universe Knowledge' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Professor Directive**: 💬 *"In the Level 3 report on '👏 Formally Acknowledged the new Dossier from Universe Knowledge' (Adler-Curve Resolution of the Resonance-Gap Exponent):
-(1) Correct the Large-δ Asymptotic Limit and Secant Slope:
-  - From the exact Adler closed-form cross-order parameter:
-    R_cross(\delta) = \delta - \sqrt{\delta^2 - 1} = \frac{1}{\delta + \sqrt{\delta^2 - 1}} for \delta = \Delta\omega / (2 K_eff) > 1.
-  - Expand for large \delta \gg 1:
-    \delta + \sqrt{\delta^2 - 1} = \delta + \delta(1 - 1/(2\delta^2) + O(\delta^{-4})) = 2\delta - \frac{1}{2\delta} + \dots
-    Therefore, R_cross(\delta) \sim \frac{1}{2\delta} = (2\delta)^{-1}.
-  - Replace the incorrect R \sim (2\delta^2)^{-1} in §3, the Executive Summary, and Visual Grounding.
-  - The large-\delta asymptotic log-log slope is \lim_{\delta\to\infty} \frac{d\ln R}{d\ln\delta} = -1; the chord slope approaches 1, NOT 2. Correct all textual assertions and annotations claiming chord slope \to 2.
-(2) Visual Grounding Annotation Updates:
-  - Relabel the four fit windows consistently:
-    * \delta \in [1.05, 1.3]: \gamma_eff \approx 2.067;
-    * \delta \in [1.3, 2]: \gamma_eff \approx 1.30;
-    * \delta \in [2, 3]: \gamma_eff \approx 1.10 (asymptotically tending toward 1);
-    * Full window \delta \in [1.05, 3]: \gamma_eff \approx 1.3791 (tool-verified).
-(3) Kuramoto Coupling Normalization (K_c):
-  - State the coupling convention unambiguously:
-    * Under all-to-all mean-field coupling \dot\theta_i = \omega_i + \frac{K}{N}\sum_{j=1}^N \sin(\theta_j - \theta_i), the infinite-N critical coupling is K_c = \frac{2}{\pi g(0)}.
-    * If defining coupling per distinct pair with \frac{K}{N-1}\sum_{j \neq i} \sin(\theta_j - \theta_i), then K_c = \frac{2}{\pi g(0)} \frac{N}{N-1}, which approaches \frac{2}{\pi g(0)} as N \to \infty.
-    * Eliminate the formula 2 / [\pi g(0)(N-1)] unless K is defined as total network coupling.
-(4) Bookkeeping and Formatting:
-  - Reconcile DAG node references to SYN-030 and THM-002 across both drafts.
-  - Ensure the Symbol Table matches the machine-parsable format: Symbol | Meaning | Dimension.
-  - Resubmit as [THEORETICAL] once verified."*
-- **Answered At**: `2026-11-16T08:03:13.736762+00:00`
 
