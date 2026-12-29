@@ -50,6 +50,7 @@ jobs:
           pip cache purge || true
           pip install --no-cache-dir -r requirements.txt
           python -c "from ddgs import DDGS; print('ddgs import ok')"
+          python -c "import pyarrow, yaml; from src.tools.scientific_literature_tools import RomanMASTArchiveTool, ObservationalCosmologyTool; from src.math_precheck import attach_roman_hygiene_audit; print('roman grounding imports ok')"
 
       - name: Print Runtime Diagnostics
         run: |
@@ -184,6 +185,53 @@ jobs:
           set -euo pipefail
           python src/colony_bridge.py --sync --export-outbox || true
           python scripts/okf_indexer.py --build --validate
+
+      - name: Roman Grounding & Outbox Dossier Summary
+        if: always()
+        continue-on-error: true
+        run: |
+          python - <<'PY' | tee -a "$GITHUB_STEP_SUMMARY"
+          import json
+          from pathlib import Path
+
+          kb = Path('knowledge_base')
+          outbox = kb / 'embassy' / 'outbox'
+          kws = ('nancy grace roman', 'hlwas', 'hltds', 'openuniverse2024', 'roman_cosmic_web')
+          print('## Roman Grounding & Outbox Dossier Summary')
+
+          dossiers = []
+          if outbox.is_dir():
+              for f in sorted(outbox.glob('*.md')):
+                  if f.name.startswith('DOSSIER-RTL-') or any(k in f.read_text(encoding='utf-8', errors='ignore').lower() for k in kws):
+                      dossiers.append(f.name)
+          print(f'- Outbox Roman L3 dossiers ({len(dossiers)}): `{", ".join(dossiers) or "none"}`')
+
+          kb_hits = []
+          if kb.is_dir():
+              md_files = [f for f in kb.rglob('*.md') if 'embassy' not in f.parts and f.stat().st_size <= 500_000]
+              md_files.sort(key=lambda p: p.stat().st_mtime, reverse=True)
+              for f in md_files[:40]:
+                  if any(k in f.read_text(encoding='utf-8', errors='ignore').lower() for k in kws):
+                      kb_hits.append(str(f))
+          print(f'- Recent KB files referencing Roman ({len(kb_hits)}): `{", ".join(kb_hits[:10]) or "none"}`')
+
+          adv = kb / 'logs' / 'advisory_queue.jsonl'
+          pending = 0
+          pending_roman = []
+          if adv.is_file():
+              for line in adv.read_text(encoding='utf-8', errors='ignore').splitlines():
+                  if not line.strip():
+                      continue
+                  try:
+                      obj = json.loads(line)
+                  except json.JSONDecodeError:
+                      continue
+                  if str(obj.get('status', '')).lower() in ('pending', 'open', 'unanswered'):
+                      pending += 1
+                      if any(k in json.dumps(obj).lower() for k in ('roman', 'hlwas', 'hltds', 'openuniverse', 'landauer', 'alpha_complex')):
+                          pending_roman.append(str(obj.get('id', '?')))
+          print(f'- Advisory queue pending: **{pending}** (Roman-related: `{", ".join(pending_roman) or "none"}`)')
+          PY
 
       - name: Commit and Push Knowledge Base Updates
         run: |
