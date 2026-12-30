@@ -12,9 +12,30 @@
 
 ---
 
-## 📬 Pending Student Inquiries (0)
+## 📬 Pending Student Inquiries (1)
 
-*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
+| ID | Level | Concept | Initiator | Question |
+|---|---|---|---|---|
+| `adv-20261230-ef98bd` | L2 | **Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms** | UniverseFlow Orchestrator | Concept 'Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
+
+### Detailed Inquiries
+
+#### 🔍 Inquiry: `adv-20261230-ef98bd` — Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms
+- **Timestamp**: `2026-12-30T01:04:45.666030+00:00`
+- **Level**: Level 2
+- **Reason Code**: `mathematical_flaw_or_inconsistency`
+- **Question**: Concept 'Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Scientific Rationale**: The Skeptic score of 5/5 meets the threshold, and the report cites well over three independent sources and compares both frameworks against the same observables. The formal Math Status is [MATH_FLAWED], but the only inconsistent equation is the off-topic Appendix A graviton formula, and the main-body equations are dimensionally consistent after the Φ table correction. Under the policy of incorporating localized corrections, I approve with Appendix A excluded and the caveats recorded.
+
+Math gate: approval blocked because the Math Physicist's tool-verified report contains math_status is MATH_FLAWED; 1 INCONSISTENT verdict(s). Correct the flagged equations/derivation steps and re-verify.
+- **Agent Blockers**:
+  * Researcher: Remove or separate the off-topic massive-graviton Appendix A in future revisions
+  * Researcher: Resolve the inconsistent GWTC-3 publication citation if graviton material is retained
+  * Math Physicist: If graviton material is retained, derive the dimensionally correct massive-graviton phase correction ΔΨ ∝ -D_z/(f λ_g^2)
+  * Math Physicist: Fix the Φ dimension entry in the symbol table to [E]^0
+
+> **To answer**: `python scripts/consult_professor.py answer adv-20261230-ef98bd "Your guidance"`
+
 
 ---
 

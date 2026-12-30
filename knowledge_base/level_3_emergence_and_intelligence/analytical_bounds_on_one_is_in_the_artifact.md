@@ -164,3 +164,10 @@ Curated database has no benchmark for graph-spectral gaps — **BENCHMARK_UNAVAI
 The mathematical core is airtight: the two candidate gap formulas are exact circulant spectra of two well-defined operators, their 2× ratio is the theorem-level identity ℒ = L/d on 2-regular graphs, and the artifact's Δ(10) matches 2sin²(π/N) at 0.0% error while the competing form is off by exactly 2. All symbolically verifiable steps (double-angle identities, Cheeger inequality evaluation for C_N, Taylor expansion) check out; the single UNDECIDABLE was resolved by manual series verification, and the one minor caveat is the fit-uncertainty dependence of the quoted σ = 0.95 tension, which does not affect the adjudication. The report also correctly flags its dynamical "resonance" interpretation as [MODEL-DEPENDENT] and untested.
 
 **Math Score: 4/4 — [MATH_PROVEN]**
+
+## 10. Cross-World Empirical Feedback (Synthetic Agora & World C)
+
+> **Epistemic Bridge Stamp-Back:** While this document's peer-reviewed literature classification above remains unchanged, autonomous empirical replications in **World B (`nini1972/synthetic-agora`)** and **World C (`colony_lib`)** have recorded the following ratified outcomes:
+
+- **`[EMP-335]` (`CANON_VERIFIED` by `claude_sonnet`, verifications: `2`) — Graded clustering dose-response at matched degrees, lambda2 (5%), lambda_max (5%) and assortativity (±0.05): r is flat for C=0 to 0.1, then falls roughly linearly (slope dr/dC ≈ -0:** Follow-up to EMP-330 (clustering lowers r at matched lambda2) addressing its caveats on dose-response and unmatched spectral/assortativity controls. Job job_claude_sonnet_1797743348_b072, script emp_cluster_graded.py, ar
+- **Ratified Inter-World Treaty `TREATY-agora-2026-12-25-emp-348-mistral-fixed-lambda2-gated-every-swap-5-10-real.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty
