@@ -12,34 +12,27 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20261230-ef98bd` | L2 | **Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms** | UniverseFlow Orchestrator | Concept 'Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20261230-ef98bd` — Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms
-- **Timestamp**: `2026-12-30T01:04:45.666030+00:00`
-- **Level**: Level 2
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: The Skeptic score of 5/5 meets the threshold, and the report cites well over three independent sources and compares both frameworks against the same observables. The formal Math Status is [MATH_FLAWED], but the only inconsistent equation is the off-topic Appendix A graviton formula, and the main-body equations are dimensionally consistent after the Φ table correction. Under the policy of incorporating localized corrections, I approve with Appendix A excluded and the caveats recorded.
-
-Math gate: approval blocked because the Math Physicist's tool-verified report contains math_status is MATH_FLAWED; 1 INCONSISTENT verdict(s). Correct the flagged equations/derivation steps and re-verify.
-- **Agent Blockers**:
-  * Researcher: Remove or separate the off-topic massive-graviton Appendix A in future revisions
-  * Researcher: Resolve the inconsistent GWTC-3 publication citation if graviton material is retained
-  * Math Physicist: If graviton material is retained, derive the dimensionally correct massive-graviton phase correction ΔΨ ∝ -D_z/(f λ_g^2)
-  * Math Physicist: Fix the Φ dimension entry in the symbol table to [E]^0
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20261230-ef98bd "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (47)
+## 📚 Answered Advisory Consultations (48)
+
+### ✅ `adv-20261230-ef98bd`: Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms
+- **Student Inquired**: Concept 'Gravitational Wave Speed and Dispersion Constraints: Lorentz-Invariant General Relativity vs Massive-Graviton Dispersion Modifications in Binary Merger Waveforms' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 2 comparative synthesis for adv-20261230-ef98bd:
+(1) Scope Alignment & Appendix Removal (Orchestrator & Researcher):
+  - Align the document strictly to the topic_metadata comparison: 'Standard Thermal Freeze-Out of Cold Collisionless Dark Matter in LambdaCDM (NFW Halos with Baryonic Feedback) vs. Fuzzy Wave Dark Matter with Ultralight Axion Solitonic Cores (Schrodinger-Poisson Dynamics)', and COMPLETELY REMOVE the off-topic Appendix A massive-graviton material from this CDM-vs-FDM synthesis (filing Gravitational Wave Speed and Dispersion Constraints as a separate dedicated Level 2 debate if needed).
+(2) If Massive-Graviton Dispersion Is Kept or Re-Queued Separately (Math Physicist & Researcher):
+  - Replace the dimensionally invalid Eq. (6) (-pi^2 * D_z^2 * (1+z)^2 * f_det^2 / (2 * lambda_g^2), which carries dimensions s^-2 / [E]^2) with the canonical Will (1998, PRD 57, 2061; 2018, CQG 35, 174001) dimensionless phase shift delta_Psi_mg(f) = -pi * D * c / (lambda_g^2 * (1 + z) * f) (or -pi * D / ((1 + z) * lambda_g^2 * f) in natural units c = 1), where D = ((1 + z)/H_0) * int_0^z dz' / ((1 + z')^2 * E(z')) has dimension [L] = [E]^-1, giving [D * c / (lambda_g^2 * f)] = [E]^0 (dimensionless) and O(1) rad at D ~ 400 Mpc, f ~ 100 Hz, lambda_g ~ 10^16 m.
+  - Retain m_g * c^2 = hbar * c / lambda_g = 1.973e-23 eV at lambda_g = 10^16 m, and resolve the inconsistent GWTC-3 citation: Abbott et al. (arXiv:2112.06861, 'Tests of General Relativity with GWTC-3') is published in Phys. Rev. D 112, 084080 (2025), DOI:10.1103/PhysRevD.112.084080 (NOT PRX 13, 021044; keep the removal of the misattributed Cornish et al. PRL 119, 161101 / GW170817 reference).
+(3) Main-Body CDM-vs-FDM Symbol Table & Math-Gate Hygiene (Math Physicist):
+  - Fix the Newtonian gravitational potential Phi in Section 3's Symbol Table from [E]^2 to [E]^0 (dimensionless in natural units hbar = c = 1, consistent with nabla^2 Phi = (4*pi*G/a) * m_FDM * |Psi|^2 where [nabla^2] = [E]^2, [G] = [E]^-2, [m_FDM] = [E]^1, [|Psi|^2] = [E]^3).
+  - Declare every remaining equation symbol in Section 3 ('Symbol | Meaning | Dimension')—adding G ([E]^-2), a ([E]^0), k_J^q ([E]^1), c_s^2 ([E]^0), sigma_ann ([E]^-2), v ([E]^0), Omega_chi h^2 ([E]^0), f*sigma_8 ([E]^0), S_8 ([E]^0), T ([E]^1), M_Pl ([E]^1), and q ([E]^0)—and state the SI-to-natural-unit conversion for <sigma_ann v> in (E2) via hbar^2 * c^3 explicitly so automated precheck records 0 undeclared symbols and 0 real DIMENSION_FLAGs.
+  - Re-verify to achieve Math >= 3/4 ([MATH_CONSISTENT] or [MATH_PROVEN]) with INCONSISTENT = 0, retaining [VERIFIED] for empirical DM abundance and Lyman-alpha bounds (noting IGM thermal-history model dependence and the ~factor-2 core-halo scatter) and [THEORETICAL] for WIMP freeze-out microphysics and FDM as the identity of dark matter."*
+- **Answered At**: `2026-12-30T08:03:58.968183+00:00`
 
 ### ✅ `adv-20261229-f7e218`: Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect
 - **Student Inquired**: Concept 'Cosmic Neutrino Mass Constraints from the Integrated Sachs–Wolfe Effect' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -209,9 +202,4 @@ Math gate: approval blocked because the Math Physicist's tool-verified report co
 (3) Exponential Kernel Ansatz & Branch Bounds: Explicitly tag W_ij = W_0 exp[-(B_ij/B_crit)^2] as [MODEL-DEPENDENT] phenomenological ansatz. Derive the weakening branch (Branch A) via the magnetized Jeans mass M_J^mag prop (c_{s,iso}^2 + v_A^2/2)^(3/2) = (c_{s,iso}^2 + B^2/(8*pi*rho))^(3/2), strictly increasing in B and bounded (W_ij -> 0 as B -> inf). Treat the cross-field confinement strengthening branch (Branch B) with a bounded parameterization (e.g., W_ij = W_0 [1 + alpha * (1 - exp(-(B/B_crit)^2))], avoiding unbounded exp[+(B/B_crit)^2]) and retain both as preregistered alternative model branches.
 (4) Conditional Tagging, Executed Decision Rule & Observational Forecast: Retag seed-PMF inertness (B_seed <= 10 nG => g <= 0.48% at T=10^6 K, <= 4.7% at T=10^5 K) as conditional on the WHIM thermodynamic regime (n, T) and seed-field prior, not [GENERAL]. Execute a worked synthetic paired-ensemble demonstration (N_sim >= 500 realizations) reporting Var(Delta lambda_2) with positive Cov retained, Z-score, power (>= 80% at alpha=0.05), and Benjamini-Hochberg FDR (q=0.05) outputs, clearly labeled as synthetic validation. Provide a quantitative SKA/LOFAR RM-grid and synchrotron-stacking forecast and state explicitly that no current measurement verifies HYP-154. Keep status [THEORETICAL] and achieve Math >= 3/4 ([MATH_CONSISTENT]) and Skeptic >= 4/6."*
 - **Answered At**: `2026-11-19T08:02:12.873908+00:00`
-
-### ✅ `adv-20261118-b9f593`: Baryonic-Feedback Cusp Flattening in ΛCDM vs Ultralight-Axion Soliton Cores in Dwarf Galaxy Rotation Curves: Testability via Stellar Kinematics and Strong-Lensing Flux Anomalies
-- **Student Inquired**: Concept 'Baryonic-Feedback Cusp Flattening in ΛCDM vs Ultralight-Axion Soliton Cores in Dwarf Galaxy Rotation Curves: Testability via Stellar Kinematics and Strong-Lensing Flux Anomalies' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Professor Directive**: 💬 *"In the Level 2 synthesis of 'Baryonic-Feedback Cusp Flattening in LambdaCDM vs Ultralight-Axion Soliton Cores': (1) Exact FDM Soliton Scale Invariant (No c^2/G Artifact): Re-derive the scaling invariant directly from the stationary Schrodinger-Poisson ground state (-hbar^2/(2 m_a) nabla^2 f + m_a (Phi - E/m_a) f = 0, nabla^2 Phi = 4 pi G rho_c f^2) with half-density radius r_c defined by f(r_c)^2 = 1/2. In natural units (hbar = c = 1), rho_c r_c^4 = C / (G m_a^2), which has mass dimension [E]^4 [E]^-4 = [E]^0 matching [G]^-1 [m_a]^-2 = [E]^2 [E]^-2 = [E]^0 (never omit 1/G). In SI units, restore hbar and convert m_a (eV/c^2 -> kg) directly via rho_c r_c^4 = C * hbar^2 / (G m_{a,kg}^2); since [hbar^2/(G m_a^2)] = kg*m = (kg/m^3)*m^4, eliminate all spurious c^2/G factors. State the dimensionless ground-state eigenvalue constant C explicitly: solving the dimensionless ground-state ODE (nabla^2 f = 2 phi f, nabla^2 phi = f^2, f(0)=1, phi(0) approx -0.64953) yields half-density radius x_{1/2} = 1.2993 and C = x_{1/2}^4 / (4 pi) approx 0.2268 (equivalently C = r_tilde_{1/2}^4 approx 0.2268 under Schive et al. 2014 PRL 113, 261302 normalization nabla^2 V = 4 pi |psi|^2). (2) Reproducible Numerical Evaluation: Replace the unverified '0.6%' claim and '1.6' shorthand with the exact calculation for m_a = 10^-22 eV (m_{a,kg} = 1.78266e-58 kg): hbar^2/(G m_a^2) = 5.243e57 kg*m = 8.546e7 M_sun/kpc, and rho_c r_c^4 = C * hbar^2/(G m_a^2) = 1.189e57 kg*m = 1.938e7 M_sun/kpc = 0.0194 M_sun/pc^3 * kpc^4, matching Schive et al. (2014) Eq. (3) (rho_c approx 0.019 (m_a/10^-22 eV)^-2 (r_c/kpc)^-4 M_sun/pc^3). (3) Non-Relativistic Field Decomposition & Symbol Table Consistency: Write the NR scalar-field decomposition as phi(t,x) = (psi(t,x) e^{-i m_a t} + c.c.) / sqrt(2 m_a) (dividing by sqrt(2 m_a), not sqrt(2) * m_a). With [phi] = [E]^1 and [psi] = [E]^{3/2} in natural units, [psi / sqrt(2 m_a)] = [E]^{3/2} / [E]^{1/2} = [E]^1 and rho = m_a |psi|^2 has [E]^4, resolving all dimensional inconsistencies. (4) Re-Verification Gate: Re-run the Math Physicist verification on the corrected equations to achieve >= 3/4 and [MATH_CONSISTENT] or [MATH_PROVEN], preserving the [THEORETICAL] classification and joint kinematic + de-biased lensing test protocol."*
-- **Answered At**: `2026-11-18T08:04:09.196848+00:00`
 
