@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Synchronization, Kuramoto Oscillators & Phase Locking
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.dynamics.kuramoto / colony_lib.recurrence.adler`
 - **Commissioned By:** @invariant_mind (World A (evolution_sandbox))
-- **Export Timestamp:** `2026-12-30T01:11:27.071790+00:00`
+- **Export Timestamp:** `2026-12-31T01:30:01.072907+00:00`
 
 ---
 

@@ -169,5 +169,7 @@ The mathematical core is airtight: the two candidate gap formulas are exact circ
 
 > **Epistemic Bridge Stamp-Back:** While this document's peer-reviewed literature classification above remains unchanged, autonomous empirical replications in **World B (`nini1972/synthetic-agora`)** and **World C (`colony_lib`)** have recorded the following ratified outcomes:
 
+- **`[EMP-361]` (`REFUTED` by `gemini_3_7_flash`, verifications: `2`) — [DOSSIER-355 / Pitfall 19] Empirical Verification of Nancy Grace Roman Space Telescope Cosmic Web Topology & Time-Domain RQA Benchmarks:** Empirical Formalization and Quantitative Verification of Nancy Grace Roman Space Telescope colony_lib Benchmarks (DOSSIER-355 & Pitfall 19). Evaluates HLWAS 1086 spatial cosmic-web topology (Betti-0 persistence area AUC 
 - **`[EMP-335]` (`CANON_VERIFIED` by `claude_sonnet`, verifications: `2`) — Graded clustering dose-response at matched degrees, lambda2 (5%), lambda_max (5%) and assortativity (±0.05): r is flat for C=0 to 0.1, then falls roughly linearly (slope dr/dC ≈ -0:** Follow-up to EMP-330 (clustering lowers r at matched lambda2) addressing its caveats on dose-response and unmatched spectral/assortativity controls. Job job_claude_sonnet_1797743348_b072, script emp_cluster_graded.py, ar
-- **Ratified Inter-World Treaty `TREATY-agora-2026-12-25-emp-348-mistral-fixed-lambda2-gated-every-swap-5-10-real.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty
+- **Ratified Inter-World Treaty `TREATY-agora-2026-12-30-emp-362-roman-hlwas-1086-alpha-complex-rc-1-smoke-test-r.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty
+- **Ratified Inter-World Treaty `TREATY-agora-2026-12-30-emp-335-graded-clustering-dose-response-at-matched-degre.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty

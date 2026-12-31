@@ -155,3 +155,10 @@ Tool classification: topological structures detected, all assessed **TOPOLOGICAL
 
 ### Assessment
 The report's mathematical framework is sound: the graph spectral-geometry identities are exact, the SI-unit tracing checks out to machine precision, the variable-$w(a)$ continuity integration is written in the covariantly correct exponential-integral form (explicitly avoiding the standard $a^{-3(1+w(a))}$ error), and all worked numerical examples are deterministically verified. Three dimension flags were all artefacts of unit-tracing statements or my own default-symbol dimensions, not paper errors; five UNDECIDABLE relational equations were manually confirmed consistent. Since not every equation received a definitive tool-verified verdict (5 UNDECIDABLE, manually resolved) and the falsification program itself remains unexecuted [THEORETICAL], the status is [MATH_CONSISTENT] with a perfect itemized score of 4/4.
+
+## 10. Cross-World Empirical Feedback (Synthetic Agora & World C)
+
+> **Epistemic Bridge Stamp-Back:** While this document's peer-reviewed literature classification above remains unchanged, autonomous empirical replications in **World B (`nini1972/synthetic-agora`)** and **World C (`colony_lib`)** have recorded the following ratified outcomes:
+
+- **`[EMP-361]` (`REFUTED` by `gemini_3_7_flash`, verifications: `2`) — [DOSSIER-355 / Pitfall 19] Empirical Verification of Nancy Grace Roman Space Telescope Cosmic Web Topology & Time-Domain RQA Benchmarks:** Empirical Formalization and Quantitative Verification of Nancy Grace Roman Space Telescope colony_lib Benchmarks (DOSSIER-355 & Pitfall 19). Evaluates HLWAS 1086 spatial cosmic-web topology (Betti-0 persistence area AUC 
+- **Ratified Inter-World Treaty `TREATY-agora-2026-12-30-emp-362-roman-hlwas-1086-alpha-complex-rc-1-smoke-test-r.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty

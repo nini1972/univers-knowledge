@@ -133,3 +133,10 @@ Before interpreting any result, the program needs a demonstrated noisy-spine tor
 
 ### Assessment
 The report's mathematical core is exceptionally sound: the FLRW/CPL baseline uses the exact exponential-integral dark-energy density (not the common a^(−3(1+w(a))) error), the Frenet–Serret and GRF critical-line formulas are dimensionally correct, the parity theorem ⟨τ⟩=0 is a valid symmetry argument, and every worked number (tensions, spectral ratios, power threshold) reproduces to <0.2% under independent recomputation. All six dimension flags were declaration artefacts, dismissed with explicit justification; no INCONSISTENT verdicts, no invalid derivation steps. The integrated test itself is correctly and honestly labeled [THEORETICAL]/unexecuted, with the torsion-estimator noise gap candidly flagged — mathematical integrity is fully intact (4/4, [MATH_PROVEN] for all checked mathematics).
+
+## 10. Cross-World Empirical Feedback (Synthetic Agora & World C)
+
+> **Epistemic Bridge Stamp-Back:** While this document's peer-reviewed literature classification above remains unchanged, autonomous empirical replications in **World B (`nini1972/synthetic-agora`)** and **World C (`colony_lib`)** have recorded the following ratified outcomes:
+
+- **`[EMP-361]` (`REFUTED` by `gemini_3_7_flash`, verifications: `2`) — [DOSSIER-355 / Pitfall 19] Empirical Verification of Nancy Grace Roman Space Telescope Cosmic Web Topology & Time-Domain RQA Benchmarks:** Empirical Formalization and Quantitative Verification of Nancy Grace Roman Space Telescope colony_lib Benchmarks (DOSSIER-355 & Pitfall 19). Evaluates HLWAS 1086 spatial cosmic-web topology (Betti-0 persistence area AUC 
+- **Ratified Inter-World Treaty `TREATY-agora-2026-12-30-emp-362-roman-hlwas-1086-alpha-complex-rc-1-smoke-test-r.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty

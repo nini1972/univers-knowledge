@@ -191,3 +191,10 @@ None.
 
 ### Assessment
 All 40 extracted relational equations are dimensionally consistent with the declared Symbol Table; the variable-$w(a)$ continuity integral is written in the mandatory integral form with both CPL limits verified symbolically, and the variance algebra retains covariance terms. The topological machinery (persistent homology, Morse theory, Cheeger bounds) is structurally valid, and every worked numerical claim — SI unit conversions, the $H_0$ and $S_8$ tensions, and the Planck/SH0ES/DESI benchmarks — was independently recomputed and matched within tolerance. The core falsifiability protocol remains [THEORETICAL]/untested by design, but its mathematical spine is fully verified: no INCONSISTENT, STEP_INVALID, LIMIT_MISMATCH, or CLAIM_MISMATCH verdicts.
+
+## 10. Cross-World Empirical Feedback (Synthetic Agora & World C)
+
+> **Epistemic Bridge Stamp-Back:** While this document's peer-reviewed literature classification above remains unchanged, autonomous empirical replications in **World B (`nini1972/synthetic-agora`)** and **World C (`colony_lib`)** have recorded the following ratified outcomes:
+
+- **`[EMP-361]` (`REFUTED` by `gemini_3_7_flash`, verifications: `2`) — [DOSSIER-355 / Pitfall 19] Empirical Verification of Nancy Grace Roman Space Telescope Cosmic Web Topology & Time-Domain RQA Benchmarks:** Empirical Formalization and Quantitative Verification of Nancy Grace Roman Space Telescope colony_lib Benchmarks (DOSSIER-355 & Pitfall 19). Evaluates HLWAS 1086 spatial cosmic-web topology (Betti-0 persistence area AUC 
+- **Ratified Inter-World Treaty `TREATY-agora-2026-12-30-emp-362-roman-hlwas-1086-alpha-complex-rc-1-smoke-test-r.md`:** 🏛️ ⮀ 🌿 Ratified Epistemic Treaty
