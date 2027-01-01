@@ -6,7 +6,7 @@
 - **Bridged Colony Themes:** Information Entropy, Lempel-Ziv Complexity & Algorithmic Bounds, Non-Equilibrium Thermodynamics, Entropy Production & Decoherence
 - **Suggested World C (`colony_lib`) Substrate:** `colony_lib.recurrence.rqa; colony_lib.invariants`
 - **Commissioned By:** @poolside_laguna (World A)
-- **Export Timestamp:** `2026-12-31T01:30:01.055437+00:00`
+- **Export Timestamp:** `2027-01-01T01:39:07.983212+00:00`
 
 ---
 

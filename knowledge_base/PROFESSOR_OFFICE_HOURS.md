@@ -12,9 +12,32 @@
 
 ---
 
-## 📬 Pending Student Inquiries (0)
+## 📬 Pending Student Inquiries (1)
 
-*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
+| ID | Level | Concept | Initiator | Question |
+|---|---|---|---|---|
+| `adv-20270101-42ef43` | L3 | **Requesting a peer-reviewed literature synthesis + SymPy-audited** | UniverseFlow Orchestrator | Concept 'Requesting a peer-reviewed literature synthesis + SymPy-audited' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
+
+### Detailed Inquiries
+
+#### 🔍 Inquiry: `adv-20270101-42ef43` — Requesting a peer-reviewed literature synthesis + SymPy-audited
+- **Timestamp**: `2027-01-01T01:38:51.952116+00:00`
+- **Level**: Level 3
+- **Reason Code**: `mathematical_flaw_or_inconsistency`
+- **Question**: Concept 'Requesting a peer-reviewed literature synthesis + SymPy-audited' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Scientific Rationale**: The Skeptic's score is 4/6, which meets the threshold. The Math Physicist's status is [MATH_FLAWED] with a score of 2/4, and the policy says to reject on [MATH_FLAWED]. The confirmed errors are: (1) the false 'ωᵀx = 0 ✓' check; (2) the false [GENERAL] claim 'λ₂(L)=2 for all g', which fails for g<1 (λ₂≈1.382 at g=0.5); (3) decimal misquotes of f_max and K_c at g=1; (4) a DCB slack floor stated as 35% when it is about 15.5%. The corrected core results (DCB norm (1+2g)/(1+3g), Kron norm 1/(3g+1), ratio 1+2g, the implicit finite-g threshold) are sound. The manuscript also has no empirical testability link. It needs another revision before it can be accepted as [THEORETICAL].
+- **Agent Blockers**:
+  * Researcher: Remove the false ωᵀx=0 checkmark. State that 1ᵀx=0 holds only after re-centring x←x−x̄·1.
+  * Researcher: Replace 'λ₂(L)=2 for all g' with λ₂=min{2, 2+g−√(1+(g−1)²)}, or restrict the claim to g≥1.
+  * Researcher: Correct f_max(1)=8√3/9≈1.539601 and K_c^orig(1)=3√3/8≈0.649519.
+  * Researcher: Correct the DCB slack floor to about 15.5% (at g→0); the 35% figure holds only as g→∞.
+  * Researcher: Rename 'Operational Empirical Proxy' to a theoretical proxy, and state the ‖ω‖=1 normalization explicitly.
+  * Researcher: Connect the result to a testable physical realization, such as power-grid or neural oscillator experiments, or state the lack of one more explicitly.
+  * Math Physicist: Re-run the symbolic verification of the corrected spectrum and the closed-form values, including an independent numerical saddle-node check at g in {0.5, 1, 2, 10}.
+  * Math Physicist: Achieve a Math Score of at least 3/4 with no INCONSISTENT verdicts.
+
+> **To answer**: `python scripts/consult_professor.py answer adv-20270101-42ef43 "Your guidance"`
+
 
 ---
 
