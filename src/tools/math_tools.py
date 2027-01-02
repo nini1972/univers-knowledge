@@ -1248,6 +1248,21 @@ class SymbolicDerivationTool(BaseTool):
             )
 
         if diff.is_number:
+            if not lhs.free_symbols and not rhs.free_symbols and (lhs.has(sp.Float) or rhs.has(sp.Float)):
+                try:
+                    lhs_c = complex(lhs.evalf())
+                    rhs_c = complex(rhs.evalf())
+                    scale = max(abs(lhs_c), abs(rhs_c), 1e-300)
+                    rel_err = abs(lhs_c - rhs_c) / scale
+                    if rel_err <= 5e-3:
+                        return (
+                            "STEP_ASSUMED",
+                            f"Approximate numerical evaluation agrees within display rounding (rel_err={rel_err:.3%}); "
+                            "reserve '=' for exact symbolic identities and '\\approx' for rounded decimals "
+                            "(verify numerical arithmetic with Physics Calculator).",
+                        )
+                except Exception:
+                    pass
             return "STEP_INVALID", f"SymPy falsifies equality: LHS - RHS = {diff} != 0 ✗"
         if lhs.free_symbols and lhs.free_symbols == rhs.free_symbols and sp.expand(expr) != 0:
             return (

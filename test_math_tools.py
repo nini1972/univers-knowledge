@@ -340,6 +340,19 @@ class TestSymbolicDerivation(unittest.TestCase):
         self.assertEqual(res_bad["limit_checks"][0]["verdict"], "LIMIT_MISMATCH", res_bad)
         self.assertEqual(res_bad["invalid_steps"], 1, res_bad)
 
+    def test_rounded_float_display_vs_real_numeric_error(self):
+        res_round = self._run(["1.07e9 * 24.5 / (9.487 * 1.2209e19 * 1.885e-9) = 0.1201"])
+        self.assertEqual(res_round["steps"][0]["verdict"], "STEP_ASSUMED", res_round)
+        self.assertEqual(res_round["invalid_steps"], 0, res_round)
+
+        res_bad = self._run(["1.07e9 * 20.4 / (9.487 * 1.2209e19 * 1.885e-9) = 0.1227"])
+        self.assertEqual(res_bad["steps"][0]["verdict"], "STEP_INVALID", res_bad)
+        self.assertEqual(res_bad["invalid_steps"], 1, res_bad)
+
+        res_int = self._run(["2 + 2 = 5"])
+        self.assertEqual(res_int["steps"][0]["verdict"], "STEP_INVALID", res_int)
+        self.assertEqual(res_int["invalid_steps"], 1, res_int)
+
 
 class TestSafetyHelpers(unittest.TestCase):
     def test_parser_rejects_python_escapes(self):
@@ -499,7 +512,7 @@ class TestMathPrecheck(unittest.TestCase):
 
     def test_prompt_block_and_crewai_callback(self):
         from types import SimpleNamespace
-        from crewai import Task
+        from src.tasks.universe_tasks import Task
         from src.math_precheck import attach_precheck
 
         research = Task(description="research", expected_output="draft")
@@ -582,6 +595,11 @@ class TestEmptyResponseSalvage(unittest.TestCase):
         self.assertEqual(out, "final decision")
         self.assertEqual(len(calls), 2)
         self.assertEqual(len(calls[1].tasks), 2)  # math + student; the finished research is not re-run
+
+        out2, calls2 = self._run(Exception("The provider returned no content for model 'z-ai/glm-5.3-flash'."))
+        self.assertEqual(out2, "final decision")
+        self.assertEqual(len(calls2), 2)
+        self.assertEqual(len(calls2[1].tasks), 2)
 
     def test_other_errors_are_not_retried(self):
         with self.assertRaises(RuntimeError):

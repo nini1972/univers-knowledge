@@ -24,8 +24,58 @@ from typing import Optional, Dict, Any, List
 from dotenv import load_dotenv
 from pydantic import BaseModel, Field
 
-from crewai import Crew, Process
-from crewai.flow.flow import Flow, start, listen, router
+try:
+    from crewai import Crew, Process
+    from crewai.flow.flow import Flow, start, listen, router
+except Exception:  # pragma: no cover — Python 3.14 fallback when legacy crewai 0.x trips pydantic.v1
+    class Crew:  # type: ignore[no-redef]
+        def __init__(self, agents=None, tasks=None, **kwargs):
+            self.agents = agents or []
+            self.tasks = tasks or []
+            self.kwargs = kwargs
+
+        def kickoff(self):
+            raise RuntimeError("crewai is unavailable in this Python environment")
+
+    class Process:  # type: ignore[no-redef]
+        sequential = "sequential"
+        hierarchical = "hierarchical"
+
+    class Flow:  # type: ignore[no-redef]
+        def __class_getitem__(cls, item):
+            return cls
+
+        def __init__(self, *args, **kwargs):
+            pass
+
+    def start(*args, **kwargs):  # type: ignore[no-redef]
+        def _dec(fn):
+            return fn
+        return _dec(args[0]) if len(args) == 1 and callable(args[0]) and not kwargs else _dec
+
+    def listen(*args, **kwargs):  # type: ignore[no-redef]
+        def _dec(fn):
+            return fn
+        return _dec
+
+    def router(*args, **kwargs):  # type: ignore[no-redef]
+        def _dec(fn):
+            return fn
+        return _dec
+
+
+def _is_empty_llm_response_error(err: BaseException) -> bool:
+    """Return True when an LLM/provider error indicates an empty response eligible for 1-shot salvage."""
+    msg = str(err).lower()
+    return any(
+        pat in msg
+        for pat in (
+            "none or empty",
+            "returned no content",
+            "no content for model",
+            "empty response from llm",
+        )
+    )
 
 try:
     from step_logger import make_step_callback
@@ -337,7 +387,7 @@ class UniverseFlow(Flow[UniverseState]):
         try:
             return str(crew.kickoff()).strip()
         except Exception as err:
-            if "none or empty" not in str(err).lower():
+            if not _is_empty_llm_response_error(err):
                 raise
             finished = [t for t in crew_tasks if getattr(t, "output", None)]
             remaining = [t for t in crew_tasks if not getattr(t, "output", None)]

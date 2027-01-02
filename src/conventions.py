@@ -37,6 +37,7 @@ LEVEL_1_2_PREAMBLE_REQUIREMENTS = dedent("""
       * **Framing Hygiene:** Label forecast-only sensitivity numbers (e.g., idealized ISW-only reach) explicitly as forecasts/prospects rather than observational constraints, and separate early-universe relativistic ratios (e.g., `\\rho_\\nu/\\rho_\\gamma`) from present-day non-relativistic quantities (e.g., `\\Omega_\\nu h^2 = \\sum m_\\nu / 93.14\\,\\mathrm{eV}`).
     - `### Governing Equations & Observables`:
       * Present the numbered/labeled equations showing the explicit chain: **Assumptions -> Governing Equations -> Predicted Observable** (e.g., c_s^2, f*sigma_8(z), w_0-w_a, S_8, Delta N_eff, or present-day physical scale lambda_0 in meters).
+      * **Equality Hygiene:** Reserve `=` strictly for exact symbolic identities; always use `\\approx` (or `\\simeq`) for rounded numerical evaluations and decimal approximations.
 """).strip()
 
 
@@ -51,6 +52,7 @@ LEVEL_3_PREAMBLE_REQUIREMENTS = dedent("""
       * Tag every major conclusion as either **`[GENERAL]`** or **`[MODEL-DEPENDENT: <explicit assumptions>]`**.
     - `### Governing Equations, Variance Algebra & Decision Rule`:
       * Write out the formal equations, ensuring that any variance of a difference or contrast explicitly retains covariance terms: Var(A - B) = Var(A) + Var(B) - 2*Cov(A, B) (never drop covariance unless independence is proven).
+      * **Equality Hygiene:** Reserve `=` strictly for exact symbolic identities; always use `\\approx` (or `\\simeq`) for rounded numerical evaluations and decimal approximations.
       * Specify a preregistered **Decision Rule** derived from divergent formal model predictions, including sampling distribution, statistical power, and multiplicity control (e.g., Holm-Bonferroni or Benjamini-Hochberg FDR).
 """).strip()
 
