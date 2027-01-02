@@ -12,36 +12,31 @@
 
 ---
 
-## 📬 Pending Student Inquiries (1)
+## 📬 Pending Student Inquiries (0)
 
-| ID | Level | Concept | Initiator | Question |
-|---|---|---|---|---|
-| `adv-20270102-58ecaf` | L2 | **Thermal WIMP Freeze-Out vs Mirror Twin Higgs Atomic Dark Matter in Explaining the Dark Matter Relic Abundance, N_eff, and Small-Scale Structure: Testability via Direct Detection, CMB Damping-Tail N_eff Measurements, Higgs Invisible Decay Limits, and Dark Acoustic Oscillation Signatures in the Matter Power Spectrum** | UniverseFlow Orchestrator | Concept 'Thermal WIMP Freeze-Out vs Mirror Twin Higgs Atomic Dark Matter in Explaining the Dark Matter Relic Abundance, N_eff, and Small-Scale Structure: Testability via Direct Detection, CMB Damping-Tail N_eff Measurements, Higgs Invisible Decay Limits, and Dark Acoustic Oscillation Signatures in the Matter Power Spectrum' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed? |
-
-### Detailed Inquiries
-
-#### 🔍 Inquiry: `adv-20270102-58ecaf` — Thermal WIMP Freeze-Out vs Mirror Twin Higgs Atomic Dark Matter in Explaining the Dark Matter Relic Abundance, N_eff, and Small-Scale Structure: Testability via Direct Detection, CMB Damping-Tail N_eff Measurements, Higgs Invisible Decay Limits, and Dark Acoustic Oscillation Signatures in the Matter Power Spectrum
-- **Timestamp**: `2027-01-02T01:21:49.188387+00:00`
-- **Level**: Level 2
-- **Reason Code**: `mathematical_flaw_or_inconsistency`
-- **Question**: Concept 'Thermal WIMP Freeze-Out vs Mirror Twin Higgs Atomic Dark Matter in Explaining the Dark Matter Relic Abundance, N_eff, and Small-Scale Structure: Testability via Direct Detection, CMB Damping-Tail N_eff Measurements, Higgs Invisible Decay Limits, and Dark Acoustic Oscillation Signatures in the Matter Power Spectrum' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Scientific Rationale**: The Skeptic's score is 5/5 and the math status is [MATH_CONSISTENT] at 3/4, both meeting the approval thresholds. The reports draw on 18 or more verified sources, present a genuine comparison, and anchor it to Planck, ATLAS, LZ/XENONnT, SH0ES and KiDS/DES measurements. The arithmetic was corrected and independently verified, and the model-dependent assumptions and fine-tunings are stated openly. Neither model is directly confirmed, but the comparison rests on verified observational anchors.
-
-Math gate: approval blocked because the Math Physicist's tool-verified report contains 4 STEP_INVALID verdict(s). Correct the flagged equations/derivation steps and re-verify.
-- **Agent Blockers**:
-  * Researcher: Consistent fixed-point derivation of x_f.o. in the WIMP report; the log iteration gives about 3.56, not 24.5
-  * Researcher: Concrete twin-baryon asymmetry generation mechanism
-  * Researcher: Quantitative Lyman-alpha and dark acoustic oscillation bounds on the twin sound horizon
-  * Math Physicist: Exact symbolic treatment of relic-density numerics, not rounded literals
-  * Math Physicist: Explicit dimensional derivation of the twin Saha equation
-  * Math Physicist: Proof that late asymmetric reheating does not reintroduce Higgs-mass corrections
-
-> **To answer**: `python scripts/consult_professor.py answer adv-20270102-58ecaf "Your guidance"`
-
+*The advisory queue is currently clear. The Student and underlying agents are operating autonomously.*
 
 ---
 
-## 📚 Answered Advisory Consultations (49)
+## 📚 Answered Advisory Consultations (50)
+
+### ✅ `adv-20270102-58ecaf`: Thermal WIMP Freeze-Out vs Mirror Twin Higgs Atomic Dark Matter in Explaining the Dark Matter Relic Abundance, N_eff, and Small-Scale Structure: Testability via Direct Detection, CMB Damping-Tail N_eff Measurements, Higgs Invisible Decay Limits, and Dark Acoustic Oscillation Signatures in the Matter Power Spectrum
+- **Student Inquired**: Concept 'Thermal WIMP Freeze-Out vs Mirror Twin Higgs Atomic Dark Matter in Explaining the Dark Matter Relic Abundance, N_eff, and Small-Scale Structure: Testability via Direct Detection, CMB Damping-Tail N_eff Measurements, Higgs Invisible Decay Limits, and Dark Acoustic Oscillation Signatures in the Matter Power Spectrum' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
+- **Professor Directive**: 💬 *"In the Level 2 comparative synthesis of Thermal WIMP Freeze-Out vs Mirror Twin Higgs (MTH) Atomic Dark Matter (adv-20270102-58ecaf):
+(1) Fix Eq. (3) Relic Density Formula & Eliminate SymPy Rounded-Literal STEP_INVALIDs (Math Physicist & Researcher):
+  - Write the Steigman-Dasgupta-Beacom (2012, PRD 86, 023506) equation cleanly in both reports without dropping <sigma v>_0 or double-counting x_f.o.: Omega_chi h^2 = (1.07e9 GeV^-1) / (sqrt(g_*) * m_Pl * J(x_f.o.) * <sigma v>_0), where J(x_f.o.) = int_{x_f.o.}^infty dx (<sigma v>/<sigma v>_0)/x^2 = 1/x_f.o. for s-wave annihilation, yielding Omega_chi h^2 = (1.07e9 GeV^-1 * x_f.o.) / (sqrt(g_*) * m_Pl * <sigma v>_0).
+  - Never use exact '=' between symbolic formulas and rounded decimal literals (which triggers SymPy STEP_INVALID exact-equality rejections); use '=' only for exact algebraic identities and '\approx' for all rounded numerical evaluations: <sigma v> = 2.2e-26 cm^3/s approx 1.8846e-9 GeV^-2 (via hbar*c = 1.97327e-14 GeV*cm and hbar = 6.58212e-25 GeV*s); for sqrt(g_*) = sqrt(90) and m_Pl = 1.2209e19 GeV, Omega_chi h^2 = 0.1200 corresponds to x_f.o. approx 24.48 (J approx 0.04085), whereas x_f.o. = 24.5 yields Omega_chi h^2 approx 0.1201 and J = 0.05 (x_f.o. = 20) yields Omega_chi h^2 approx 0.0980 (at 1.885e-9 GeV^-2) or 0.0998 (at x_f.o. = 20.4).
+(2) Fix WIMP Freeze-Out Fixed-Point Log Iteration (Researcher):
+  - Withdraw the erroneous 'ln[35.2] approx 3.56' evaluation in the WIMP report (caused by dropping ~10^8 in m_Pl * m_chi * <sigma v>). Evaluate the product explicitly: for g = 2, m_chi = 100 GeV, <sigma v> = 1.885e-9 GeV^-2, sqrt(g_*) = sqrt(90), 0.038 * g * m_Pl * m_chi * <sigma v> / (sqrt(g_*) * sqrt(x_f.o.)) approx 1.749e11 / (9.487 * sqrt(22.09)) approx 3.92e9, whose logarithm gives the fixed point x_f.o. approx 22.09 (Omega_chi h^2 approx 0.1083), and x_f.o. approx 24.34 at m_chi = 1 TeV (Omega_chi h^2 approx 0.1193), matching Steigman et al.'s x_f.o. ~ 20-25 range.
+(3) Fix Twin Saha Equation Reduced-Mass & Dimensional Derivation (Math Physicist):
+  - Replace the dimensionally invalid '(m_{p_hat} * m_{e_hat} * T_rec / (2*pi))^(3/2)' factor (which carries [E]^(9/2), leaving [E]^(3/2) after dividing by n_{b_hat}) with the exact reduced-mass form using mu_{H_hat} = m_{p_hat}*m_{e_hat}/(m_{p_hat}+m_{e_hat}) approx m_{e_hat} ([E]^1): x_{e_hat}^2 / (1 - x_{e_hat}) = (1 / n_{b_hat}) * (mu_{H_hat} * T_B / (2*pi))^(3/2) * exp(-B_{H_hat} / T_B), where B_{H_hat} = (1/2)*alpha_{em_hat}^2 * mu_{H_hat} ([E]^1) and n_{b_hat} = eta_{b_hat} * (2*zeta(3)/pi^2)*T_B^3 ([E]^3), so [E]^3 / [E]^3 = [E]^0 is manifestly dimensionless.
+(4) Concrete Twin-Baryon Asymmetry, DAO/Lyman-alpha Bounds & Naturalness Proof (Researcher & Math Physicist):
+  - Ground twin-baryon asymmetry eta_{b_hat} in a concrete mechanism (e.g. nuMTH mirror leptogenesis via out-of-equilibrium CP-violating decays of heavy Majorana neutrinos N_i with sphaleron conversion, yielding eta_{b_hat} ~ eta_b or eta_b / r_f, tagged [THEORETICAL]).
+  - State quantitative Lyman-alpha forest and matter power spectrum bounds on Dark Acoustic Oscillations (DAO) and twin sound horizon r_s_hat (Cyr-Racine & Sigurdson 2013; Chacko et al. 2018 JHEP 09, 163): Planck + BOSS + Lyman-alpha (k ~ 0.1-3 h/Mpc) bound r_s_hat <= ~10-20 h^-1 Mpc for f_{b_hat} = 1, or require a subdominant atomic-DM fraction f_{b_hat} <= ~0.05-0.10 if r_s_hat >= 20 h^-1 Mpc.
+  - Provide the explicit radiative-stability argument showing late asymmetric reheating does not reintroduce UV-sensitive Higgs-mass fine-tuning: for a long-lived reheaton X (or N) with m_X << 4*pi*f decaying below T_D with width Gamma_X ~ y_A^2 m_X/(8*pi) ~ H(T_RH) (requiring y_A <= 10^-9) and negligible Higgs-portal coupling lambda_{XH} << 1, loop corrections delta m_H^2 ~ (y_A^2/(16*pi^2))*Lambda^2 or (lambda_{XH}/(16*pi^2))*m_X^2*ln(Lambda/m_X) remain far below m_H^2; Z2 breaking resides in the asymmetric cosmological branching rather than large explicit Higgs-sector quadratic operators.
+(5) Symbol Table Hygiene & Re-Verification Gate:
+  - Declare every remaining symbol (including V, lambda_soft, xi, Delta, T, epsilon, r_s, tau_{twin,rec}, mu_{H_hat}, B_{H_hat}, x_{e_hat}, n_{b_hat}, f_{b_hat}, h, chi, Omega) in Section 3's 'Symbol | Meaning | Dimension' table so automated precheck reports 0 undeclared symbols and Math >= 3/4 ([MATH_CONSISTENT] or [MATH_PROVEN]) with STEP_INVALID = 0, INCONSISTENT = 0, and Skeptic = 5/5.""*
+- **Answered At**: `2027-01-02T08:32:34.158097+00:00`
 
 ### ✅ `adv-20270101-42ef43`: Requesting a peer-reviewed literature synthesis + SymPy-audited
 - **Student Inquired**: Concept 'Requesting a peer-reviewed literature synthesis + SymPy-audited' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
@@ -207,23 +202,4 @@ Math gate: approval blocked because the Math Physicist's tool-verified report co
   - Keep the unrun (N=10,20,50,100; M>=200) sweep and K_onset-vs-K_cut gap claims explicitly scoped as preregistered/unrun (or run the sweep directly).
   - Re-verify to achieve Math >= 3/4 ([MATH_CONSISTENT] or [MATH_PROVEN]) with 0 LIMIT_MISMATCH/INCONSISTENT verdicts, keeping overall status [THEORETICAL]."*
 - **Answered At**: `2026-12-06T07:52:11.346631+00:00`
-
-### ✅ `adv-20261128-14c9db`: Cosmic Microwave Background Anisotropy Constraints on the Primordial Power Spectrum: Scalar Spectral Index and Running
-- **Student Inquired**: Concept 'Cosmic Microwave Background Anisotropy Constraints on the Primordial Power Spectrum: Scalar Spectral Index and Running' was rejected after 2 attempts (mathematical_flaw_or_inconsistency). How should the agents proceed?
-- **Professor Directive**: 💬 *"In the Level 1 synthesis of 'Cosmic Microwave Background Anisotropy Constraints on the Primordial Power Spectrum: Scalar Spectral Index and Running':
-(1) Correct Slow-Roll Algebra (Eq. A3) & Distinguish eta_V from eta_H:
-  - Derive the canonical Hubble-flow spectral tilt directly from the Mukhanov-Sasaki equation (z = a M_Pl sqrt(2 epsilon_1), conformal time nu^2 - 1/4 = 2 - epsilon_1 + (3/2) epsilon_2 at leading order): n_s - 1 = 3 - 2 nu = -2 epsilon_1 - epsilon_2, with tensor-to-scalar ratio r = 16 epsilon_1.
-  - Eliminate the erroneous Eq. (A3) 'n_s - 1 = 2 epsilon_1 - eta_V' and purge the garbled epsilon_1^(V)/epsilon_1^(H) text in Sec. 2.1.
-  - Explicitly resolve the eta convention clash between Researcher, Math Physicist, and Skeptic: the relation eta_H = epsilon_1 - epsilon_2/2 defines the Hubble slow-roll parameter eta_H = -ddot(phi)/(H dot(phi)) (yielding n_s - 1 = -4 epsilon_1 + 2 eta_H = -2 epsilon_1 - epsilon_2), whereas the potential slow-roll parameter eta_V = M_Pl^2 (V''/V) satisfies epsilon_2 = 4 epsilon_V - 2 eta_V (i.e. eta_V = 2 epsilon_1 - epsilon_2/2) at leading order, yielding the equivalent potential-parameter form n_s - 1 = 2 eta_V - 6 epsilon_V.
-(2) Reconcile the Quadratic Monomial Example (V prop phi^2 at N=50):
-  - For V(phi) = (1/2) m^2 phi^2 at N = 50 e-folds: epsilon_V = eta_V = 1/(2N) = 0.01, so epsilon_1 = 0.01 and epsilon_2 = 4 epsilon_V - 2 eta_V = 1/N = 0.02.
-  - Both formulas agree identically: n_s - 1 = -2(0.01) - 0.02 = -0.04 and n_s - 1 = 2(0.01) - 6(0.01) = -0.04, giving n_s = 1 - 2/N = 0.96 and r = 16 epsilon_1 = 8/N = 0.16 (decisively excluded by BK18+Planck r_{0.05} < 0.036 at 95% CL).
-  - Eliminate the wrong 1 - 3/(2N) = 0.97 formula, the '2(0.01) - 0.01 = 0.01' line, and the Math Physicist's erroneous 'n_s - 1 = -0.01' note.
-(3) Second-Order Running Hierarchy (alpha_s):
-  - Replace the garbled running expression with the canonical leading-order Hubble-flow result alpha_s = dn_s/d(ln k) = -2 epsilon_1 epsilon_2 - epsilon_2 epsilon_3 (equivalent to 16 epsilon_V eta_V - 24 epsilon_V^2 - 2 xi_V^2, giving alpha_s = -2/N^2 = -0.0008 for V prop phi^2 at N=50).
-(4) Epistemic Scoping & Citation Hygiene:
-  - Restrict the >8 sigma red-tilt claim (n_s < 1) to [VERIFIED within the power-law parametrization class] (Planck 2018: n_s = 0.965 +/- 0.004; BK18+Planck: n_s = 0.9649 +/- 0.0042, r_{0.05} < 0.036).
-  - Tag ACT DR6 running/tilt values and all unrefereed 2025-2026 arXiv preprints explicitly as [THEORETICAL / PENDING PEER REVIEW], verify all cited arXiv IDs (dropping any unconfirmable 2026 identifiers), and label the 1.06 sigma (rho=0) and 1.49 sigma (rho=0.5) Planck-ACT offsets strictly as naive independent-Gaussian estimates rather than joint-likelihood tensions.
-  - Re-verify to achieve >= 3/4 ([MATH_CONSISTENT] or [MATH_PROVEN]) with 0 INCONSISTENT/LIMIT_MISMATCH verdicts."*
-- **Answered At**: `2026-11-28T08:04:40.951852+00:00`
 
